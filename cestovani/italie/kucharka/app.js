@@ -5,6 +5,7 @@
   const main = document.querySelector('main');
   const regionById = new Map(regions.map(region => [region.id, region]));
   const recipeById = new Map(recipes.map(recipe => [recipe.id, recipe]));
+  const demoRecipe = recipeById.get('panzanella');
   const storageKey = 'cestovatel69.kucharka.v1';
   const number = new Intl.NumberFormat('cs-CZ', { maximumFractionDigits: 3 });
   const filters = { query: '', region: '', type: '', time: '', difficulty: '' };
@@ -17,8 +18,11 @@
   let storageAvailable = true;
   let saved = readStorage();
   let cooking = null;
-  let timer = { end: 0, remaining: 0, interval: 0, finished: false };
+  let timer = { end: 0, total: 0, remaining: 0, interval: 0, finished: false };
   let renderedHash = '';
+  let selectedRegion = 'toskansko';
+  let demoStep = 0;
+  let demoFinished = false;
 
   function escape(value) {
     return String(value ?? '').replace(/[&<>"']/g, char => ({
@@ -110,37 +114,72 @@
       return `<div data-guide="${id}" data-context="${context}"><button type="button" class="secondary" data-action="guide" data-id="${id}">Zobrazit průvodce · ${guide.name}</button></div>`;
     }
     const media = guide.media[language]?.[context];
-    const mediaMarkup = media?.video && media?.captions
-      ? `<video class="guide-media" controls preload="none" src="${escape(media.video)}"><track kind="captions" src="${escape(media.captions)}" srclang="${language}" label="Čeština" default></video>`
-      : media?.audio ? `<audio class="guide-media" controls preload="none" src="${escape(media.audio)}"></audio>` : '';
-    return `<article class="guide-card" data-guide="${id}" data-context="${context}">
-      <div class="portrait ${id}" role="img" aria-label="${escape(guide.look)}"></div>
-      <div class="guide-copy"><p class="eyebrow">Fiktivní digitální průvodce · portrét AI</p><h3>${guide.name} <small>${guide.role}</small></h3>
+    const hasVideo = Boolean(media?.video && media?.captions);
+    const portrait = `<div class="portrait ${id}" role="img" aria-label="${escape(guide.look)}"></div>`;
+    const movie = hasVideo ? `<video class="guide-media" controls playsinline preload="metadata" aria-label="${guide.name} · video s titulky" src="${escape(media.video)}" poster="./media/${id}.webp">
+      ${location.protocol === 'file:' ? '' : `<track kind="captions" src="${escape(media.captions)}" srclang="${language}" label="Čeština" default>`}
+      </video>` : portrait;
+    return `<article class="guide-card${hasVideo ? ' guide-video' : ''}" data-guide="${id}" data-context="${context}">
+      ${movie}
+      <div class="guide-copy"><p class="eyebrow">Fiktivní digitální průvodce · AI</p><h3>${guide.name} <small>${guide.role}</small></h3>
         <p>${escape(guide[context])}</p>
-        ${mediaMarkup || '<p class="muted media-status">Textová ukázka</p>'}
-        <button type="button" class="text-button" data-action="guide" data-id="${id}">Skrýt průvodce · ${guide.name}</button>
+        ${hasVideo ? `<button type="button" class="secondary guide-play" data-action="guide-play" aria-label="Přehrát video · ${guide.name}"><span aria-hidden="true">▶</span> Přehrát video</button>
+          <p class="muted media-status" data-media-status role="status" hidden></p>`
+          : media?.audio ? `<audio class="guide-media" controls preload="none" src="${escape(media.audio)}"></audio>`
+          : '<p class="muted media-status">Textová ukázka</p>'}
+        <div class="guide-links"><button type="button" class="text-button" data-action="guide" data-id="${id}">Skrýt průvodce · ${guide.name}</button>
+          ${media?.source ? `<a href="${escape(media.source)}">Jak video vzniklo</a>` : ''}</div>
       </div></article>`;
   }
 
+  function addLocalCaptions() {
+    if (location.protocol !== 'file:' || typeof VTTCue !== 'function') return;
+    for (const video of main.querySelectorAll('.guide-video video')) {
+      if (video.textTracks.length) continue;
+      const { guide, context } = video.closest('[data-guide]').dataset;
+      const cues = guides[guide].media[language][context].cues;
+      if (!cues?.length) continue;
+      const track = video.addTextTrack('captions', 'Čeština', language);
+      for (const [start, end, text] of cues) track.addCue(new VTTCue(start, end, text));
+      track.mode = 'showing';
+    }
+  }
+
   function home() {
-    const featured = recipeById.get('panzanella');
+    const showVideos = Object.values(guides).some(guide => guide.media[language]?.intro?.video);
     return `<section class="hero">
       <div class="hero-copy"><p class="eyebrow">Interaktivní italská kuchařka</p>
         <h1>Itálie na talíři<span>Cesta 20 regiony</span></h1>
         <p>Vydej se od toskánských chlebových jídel po těstoviny z Katánie. Najdi recept, přepočítej porce a vař krok za krokem.</p>
-        <div class="actions"><a class="button" href="#recepty">Procházet recepty</a><a class="button secondary" href="#regiony">Objevit regiony</a></div>
+        <div class="actions"><button type="button" class="button" data-action="open-kitchen">Vařit se Sofií</button><a class="button secondary" href="#regiony">Objevit regiony</a>
+          ${showVideos ? '<a class="text-button" href="#pruvodci">Přehrát Sofii a Marca</a>' : ''}</div>
       </div>
-      <a class="hero-picture" href="#recept/${featured.id}">
+      <a class="hero-picture" href="#recept/${demoRecipe.id}">
         <img src="./media/panzanella.webp" alt="Mísa panzanelly s kousky chleba, rajčaty, okurkou a bazalkou" fetchpriority="high">
         <div class="hero-caption"><span><strong>Panzanella</strong><small>Toskánsko</small></span><span>Ilustrační snímek · AI</span></div>
       </a>
     </section>
-    <section class="section" aria-labelledby="featured"><div class="section-heading"><h2 id="featured">První recepty</h2><a href="#recepty">Všechny recepty</a></div>
-      <div class="recipe-grid">${recipes.map(card).join('')}</div>
+    <section class="section kitchen" id="kitchen" aria-labelledby="kitchen-heading">
+      <div class="section-heading"><h2 id="kitchen-heading" tabindex="-1">Panzanella se Sofií</h2><a href="#recept/${demoRecipe.id}">Celý recept</a></div>
+      <div class="kitchen-grid"><figure class="kitchen-photo"><div id="kitchen-scene"></div><figcaption>Ilustrační snímky · AI</figcaption></figure>
+        <div class="panel kitchen-controls" id="cooking-demo"></div></div>
     </section>
     <section class="section" aria-labelledby="guides"><div class="section-heading"><h2 id="guides">Sofia a Marco</h2></div>
       <div class="guide-grid">${guideCard('sofia', 'intro')}${guideCard('marco', 'intro')}</div>
+    </section>
+    <section class="section" aria-labelledby="featured"><div class="section-heading"><h2 id="featured">První recepty</h2><a href="#recepty">Všechny recepty</a></div>
+      <div class="recipe-grid">${recipes.map(card).join('')}</div>
     </section>`;
+  }
+
+  function mapPreview(region) {
+    const localRecipes = recipes.filter(recipe => recipe.regions.includes(region.id));
+    return `<div class="map-preview-copy"><p class="eyebrow" lang="it">${escape(region.it)}</p>
+      <h2>${escape(region.cs)}</h2><p>${escape(region.intro)}</p>
+      <p><strong>Co ochutnat</strong> · ${escape(region.dishes)}</p>
+      ${localRecipes.length ? `<ul class="map-recipes" role="list">${localRecipes.map(recipe => `<li><a href="#recept/${recipe.id}" lang="it">${escape(recipe.it)}</a></li>`).join('')}</ul>`
+        : '<p class="muted">Recepty zatím připravujeme.</p>'}
+      <a class="button secondary" href="#region/${region.id}">Otevřít region</a></div>`;
   }
 
   function regionMap() {
@@ -149,12 +188,12 @@
     const paths = regions.map(region => {
       const shape = map.paths[region.code];
       const tone = mapTones[region.code % mapTones.length];
-      return `<a href="#region/${region.id}" aria-label="${escape(region.cs)}" data-map-region="${region.id}">
+      return `<a href="#region/${region.id}" aria-label="${escape(region.cs)}" data-map-region="${region.id}" data-map-pick${region.id === selectedRegion ? ' aria-current="true"' : ''}>
         <path d="${shape.path}" class="map-region ${tone}" fill-rule="evenodd"><title>${escape(region.cs)}</title></path>
         <circle class="map-pin" cx="${shape.x}" cy="${shape.y}" r="3.5"/>
       </a>`;
     }).join('');
-    return `<figure class="map-panel"><div class="map-header"><span>Mapa Itálie</span><strong id="map-selected">Vyber region</strong></div>
+    return `<figure class="map-panel"><div class="map-header"><span>Mapa Itálie</span><strong id="map-selected">${escape(regionById.get(selectedRegion).cs)}</strong></div>
       <svg class="map" viewBox="${map.viewBox}" role="group" aria-label="Interaktivní mapa 20 italských regionů">${paths}</svg>
       <figcaption>Hranice: <a href="https://github.com/guglielmo/geojson-italy">ISTAT přes geojson-italy</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>. Zjednodušené obrysy.</figcaption></figure>`;
   }
@@ -169,7 +208,25 @@
     }).join('');
     return pageHeader('Cesta 20 regiony', 'Regiony Itálie', 'Vyber region na mapě nebo v seznamu a podívej se, co se tam vaří.')
       + (window.italyMap ? '<button type="button" class="text-button map-skip" data-action="region-list">Přejít na seznam regionů</button>' : '')
-      + `<div class="atlas">${regionMap()}<ul class="region-list" tabindex="-1" aria-label="Seznam regionů">${rows}</ul></div>`;
+      + `<div class="atlas">${regionMap()}<div class="atlas-details">
+        ${window.italyMap ? `<section class="panel map-preview" id="map-preview" tabindex="-1" aria-label="Vybraný region">${mapPreview(regionById.get(selectedRegion))}</section>` : ''}
+        <ul class="region-list" tabindex="-1" aria-label="Seznam regionů">${rows}</ul></div></div>`;
+  }
+
+  function pickRegion(id) {
+    selectedRegion = id;
+    const region = regionById.get(id);
+    const preview = main.querySelector('#map-preview');
+    preview.innerHTML = mapPreview(region);
+    main.querySelector('#map-selected').textContent = region.cs;
+    for (const link of main.querySelectorAll('[data-map-pick]')) {
+      if (link.dataset.mapRegion === id) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    const title = preview.querySelector('h2');
+    title.tabIndex = -1;
+    title.focus({ preventScroll: true });
+    preview.scrollIntoView({ block: 'nearest' });
   }
 
   function regionDetail(region) {
@@ -347,7 +404,16 @@
       case 'oblibene': body = favorites(); break;
       case 'nakup': body = shopping(); break;
     }
+    for (const media of main.querySelectorAll('video, audio')) {
+      if (!media.paused) media.pause();
+    }
     main.innerHTML = body || pageHeader('Kuchařka', 'Stránka nebyla nalezena') + '<p><a href="#domu">Přejít na úvod kuchařky</a></p>';
+    if (main.querySelector('#cooking-demo')) {
+      completed.set(demoRecipe.id, completed.get(demoRecipe.id) || new Set());
+      cooking = { recipe: demoRecipe, index: demoStep, showIngredients: false, inline: true };
+      cookingBody();
+    }
+    addLocalCaptions();
     renderResults();
     updateShoppingSummary();
     updateNav();
@@ -369,7 +435,12 @@
       main.focus();
       return;
     }
-    if (renderedHash !== location.hash.slice(1)) render();
+    const hash = location.hash.slice(1);
+    if (renderedHash !== hash) {
+      const onHome = main.querySelector('#cooking-demo') && ['', 'domu', 'pruvodci'].includes(hash);
+      if (onHome) renderedHash = hash;
+      else render();
+    }
     const target = location.hash === '#pruvodci' ? document.querySelector('#guides') : main.querySelector('h1');
     if (target) {
       target.tabIndex = -1;
@@ -383,16 +454,54 @@
     return document.querySelector('#cooking');
   }
 
+  function demoPhoto(item, index) {
+    const scene = document.querySelector('#kitchen-scene');
+    const picture = item.picture || 'panzanella.webp';
+    if (scene.dataset.step === String(index)) return;
+    scene.dataset.step = index;
+    scene.innerHTML = `<img src="./media/${escape(picture)}" alt="" loading="lazy"><span class="scene-step">Krok ${index + 1} z ${demoRecipe.steps.length}</span>`;
+  }
+
+  function demoProgress(recipe, index, done) {
+    return `<div class="cook-progress" role="group" aria-label="Kroky ukázky">${recipe.steps.map((step, position) =>
+      `<button type="button" data-action="cook-jump" data-index="${position}" aria-label="Krok ${position + 1}, ${escape(step.title)}${done.has(position) ? ', hotovo' : ''}" ${position === index && !demoFinished ? 'aria-current="step"' : ''}>${done.has(position) ? '✓' : position + 1}</button>`).join('')}</div>`;
+  }
+
+  function demoPortions(recipe) {
+    const count = portionCount(recipe);
+    const scale = count / recipe.portions;
+    return `<div class="demo-servings" role="group" aria-label="Počet porcí">
+      <button type="button" class="secondary square" data-action="demo-serving" data-delta="-1" aria-label="Ubrat porci" ${count === 1 ? 'disabled' : ''}>−</button>
+      <span><strong>${count}</strong> ${count < 5 ? 'porce' : 'porcí'}</span>
+      <button type="button" class="secondary square" data-action="demo-serving" data-delta="1" aria-label="Přidat porci" ${count === 30 ? 'disabled' : ''}>+</button>
+      <small>${recipe.ingredients.slice(0, 2).map(ingredient => `${escape(ingredient.name)} ${escape(quantity(ingredient, scale))}`).join(' · ')}</small></div>`;
+  }
+
   function cookingBody(focus = '') {
-    const { recipe, index, showIngredients } = cooking;
+    const { recipe, index, showIngredients, inline } = cooking;
     const item = recipe.steps[index];
     const done = completed.get(recipe.id);
+    const surface = inline ? document.querySelector('#cooking-demo') : cookDialog();
     const previousMinutes = document.querySelector('#timer-minutes')?.value;
-    const defaultMinutes = (focus === 'cook-done' || focus === 'cook-ingredients') && previousMinutes !== undefined
+    const keepMinutes = ['cook-done', 'cook-ingredients', 'serving-up', 'serving-down'].includes(focus);
+    const defaultMinutes = keepMinutes && previousMinutes !== undefined
       ? previousMinutes : item.minutes || 5;
-    cookDialog().innerHTML = `<div class="cook-top"><p class="eyebrow">Krok ${index + 1} z ${recipe.steps.length} · hotovo ${done.size}</p>
-      <button type="button" class="secondary" data-action="cook-close">Zavřít</button></div>
-      <h2 id="cook-title">${escape(item.title)}</h2><p class="cook-step">${escape(item.text)}</p>
+    if (inline) demoPhoto(item, index);
+    if (inline && demoFinished) {
+      surface.innerHTML = `${demoProgress(recipe, index, done)}<h3 id="cook-title">Ukázka dokončena</h3>
+        <p>Označeno jako hotové: ${done.size} z ${recipe.steps.length} kroků.</p>
+        <div class="actions"><a class="button" href="#recept/${recipe.id}">Otevřít celý recept</a>
+        <button type="button" class="secondary" data-action="demo-restart">Začít znovu</button></div>`;
+    } else {
+      const titleTag = inline ? 'h3' : 'h2';
+      const last = index + 1 === recipe.steps.length;
+      const nextAction = last ? (inline ? 'demo-finish' : 'cook-close') : 'cook-next';
+      const nextText = last ? (inline ? 'Dokončit ukázku' : 'Zpět na recept') : 'Další krok';
+      surface.innerHTML = `<div class="cook-top"><p class="eyebrow">Krok ${index + 1} z ${recipe.steps.length} · hotovo ${done.size}</p>
+      ${inline ? '' : '<button type="button" class="secondary" data-action="cook-close">Zavřít</button>'}</div>
+      ${inline ? demoProgress(recipe, index, done) : ''}
+      <${titleTag} id="cook-title">${escape(item.title)}</${titleTag}><p class="cook-step">${escape(item.text)}</p>
+      ${inline ? demoPortions(recipe) : ''}
       <div class="actions"><button type="button" class="secondary" data-action="cook-done" aria-pressed="${done.has(index)}">${done.has(index) ? 'Hotovo ✓' : 'Označit jako hotové'}</button>
       <button type="button" class="secondary" data-action="cook-ingredients" aria-expanded="${showIngredients}" aria-controls="cook-ingredient-values">${showIngredients ? 'Skrýt suroviny' : 'Zobrazit suroviny'}</button></div>
       <div id="cook-ingredient-values" ${showIngredients ? '' : 'hidden'}>${ingredientList(recipe)}</div>
@@ -401,15 +510,31 @@
         <button type="button" class="secondary" data-action="timer-start">Spustit</button>
         <button type="button" class="text-button" data-action="timer-reset">Vynulovat</button>
         <span id="timer-display" role="timer"></span><span id="timer-end" class="sr-only" role="status"></span>
+        <progress id="timer-progress" aria-label="Průběh minutky" hidden></progress>
       </div>
       <nav class="cook-nav" aria-label="Kroky receptu"><button type="button" class="secondary" data-action="cook-prev" ${index === 0 ? 'disabled' : ''}>Předchozí krok</button>
-        <button type="button" class="button" data-action="${index + 1 === recipe.steps.length ? 'cook-close' : 'cook-next'}">${index + 1 === recipe.steps.length ? 'Zpět na recept' : 'Další krok'}</button></nav>`;
+        <button type="button" class="button" data-action="${nextAction}">${nextText}</button></nav>`;
+    }
     updateTimer();
     if (focus) {
-      const target = focus === 'heading' ? document.querySelector('#cook-title') : cookDialog().querySelector(`[data-action="${focus}"]`);
-      target.tabIndex = 0;
-      target.focus();
+      const selector = focus === 'heading' ? '#cook-title' :
+        focus.startsWith('serving-') ? `[data-action="demo-serving"][data-delta="${focus === 'serving-up' ? '1' : '-1'}"]` : `[data-action="${focus}"]`;
+      const target = surface.querySelector(selector);
+      if (target) {
+        if (focus === 'heading') target.tabIndex = -1;
+        if (target.disabled) surface.querySelector('[data-action="demo-serving"]:not(:disabled)')?.focus();
+        else target.focus();
+      }
     }
+  }
+
+  function moveCookingStep(index) {
+    cooking.index = index;
+    if (cooking.inline) {
+      demoStep = index;
+      demoFinished = false;
+    }
+    cookingBody('heading');
   }
 
   function startCooking(recipe) {
@@ -446,11 +571,17 @@
     const display = document.querySelector('#timer-display');
     if (display) display.textContent = timer.finished ? 'Minutka doběhla'
       : `${Math.floor(timer.remaining / 60)}:${String(timer.remaining % 60).padStart(2, '0')}`;
+    const progress = document.querySelector('#timer-progress');
+    if (progress) {
+      progress.hidden = !timer.total;
+      progress.max = timer.total || 1;
+      progress.value = timer.total - timer.remaining;
+    }
   }
 
   function resetTimer() {
     clearInterval(timer.interval);
-    timer = { end: 0, remaining: 0, interval: 0, finished: false };
+    timer = { end: 0, total: 0, remaining: 0, interval: 0, finished: false };
     updateTimer();
   }
 
@@ -461,7 +592,8 @@
       return;
     }
     clearInterval(timer.interval);
-    timer.end = Date.now() + input.valueAsNumber * 60000;
+    timer.total = input.valueAsNumber * 60;
+    timer.end = Date.now() + timer.total * 1000;
     timer.finished = false;
     timer.interval = setInterval(updateTimer, 250);
     updateTimer();
@@ -500,11 +632,23 @@
   }
 
   main.addEventListener('click', event => {
+    const region = event.target.closest('[data-map-pick]');
+    if (region && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      pickRegion(region.dataset.mapRegion);
+      return;
+    }
     const button = event.target.closest('button[data-action]');
     if (!button) return;
     const { action, id, key, delta } = button.dataset;
     switch (action) {
       case 'favorite': toggleFavorite(id, button); break;
+      case 'open-kitchen': {
+        const title = main.querySelector('#kitchen-heading');
+        title.focus({ preventScroll: true });
+        title.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+        break;
+      }
       case 'region-list': {
         const list = main.querySelector('.region-list');
         list.focus({ preventScroll: true });
@@ -513,11 +657,32 @@
       }
       case 'guide': {
         const element = button.closest('[data-guide]');
+        element.querySelector('video, audio')?.pause();
         saved.hiddenGuides = saved.hiddenGuides.includes(id)
           ? saved.hiddenGuides.filter(guide => guide !== id) : [...saved.hiddenGuides, id];
         save();
         element.outerHTML = guideCard(id, element.dataset.context);
-        main.querySelector(`[data-guide="${id}"] button`)?.focus();
+        addLocalCaptions();
+        main.querySelector(`[data-guide="${id}"] [data-action="guide"]`)?.focus();
+        break;
+      }
+      case 'guide-play': {
+        const card = button.closest('.guide-video');
+        const video = card.querySelector('video');
+        const status = card.querySelector('[data-media-status]');
+        status.hidden = true;
+        if (!video.paused) video.pause();
+        else video.play().catch(() => {
+          status.hidden = false;
+          status.textContent = 'Video se nepodařilo spustit. Zkus přehrávač přímo u portrétu.';
+        });
+        break;
+      }
+      case 'demo-serving': {
+        const count = Math.min(30, Math.max(1, portionCount(demoRecipe) + Number(delta)));
+        servings.set(demoRecipe.id, count);
+        cookingBody(Number(delta) > 0 ? 'serving-up' : 'serving-down');
+        announce(`Počet porcí ${count}.`);
         break;
       }
       case 'portion': {
@@ -540,8 +705,11 @@
       }
       case 'cook': startCooking(recipeById.get(id)); break;
       case 'cook-close': closeCooking(); break;
-      case 'cook-next': cooking.index++; cookingBody('heading'); break;
-      case 'cook-prev': cooking.index--; cookingBody('heading'); break;
+      case 'cook-next': moveCookingStep(cooking.index + 1); break;
+      case 'cook-prev': moveCookingStep(cooking.index - 1); break;
+      case 'cook-jump': moveCookingStep(Number(button.dataset.index)); break;
+      case 'demo-finish': demoFinished = true; resetTimer(); cookingBody('heading'); break;
+      case 'demo-restart': completed.get(demoRecipe.id).clear(); moveCookingStep(0); break;
       case 'cook-done': {
         const done = completed.get(cooking.recipe.id);
         if (done.has(cooking.index)) done.delete(cooking.index);
@@ -554,6 +722,26 @@
       case 'timer-reset': resetTimer(); break;
     }
   });
+
+  function updateGuidePlayback(event) {
+    const video = event.target;
+    const card = video.closest?.('.guide-video');
+    if (!card || video.tagName !== 'VIDEO') return;
+    const playing = event.type === 'play';
+    if (playing) {
+      for (const other of main.querySelectorAll('.guide-video video')) {
+        if (other !== video && !other.paused) other.pause();
+      }
+    }
+    card.classList.toggle('is-playing', playing);
+    const button = card.querySelector('[data-action="guide-play"]');
+    const name = guides[card.dataset.guide].name;
+    const action = playing ? 'Pozastavit video' : 'Přehrát video';
+    button.setAttribute('aria-label', `${action} · ${name}`);
+    button.innerHTML = `<span aria-hidden="true">${playing ? 'Ⅱ' : '▶'}</span> ${action}`;
+  }
+
+  for (const event of ['play', 'pause', 'ended']) main.addEventListener(event, updateGuidePlayback, true);
 
   main.addEventListener('input', event => {
     if (!event.target.closest('#filters')) return;
@@ -594,7 +782,7 @@
     if (leaving && link.contains(event.relatedTarget)) return;
     const hoveredOrFocused = leaving ? main.querySelector('[data-map-region]:focus, [data-map-region]:hover') : link;
     const active = hoveredOrFocused?.dataset.mapRegion;
-    label.textContent = active ? regionById.get(active).cs : 'Vyber region';
+    label.textContent = regionById.get(active || selectedRegion).cs;
     for (const target of main.querySelectorAll('[data-map-region]')) {
       target.classList.toggle('map-active', Boolean(active) && target.dataset.mapRegion === active);
     }

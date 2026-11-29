@@ -48,25 +48,41 @@
     journeys[region.id] = [source(region.cs + ' v Luďkově průvodci', travel + 'regiony/' + slug + '/'), ...(journeys[region.id] || [])];
   }
 
+  const introVideo = (id, cues) => ({ intro: {
+    video: './media/' + id + '-uvod.mp4',
+    captions: './media/' + id + '-uvod.vtt',
+    source: '../../../zdroje/kucharka-' + id + '-fotografie.html',
+    cues
+  } });
   const guides = {
     sofia: {
       name: 'Sofia', role: 'Kuchařka',
       look: 'Volně svázané tmavé vlnité vlasy, krémová lněná košile a vínová zástěra.',
-      media: { cs: null, en: null, it: null },
+      media: { cs: introVideo('sofia', [
+        [0, 1.25, 'Jsem Sofia.'],
+        [1.38, 4.3, 'U receptů ti ukážu,\nco si připravit předem'],
+        [4.3, 7.95, 'a podle čeho poznáš, že je čas\npřejít k dalšímu kroku.'],
+        [8.18, 11.04, 'Začneme toskánským\nsalátem panzanella.']
+      ]), en: null, it: null },
       intro: 'Jsem Sofia. U receptů ti ukážu, co si připravit předem a podle čeho poznáš, že je čas přejít k dalšímu kroku. Začneme toskánským salátem panzanella.',
       recipe: 'Na panzanellu vezmi chléb, který už trochu ztvrdl. Namoč ho krátce a vymačkej, dokud z něj voda přestane kapat. Pak zálivku natáhne chléb a salát nezůstane vodnatý.'
     },
     marco: {
       name: 'Marco', role: 'Průvodce regiony',
       look: 'Krátké tmavé prošedivělé kudrny, upravený vous a olivová zástěra.',
-      media: { cs: null, en: null, it: null },
+      media: { cs: introVideo('marco', [
+        [0, 1.25, 'Jsem Marco.'],
+        [1.36, 4.55, 'Každý region má jídla,\nkterá stojí za cestu.'],
+        [4.61, 8.42, 'Vezmu tě od ligurské bazalky\naž ke katánskému lilku.'],
+        [8.53, 10, 'Začneme v Toskánsku.']
+      ]), en: null, it: null },
       intro: 'Jsem Marco. Každý region má jídla, která stojí za cestu. Vezmu tě od ligurské bazalky až ke katánskému lilku. Začneme v Toskánsku.',
       region: 'Když po cestě ze Sieny zastavíš na oběd, hledej na jídelním lístku jídla z chleba. V létě zkus panzanellu. Na chladnější den se hodí ribollita s fazolemi a černou kapustou. V obou jídlech poznáš, jak se tu umělo využít i včerejší pečivo.'
     }
   };
 
   const ingredient = (name, amount, unit = '', options = {}) => ({ name, amount, unit, ...options });
-  const step = (title, text, minutes = 0) => ({ title, text, minutes });
+  const step = (title, text, minutes = 0, picture) => ({ title, text, minutes, picture });
   const bread = 'V chlebu je pšenice (lepek). Podle výrobku může obsahovat další alergeny.';
   const recipes = [
     {
@@ -81,10 +97,10 @@
         ingredient('studená voda', null, '', { note: 'na namočení chleba', shop: false })
       ],
       steps: [
-        step('Připrav zeleninu', 'Rajčata nakrájej na nepravidelné kousky do mísy, abys zachytil i jejich šťávu. Okurku nakrájej na tenká půlkolečka a cibuli na tenké proužky.'),
-        step('Změkči chléb', 'Chléb natrhej, krátce ponoř do studené vody a po změknutí vymačkej v dlaních. Pokud je stále trochu měkký, stačí ho lehce navlhčit.'),
-        step('Zamíchej salát', 'Chléb rozdrob mezi rajčata a přidej okurku, cibuli a natrhanou bazalku. Přilij olej a část octa. Osol, opepři, promíchej a zbytkem octa dolaď chuť.'),
-        step('Nech propojit chutě', 'Mísu dej na dvacet minut do lednice. Těsně před podáváním salát promíchej ode dna a ochutnej.', 20)
+        step('Připrav zeleninu', 'Rajčata nakrájej na nepravidelné kousky do mísy, abys zachytil i jejich šťávu. Okurku nakrájej na tenká půlkolečka a cibuli na tenké proužky.', 0, 'panzanella-zelenina.webp'),
+        step('Změkči chléb', 'Chléb natrhej, krátce ponoř do studené vody a po změknutí vymačkej v dlaních. Pokud je stále trochu měkký, stačí ho lehce navlhčit.', 0, 'panzanella-chleb.webp'),
+        step('Zamíchej salát', 'Chléb rozdrob mezi rajčata a přidej okurku, cibuli a natrhanou bazalku. Přilij olej a část octa. Osol, opepři, promíchej a zbytkem octa dolaď chuť.', 0, 'panzanella-michani.webp'),
+        step('Nech propojit chutě', 'Mísu dej na dvacet minut do lednice. Těsně před podáváním salát promíchej ode dna a ochutnej.', 20, 'panzanella-hotovo.webp')
       ],
       tip: 'Rajčata krájej přímo do mísy. Příliš dlouho máčený nebo špatně vymačkaný chléb salát naředí.',
       substitute: 'Místo nesoleného toskánského chleba použij pevný světlý kváskový chléb a sůl přidávej až po ochutnání.',
