@@ -76,7 +76,9 @@ def main():
         if 'id="main"' not in text:
             findings.append(f"{rel}: has a skip-link but no id=\"main\" target")
 
-        if 'src="script.js"' not in text:
+        # relative (src="script.js") or root-absolute (src="/smart-home/script.js?v=..."),
+        # optionally cache-busted -- both load the same shared script.
+        if not re.search(r'src="(?:/smart-home/)?script\.js(?:\?[^"]*)?"', text):
             pages_missing_main_js_link.append(rel)
 
     if pages_missing_main_js_link:

@@ -76,6 +76,26 @@ ALLOWLIST = {
     "ai.html": {"internal MCP workflow reference": {"mcp"}},
     "en/ai.html": {"internal MCP workflow reference": {"mcp"}},
     "it/ai.html": {"internal MCP workflow reference": {"mcp"}},
+    # Public article + video sources page about editing video with Claude in
+    # DaVinci Resolve over MCP: MCP is the article's topic, and the GitHub URL
+    # credits the third-party open-source DaVinci Resolve MCP server used in
+    # the video -- not the author's own account or internal tooling.
+    "ai-davinci-resolve.html": {
+        "internal MCP workflow reference": {"mcp"},
+        "public GitHub account/repo URL": {
+            "github.com/samuelgursky/davinci-resolve-mcp",
+            "github.com/samuelgursky/davinci-resolve-mcp.git",
+        },
+    },
+    # The "My videos" hub lists the same public YouTube video by its title
+    # ("... nastavení MCP krok za krokem").
+    "videa/index.html": {"internal MCP workflow reference": {"mcp"}},
+    "en/videa/index.html": {"internal MCP workflow reference": {"mcp"}},
+    "it/videa/index.html": {"internal MCP workflow reference": {"mcp"}},
+    "zdroje/claude-davinci-resolve-zdroje.html": {
+        "internal MCP workflow reference": {"mcp"},
+        "public GitHub account/repo URL": {"github.com/samuelgursky/davinci-resolve-mcp"},
+    },
     # smart-home/blog.html used to be allowlisted for a workstation path from a
     # devlog entry. The text no longer contains it (re-checked 2026-09-12, zero
     # occurrences anywhere in the repo), so the entry was dropped rather than

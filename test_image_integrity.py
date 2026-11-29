@@ -84,6 +84,12 @@ def check_svg(path, findings):
     h = root.get("height")
     vb = root.get("viewBox")
     if not vb and not (w and h):
+        # Sprite sheet (<use href="...#id">): the root is never rendered itself,
+        # each <symbol> carries its own viewBox.
+        symbols = [e for e in root.iter() if e.tag.split("}")[-1] == "symbol"]
+        if symbols and all(s.get("viewBox") for s in symbols):
+            findings.append((path, "PASS", f"svg sprite ({len(symbols)} symbols, each with viewBox)"))
+            return
         findings.append((path, "FAIL", "no viewBox and no width/height -- zero-size risk"))
         return
     findings.append((path, "PASS", f"valid svg (viewBox={vb!r} width={w!r} height={h!r})"))

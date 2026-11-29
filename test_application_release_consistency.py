@@ -9,8 +9,8 @@ attribute) remains the single source of truth for the REAL current version/URL, 
 is what this test verifies against the manifest -- not the static fallback text.
 
 Verifies, per app:
-  1. Dynamic wiring attributes exist (data-*-ver template, data-*-dl marker) on both
-     the index card and (where applicable) the detail page.
+  1. The dynamic version attribute (data-*-ver template) exists on both the index
+     card and (where applicable) the detail page.
   2. The version-attr TEMPLATE (e.g. "v{v}") correctly renders to the current
      manifest version when {v} is substituted -- i.e. the template itself is sound,
      not that the static pre-JS text happens to equal it (V3 checked the latter;
@@ -19,12 +19,10 @@ Verifies, per app:
      (must be a generic string like "Aktuální beta" / "aktuální verze") -- a
      hardcoded fallback version is exactly the staleness risk this test exists to
      catch.
-  4. The static/fallback download href is NOT a versioned installer URL (must be a
-     stable, never-stale destination such as the GitHub releases index) -- never a
-     link to a specific, eventually-stale .exe/.dmg asset.
-  5. The page's JS re-sets both href AND the `download` attribute when the manifest
-     fetch succeeds (checked via source-level presence, not execution -- this repo
-     has no headless-JS harness wired into this test suite).
+  4. V5: installers are no longer publicly downloadable (the installer is handed
+     over personally; installed apps then self-update). The page must therefore not
+     link to any installer asset (.exe/.dmg/releases download path) -- neither via a
+     data-*-dl button nor a plain href.
 Note: this test deliberately does NOT do a page-wide scan for "any leftover version
 number string" -- these pages have legitimate historical changelog/devlog prose
 ("od verze 1.2.13...", "v1.2.24-1.2.28 -- ...") that mentions past version numbers
@@ -153,39 +151,21 @@ def check_app(key, cfg, manifest, findings):
                 findings.append((key, "FAIL", f"{f}: fallback text {fallback_text!r} contains a hardcoded version number -- must be generic (e.g. 'Aktuální beta')"))
                 ok = False
 
-        # 4: fallback download href must NOT be a versioned/stale-prone asset URL
+        # 4: installers are no longer publicly downloadable (handed over personally),
+        # so a page must not link to an installer asset -- neither via a data-*-dl
+        # button nor a plain href.
         dl_hrefs = extract_hrefs(html, cfg["dl_attr"])
-        if not dl_hrefs:
-            findings.append((key, "FAIL", f"{f}: no download link with {cfg['dl_attr']}"))
-            ok = False
-        for href in dl_hrefs:
+        if cfg.get("dl_attr_mac"):
+            dl_hrefs += extract_hrefs(html, cfg["dl_attr_mac"])
+        dl_hrefs += [h for h in re.findall(r'href="([^"]*)"', html)
+                     if any(marker in h for marker in STALE_HREF_MARKERS)]
+        for href in sorted(set(dl_hrefs)):
             if any(marker in href for marker in STALE_HREF_MARKERS):
-                findings.append((key, "FAIL", f"{f}: fallback download href {href!r} points at a specific installer asset -- must be a stable releases-index link instead"))
-                ok = False
-
-        # 5: JS must re-set both href and the download attribute on success.
-        # The wiring uses a shared upd(key,verAttr,dlAttr) helper (one function body
-        # handling all apps), so the setAttribute("download",...) call is NOT
-        # textually adjacent to each app's specific data-*-dl string -- check that
-        # both the per-app dl_attr wiring call AND the shared download-attribute
-        # reset logic are present in the file, not that they're near each other.
-        has_dl_wiring_call = bool(re.search(r'["\']\[?' + re.escape(cfg["dl_attr"]) + r'\]?["\']', html))
-        has_download_reset = 'setAttribute("download"' in html
-        if not (has_dl_wiring_call and has_download_reset):
-            findings.append((key, "FAIL", f"{f}: JS does not appear to wire {cfg['dl_attr']} up with a download-attribute reset on successful manifest fetch"))
-            ok = False
-
-        # mac .dmg link (budline only): permanent filename, NOT subject to the stale-href
-        # check, but must exist on the DETAIL page specifically (the index card only has
-        # a Windows download button by design -- no mac link is expected there).
-        if cfg.get("dl_attr_mac") and entry.get("url_mac") and f == cfg.get("detail_file"):
-            mac_hrefs = extract_hrefs(html, cfg["dl_attr_mac"])
-            if not mac_hrefs:
-                findings.append((key, "FAIL", f"{f}: no mac download link with {cfg['dl_attr_mac']}"))
+                findings.append((key, "FAIL", f"{f}: public installer link {href!r} -- installers are handed over personally, not downloadable from the web"))
                 ok = False
 
     if ok:
-        findings.append((key, "PASS", f"dynamic wiring sound, fallback is generic/safe, no stale strings (manifest version {version})"))
+        findings.append((key, "PASS", f"dynamic version wiring sound, fallback is generic, no public installer link (manifest version {version})"))
 
 
 def main():
