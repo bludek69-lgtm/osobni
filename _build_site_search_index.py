@@ -40,9 +40,10 @@ for node in ET.parse(ROOT/'sitemap.xml').iter():
    for offset in range(0,len(text),1000):
     chunk=text[offset:offset+1200].strip()
     if len(chunk)>=3:records.append({**current,'text':chunk})
- for tag in main.find_all(['h1','h2','h3','p','li','figcaption','img']):
+ for tag in main.find_all(['h1','h2','h3','h4','p','li','figcaption','img']):
   if tag.find_parent(['p','li','figcaption']):continue
-  if tag.name in ('h1','h2','h3'):
+  if tag.name=='h4' and not tag.find_parent('article',id=re.compile(r'^film-')):continue
+  if tag.name in ('h1','h2','h3','h4'):
    save(); section=tag.get_text(' ',strip=True)
    anchor=tag.get('id') or next((x.get('id') for x in tag.parents if x is not main and x.name in ('section','article') and x.get('id')),None)
    current={'title':title,'section':section,'url':url.path+('#'+anchor if anchor else ''),'lang':lang,'text':''}

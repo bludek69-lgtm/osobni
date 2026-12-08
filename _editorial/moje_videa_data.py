@@ -9,7 +9,7 @@ Odkaz None = bez odkazu na článek. Zástupné díly série mají youtube_id No
 CORLEONE = [
     ("DxnrHMS6vlI", 1065, "/zdroje/corleone-dil-01-fotografie.html",
      "Díl 1: Bomba v Corleone (1943–1958)", "Episode 1: The bomb in Corleone (1943–1958)", "Episodio 1: La bomba a Corleone (1943–1958)"),
-    (None, 0, None, "Díl 2: Luciano Liggio a mladí vlci", "Episode 2: Luciano Liggio and the young wolves", "Episodio 2: Luciano Liggio e i giovani lupi"),
+    ('3tHfhBnZxoY', 1082, '/zdroje/corleone-dil-02-fotografie.html', 'Díl 2: Luciano Liggio a mladí vlci (1958–1974)', 'Episode 2: Luciano Liggio and the young wolves (1958–1974)', 'Episodio 2: Luciano Liggio e i giovani lupi (1958–1974)'),
     (None, 0, None, "Díl 3: Králové heroinu", "Episode 3: The heroin kings", "Episodio 3: I re dell’eroina"),
 ] + [(None, 0, None, "Díl %d" % n, "Episode %d" % n, "Episodio %d" % n) for n in range(4, 10)]
 
@@ -17,10 +17,11 @@ BERLIN = ("EK9T4Ua1kYc", 2266, None,
           "Berlín: 28 let na hranici svobody", "Berlin: 28 years on the border of freedom", "Berlino: 28 anni sul confine della libertà")
 
 ITALIE = [
+    ('b-nDGTyGdbY', 2134, '/blog/toskansko-vsemi-smysly/', 'Toskánsko: 36 míst od Val d’Orcia po Elbu', 'Tuscany: 36 places from the Val d’Orcia to Elba', 'Toscana: 36 luoghi dalla Val d’Orcia all’Elba'),
+    ('aUEEq2cfaYo', 721, '/zdroje/italska-kava-fotografie.html', 'Jak se opravdu pije káva v Itálii? Espresso, cappuccino a české omyly', 'How Italians really drink coffee: espresso, cappuccino and Czech misconceptions', 'Come si beve davvero il caffè in Italia: espresso, cappuccino ed equivoci cechi'),
     ("iMRAilHSb6M", 399, "/blog/amalfi/", "Amalfi z moře i z uliček: přístav, katedrála a příběh kompasu", "Amalfi from the sea and its alleys: harbour, cathedral and the story of the compass", "Amalfi dal mare e dai vicoli: il porto, il duomo e la storia della bussola"),
     ("1yQyAeOyAcc", 745, "/blog/benatky/", "Benátky od vody: lodí přes lagunu až na náměstí svatého Marka", "Venice from the water: by boat across the lagoon to St Mark’s Square", "Venezia dall’acqua: in barca attraverso la laguna fino a piazza San Marco"),
     ("yaCG9vW9E8s", 512, "/blog/siena/", "Siena pěšky: od úzkých uliček ke katedrále a Piazza del Campo", "Siena on foot: from narrow lanes to the cathedral and Piazza del Campo", "Siena a piedi: dai vicoli al duomo e a Piazza del Campo"),
-    ("vgt36LdshZ0", 1950, "/blog/toskansko-vsemi-smysly/", "Toskánsko – Itálie všemi smysly (1. díl)", "Tuscany – Italy with all the senses (part 1)", "Toscana – l’Italia con tutti i sensi (parte 1)"),
     ("n_8BtNz0RiQ", 213, "/blog/val-d-orcia-crete-senesi/", "Val d’Orcia a Crete Senesi: toskánské kopce a cypřišové cesty", "Val d’Orcia and Crete Senesi: Tuscan hills and cypress roads", "Val d’Orcia e Crete Senesi: colline toscane e strade di cipressi"),
     ("9l7TWwhdBkE", 295, "/blog/montepulciano/", "Montepulciano: vinné sklepy a neobvyklý strážce hodin", "Montepulciano: wine cellars and an unusual clock keeper", "Montepulciano: cantine e un insolito guardiano dell’orologio"),
     ("xhMvP3rZP6g", 481, "/blog/saturnia-bagni-san-filippo/", "Saturnia a San Filippo: přírodní termály a Bílá velryba", "Saturnia and San Filippo: natural hot springs and the White Whale", "Saturnia e San Filippo: terme naturali e la Balena Bianca"),
@@ -43,6 +44,9 @@ ITALIE = [
 ]
 
 CESKO = [
+    ('MfdcNesl33U', 487, '/zdroje/vanoce-na-ceske-vesnici-fotografie.html', 'Vánoce na české vesnici: zvyky, které už skoro nikdo nezná', 'Christmas in Czech villages: customs that are almost forgotten', 'Il Natale nei villaggi cechi: usanze quasi dimenticate'),
+    ('awAkfoJgz7A', 466, '/zdroje/kde-se-natacely-pohadky-fotografie.html', 'Kde se natáčely české pohádky?', 'Where were Czech fairy-tale films shot?', 'Dove sono state girate le fiabe del cinema ceco?'),
+    ('0uh8kscsrsk', 564, None, 'Ze skalní poustevny do podzemí Koněprus', 'From a rock hermitage to the Koněprusy caves', 'Da un eremo nella roccia alle grotte di Koněprusy'),
     ("KIXA5yxV6-U", 487, "/blog/cesky-raj/", "Český ráj: mezi skalami, Troskami a místy českých pohádek", "Bohemian Paradise: among rocks, Trosky castle and Czech fairy-tale locations", "Paradiso boemo: tra rocce, il castello di Trosky e i luoghi delle fiabe ceche"),
     ("R14zv70M-uE", 727, "/blog/krkonosske-boudy/", "Krkonošské boudy: život v horách, zaniklé domovy a lidské osudy", "Mountain huts of the Krkonoše: life in the mountains, lost homes and human stories", "Le baite dei Monti dei Giganti: vita in montagna, case scomparse e destini umani"),
     ("ojMSQ78NK8A", 523, "/blog/kozakov/", "Kozákov z dronu: rozhledna nad krajinou Českého ráje", "Kozákov from a drone: a lookout tower above the Bohemian Paradise", "Kozákov dal drone: una torre panoramica sul Paradiso boemo"),
@@ -54,6 +58,10 @@ CESKO = [
 ]
 
 EVROPA = [
+    ('rP16Gis79uA', 2886, '/zdroje/recko-skalnate-ostrovy-fotografie.html', 'Řecko bez davů: 9 skalnatých ostrovů Kyklad a Dodekanésu', 'Greece away from the crowds: nine rocky islands in the Cyclades and Dodecanese', 'Grecia lontano dalla folla: nove isole rocciose delle Cicladi e del Dodecaneso'),
+    ('JxCUc4Ztz6E', 2691, '/zdroje/recko-zelene-ostrovy-fotografie.html', 'Zelené Řecko bez davů: 6 ostrovů s borovicemi, prameny a stínem', 'Green Greece away from the crowds: six islands with pines, springs and shade', 'Grecia verde lontano dalla folla: sei isole tra pini, sorgenti e ombra'),
+    ('8tzRJ9Pltms', 790, '/zdroje/titicaca-film-1-fotografie.html', 'Titicaca 1: Ostrovy z rákosu a chrámy Slunce', 'Titicaca 1: Reed islands and temples of the Sun', 'Titicaca 1: Isole di canne e templi del Sole'),
+    ('wbdoqDWC_sI', 836, '/zdroje/titicaca-film-2-fotografie.html', 'Titicaca 2: Kamenná města a mizející jezero', 'Titicaca 2: Stone cities and a disappearing lake', 'Titicaca 2: Città di pietra e un lago che scompare'),
     ("LyomY8K6vxw", 2133, "/blog/evropa-fotograficka-cesta/", "Moje cesty Evropou: města, hory a pobřeží očima řidiče autobusu", "My travels across Europe: cities, mountains and coasts through a bus driver’s eyes", "I miei viaggi in Europa: città, montagne e coste con gli occhi di un autista di autobus"),
     ("6FcCOzXDEZ8", 491, "/blog/s-kapelou-do-nemecka/", "S kapelou do Německa – vzpomínky řidiče autobusu (1998)", "On tour in Germany with a band – a bus driver’s memories (1998)", "In Germania con una band – ricordi di un autista di autobus (1998)"),
     ("dNqBzx2iZoA", 311, "/blog/petrohrad/", "Petrohrad z mých cest: památky, Něva a jízda městem", "St Petersburg from my travels: landmarks, the Neva and a drive through the city", "San Pietroburgo dai miei viaggi: monumenti, la Neva e un giro in città"),

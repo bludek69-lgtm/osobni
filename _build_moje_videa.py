@@ -131,11 +131,11 @@ def card(lang, item, meta=None):
     if path:
         href, label = link_for(lang, path)
         actions += ' <a class="btn-mini secondary" href="%s">%s</a>' % (href, E(label))
-    return ('<article class="video-card" data-description="" data-title="%s" data-video-id="%s">\n'
+    return ('<article class="video-card" data-description="" data-title="%s" data-video-id="%s" id="film-%s">\n'
             '<div aria-hidden="true" class="thumb" style="background-image:url(\'https://img.youtube.com/vi/%s/hqdefault.jpg\')"></div>\n'
             '<div class="body"><h4>%s</h4><p>%s · %s</p>\n'
             '<div class="actions">%s</div>\n</div>\n</article>\n') % (
-        E(title), vid, vid, E(title), E(meta or t["meta"]), dur(sec), actions)
+        E(title), vid, vid, vid, E(title), E(meta or t["meta"]), dur(sec), actions)
 
 
 def grid(lang, items, meta=None):
