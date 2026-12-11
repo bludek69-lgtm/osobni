@@ -32,7 +32,7 @@ COPY_EDITS={
 }
 MANUAL = {
  'en': {
-  'Apulie':'Apulia','Basilicata':'Basilicata','Furlansko':'Friuli Venezia Giulia','Ligurie':'Liguria',
+  'Alba':'Alba','Apulie':'Apulia','Basilicata':'Basilicata','Furlansko':'Friuli Venezia Giulia','Ligurie':'Liguria',
   'Lombardie':'Lombardy','Piemont':'Piedmont','Sardinie':'Sardinia','Sicílie':'Sicily',
   'Toskánsko':'Tuscany','Umbrie':'Umbria','Abruzzo':'Abruzzo','Lazio':'Lazio',
   'Z kabiny autobusu': 'From the bus cab', 'do kódu': 'to code',
@@ -46,7 +46,7 @@ MANUAL = {
   'O mně': 'About me', 'Přeskočit na obsah': 'Skip to content',
  },
  'it': {
-  'Apulie':'Puglia','Basilicata':'Basilicata','Furlansko':'Friuli Venezia Giulia','Ligurie':'Liguria',
+  'Alba':'Alba','Apulie':'Puglia','Basilicata':'Basilicata','Furlansko':'Friuli Venezia Giulia','Ligurie':'Liguria',
   'Lombardie':'Lombardia','Piemont':'Piemonte','Sardinie':'Sardegna','Sicílie':'Sicilia',
   'Toskánsko':'Toscana','Umbrie':'Umbria','Abruzzo':'Abruzzo','Lazio':'Lazio',
   'Z kabiny autobusu': 'Dalla cabina dell’autobus', 'do kódu': 'al codice',
