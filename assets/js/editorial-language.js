@@ -7,8 +7,11 @@
  fetch('/assets/data/editorial-runtime-'+lang+'.json?v=20261117-editorial')
  .then(r=>{if(!r.ok)throw new Error('Local language data unavailable');return r.json();})
  .then(dict=>{
-  const fragments=Object.keys(dict).filter(s=>s!==dict[s]&&s.length>=4&&s.length<300&&!/[_#{}=<>\\]/.test(s)).sort((a,b)=>b.length-a.length);
-  const protectedNames=['Budinský Luděk','Luděk Budinský','Luděk','Cestovatel69','cestovatel69','Homey Pro 2026','Homey Pro','Portfolio Tracker','Italia Travel Planner','AUTO VÝBĚR','BudLine Panel','Smart Home','Config Center','Resident Auditor','App Tester'];
+  // Partial (in-sentence) replacement only for keys with non-ASCII letters, i.e. real Czech.
+  // ASCII keys such as "time", "date", "nearest" or "Garda" also occur in finished English
+  // or Italian prose and were corrupted ("time" → "team"). Whole-text matches stay unchanged.
+  const fragments=Object.keys(dict).filter(s=>s!==dict[s]&&s.length>=4&&s.length<300&&!/[_#{}=<>\\]/.test(s)&&/[^\x00-\x7F]/.test(s)).sort((a,b)=>b.length-a.length);
+  const protectedNames=['Budinský Luděk','Luděk Budinský','Luděk','Hrubá Skála','Cestovatel69','cestovatel69','Homey Pro 2026','Homey Pro','Portfolio Tracker','Italia Travel Planner','AUTO VÝBĚR','BudLine Panel','Smart Home','Config Center','Resident Auditor','App Tester'];
   const word=c=>!!c&&/[\p{L}\p{N}_]/u.test(c);
   function translated(value){
    const text=normalize(value);
