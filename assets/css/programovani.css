@@ -1,0 +1,33 @@
+/* Stránka „Moje cesta programováním" (/zaliby/programovani/) */
+.coding-page .app-hero { grid-template-columns: 1fr; max-width: 52rem; }
+.coding-timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .75rem; margin: 2rem 0 1rem; }
+.coding-timeline a { display: block; padding: .9rem 1rem; border: 1px solid var(--border, rgba(127,127,127,.35)); border-radius: 10px; text-decoration: none; color: inherit; line-height: 1.35; }
+.coding-timeline a strong { display: block; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; opacity: .75; }
+.coding-timeline a:hover { border-color: currentColor; }
+.coding-era { margin: 3.5rem 0; scroll-margin-top: 5rem; }
+.coding-era h2 { scroll-margin-top: 5rem; margin-top: .2rem; }
+.coding-era__intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 2rem; align-items: start; }
+.coding-year { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+.coding-photo { margin: 0; }
+.coding-photo img { width: 100%; height: auto; border-radius: 10px; display: block; background: #fff; }
+.coding-page .coding-photo figcaption { display: block; font-size: .82rem; opacity: .8; margin-top: .45rem; }
+.coding-page .coding-photo figcaption a { display: inline; }
+.coding-page .coding-code figcaption { display: block; }
+.coding-code { margin: 1.5rem 0 0; min-width: 0; }
+.coding-code figcaption { font-size: .88rem; font-weight: 600; margin-bottom: .45rem; }
+.coding-code pre { margin: 0; font-size: .86rem; line-height: 1.5; border-radius: 8px; }
+.editorial-site .coding-code--zx81 pre { background: #f4f4f0; color: #111; border: 3px solid #111; }
+.editorial-site .coding-code--atari pre { background: #1d3b8f; color: #c9d8ff; }
+.editorial-site .coding-code--asm pre { background: #0b2464; color: #e8eeff; }
+.editorial-site .coding-code--dos pre { background: #0000a8; color: #ffff55; }
+.editorial-site .coding-code--py pre { background: #1e1e2e; color: #cdd6f4; }
+.coding-code-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1.25rem; }
+.coding-note { font-size: .9rem; opacity: .85; margin-top: .8rem; }
+.coding-era > .app-actions { margin-top: 1.5rem; }
+@media (max-width: 760px) {
+  .coding-era__intro { grid-template-columns: 1fr; gap: 1rem; }
+  .coding-code pre { font-size: .78rem; padding: 14px; }
+}
+.coding-today { margin: 1.5rem 0; }
+.coding-sub { margin-top: 2rem; }
+.editorial-site .coding-code--qb pre { background: #0000a8; color: #e0e0e0; border: 2px solid #a8a8a8; }

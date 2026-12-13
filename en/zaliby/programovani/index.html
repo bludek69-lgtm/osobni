@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My programming journey — Luděk Budinský</title>
+<meta content="From a BASIC calculator on the Sinclair ZX81, through an accounting program and a text adventure on the Atari 800 XL and invoicing in PC FAND and QBasic on a 386, to today’s Python with AI. Computers and code samples." name="description"/>
+
+<meta content="My programming journey — Luděk Budinský" property="og:title"/>
+<meta content="ZX81, Atari 800 XL, a 386 PC with PC FAND and today Python with AI. How I have been learning to program since the 1980s." property="og:description"/>
+<meta content="https://cestovatel69.cz/zaliby/programovani/img/zx81.jpg" property="og:image"/>
+<meta content="https://cestovatel69.cz/en/zaliby/programovani/" property="og:url"/>
+<meta content="article" property="og:type"/>
+<link href="/assets/css/style.css?v=20261116-navsearch" rel="stylesheet"/>
+<link href="/favicon.ico" rel="icon"/>
+<link href="/assets/css/app-showcase.css?v=20261030-all-apps" rel="stylesheet"/><link href="/assets/css/language-navigation.css?v=20261030-jazyky" rel="stylesheet"/>
+<link href="https://cestovatel69.cz/en/zaliby/programovani/" rel="canonical"/><link href="https://cestovatel69.cz/zaliby/programovani/" hreflang="cs" rel="alternate"/><link href="https://cestovatel69.cz/en/zaliby/programovani/" hreflang="en" rel="alternate"/><link href="https://cestovatel69.cz/it/zaliby/programovani/" hreflang="it" rel="alternate"/><link href="https://cestovatel69.cz/zaliby/programovani/" hreflang="x-default" rel="alternate"/><link href="/assets/css/editorial-preview.css?v=20261117-editorial" rel="stylesheet"/><link href="/assets/css/editorial-site.css?v=20261117-spacing-1" rel="stylesheet"/><script defer="" src="/assets/js/editorial-ui.js?v=20261117-editorial"></script>
+<link href="/assets/css/programovani.css?v=20261213-retro" rel="stylesheet"/>
+</head>
+<body class="theme-home app-showcase app-detail editorial-preview editorial-site editorial-hub coding-page">
+<header class="site-header">
+<div class="site-header__inner">
+<a class="brand" href="/en/">
+<span class="brand-dot"></span>
+      Luděk
+    </a>
+<nav aria-label="Page language" class="lang-switcher"><a href="/zaliby/programovani/" hreflang="cs" lang="cs">CS</a><a aria-current="page" href="/en/zaliby/programovani/" hreflang="en" lang="en">EN</a><a href="/it/zaliby/programovani/" hreflang="it" lang="it">IT</a></nav>
+<button aria-expanded="false" aria-label="Open the menu" class="nav-toggle">☰</button>
+<nav aria-label="Main navigation" class="nav">
+<a href="/en/">Home</a>
+<a href="/en/aplikace/">My apps</a>
+<a href="/en/finance/">Finance</a>
+<a href="/en/cestovani/">Travel</a>
+<a href="/en/cestovani/italie/">Italy</a>
+<a href="/en/zaliby/rybareni/">Fishing</a>
+<a href="/en/smart-home/">Smart Home</a>
+<a href="/en/ai.html">AI</a>
+<a href="/en/cestovani/uzitecne-odkazy/">Useful links</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<a class="app-back" href="/en/o-mne.html">← About me and other hobbies</a>
+<section aria-labelledby="coding-title" class="hero app-hero"><div><span class="hero-accent">Hobbies · Programming</span><h1 id="coding-title">My programming journey</h1>
+<p class="hero-sub">I have been programming since the 1980s. I started with a calculator in BASIC on a Sinclair ZX81, moved on to an accounting program and a text adventure on the Atari 800 XL invoicing in PC FAND and tinkering in QBasic on a 386. Today I write Python, with artificial intelligence as my partner.</p>
+<div class="app-actions"><a class="app-action app-action--primary" href="#zx81">Walk through the timeline ↓</a><a class="app-action" href="/en/aplikace/">What I build today →</a></div></div>
+</section>
+
+<nav aria-label="Timeline" class="coding-timeline"><a href="#zx81"><strong>1980s</strong> Sinclair ZX81</a><a href="#atari"><strong>1980s</strong> Atari 800 XL</a><a href="#pc386"><strong>1990s</strong> 386 PC: PC FAND and QBasic</a><a href="#dnes"><strong>Today</strong> Python with AI</a></nav>
+
+<section aria-labelledby="zx81" class="coding-era">
+<div class="coding-era__intro">
+<figure class="coding-photo"><img alt="Sinclair ZX81 seen from above" decoding="async" height="1063" loading="lazy" src="/zaliby/programovani/img/zx81.jpg" width="1200"/><figcaption>Sinclair ZX81. Photo: Journey234, <a href="https://commons.wikimedia.org/wiki/File:Sinclair_ZX81.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, public domain.</figcaption></figure>
+<div class="prose">
+<p class="coding-year">1980s</p>
+<h2 id="zx81">Sinclair ZX81: a calculator in BASIC</h2>
+<p>A small black box with a membrane keyboard, 1 KB of memory and a TV set as the screen. Programs were saved to cassette tape, and each command word was typed with a single key — PRINT, INPUT or GOTO appeared in full with one press.</p>
+<p>My first program was a calculator. It asked for two numbers and an operation and printed the result. It sounds simple today, but back then it was a small miracle: the computer did exactly what I had written.</p>
+<p>But as soon as the computer was switched off, <strong>everything was gone</strong>. The program lived only in memory, and if I wanted it again, I had to type it all in from the first line. That is how I learned to write short code and think ahead.</p>
+</div>
+</div>
+<figure class="coding-code coding-code--zx81"><figcaption>Sample: a calculator in Sinclair BASIC (ZX81)</figcaption>
+<pre><code>10 REM KALKULACKA
+20 PRINT "PRVNI CISLO?"
+30 INPUT A
+40 PRINT "OPERACE (+ - * /)?"
+50 INPUT O$
+60 PRINT "DRUHE CISLO?"
+70 INPUT B
+80 IF O$="+" THEN LET V=A+B
+90 IF O$="-" THEN LET V=A-B
+100 IF O$="*" THEN LET V=A*B
+110 IF O$="/" THEN GOTO 200
+120 PRINT A;O$;B;"=";V
+130 PAUSE 250
+140 CLS
+150 GOTO 20
+200 IF B=0 THEN GOTO 250
+210 LET V=A/B
+220 GOTO 120
+250 PRINT "NULOU DELIT NELZE"
+260 GOTO 130</code></pre></figure>
+</section>
+
+<section aria-labelledby="atari" class="coding-era">
+<div class="coding-era__intro">
+<figure class="coding-photo"><img alt="Atari 800 XL computer" decoding="async" height="612" loading="lazy" src="/zaliby/programovani/img/atari-800xl.jpg" width="1200"/><figcaption>Atari 800 XL. Photo: Evan-Amos, <a href="https://commons.wikimedia.org/wiki/File:Atari-800XL.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>.</figcaption></figure>
+<div class="prose">
+<p class="coding-year">1980s</p>
+<h2 id="atari">Atari 800 XL: accounting, a text adventure and assembler</h2>
+<p>The Atari 800 XL already had 64 KB of memory, a proper keyboard and BASIC built in. On it I wrote my first <strong>accounting program</strong> — income, expenses and balance — and, just for fun, a <strong>text adventure</strong> where the player moved between places by typing commands such as SEVER (north) or JIH (south).</p>
+<p>When BASIC was not enough, I turned to <strong>assembler</strong> for the 6502 processor. A few bytes of machine code could do what BASIC was too slow for — such as recolouring the screen instantly.</p>
+<h3>Cassette tapes, patience and turbo</h3>
+<p>Everything was saved to <strong>cassette tape</strong>. The standard Atari recorder ran at 600 baud, so loading a longer program took many minutes and often ended in an error — and then it was back to the start. A big relief came with <strong>turbo</strong>: Turbo 2000, a recorder modification widespread in Czechoslovakia, sped transfers up to roughly 2,270 baud, about four times faster.</p>
+<p>Reliability was still not a given. Loading often failed on me, and it even depended on the <strong>temperature in the room</strong>. Anyone who loaded programs from tape back then knows how happy the word READY at the end could make you.</p>
+</div>
+</div>
+<div class="coding-code-grid">
+<figure class="coding-code coding-code--atari"><figcaption>Sample: a simple accounting journal in Atari BASIC</figcaption>
+<pre><code>10 REM *** UCETNI DENIK ***
+20 DIM D$(8),P$(20)
+30 PRIJ=0:VYD=0
+40 ? CHR$(125):? "UCETNI DENIK - ATARI 800XL"
+50 ? "DATUM (NEBO KONEC)";:INPUT D$
+60 IF D$="KONEC" THEN 200
+70 ? "POPIS";:INPUT P$
+80 ? "CASTKA (+PRIJEM/-VYDAJ)";:INPUT C
+90 IF C&gt;0 THEN PRIJ=PRIJ+C
+100 IF C&lt;0 THEN VYD=VYD-C
+110 GOTO 50
+200 ? :? "PRIJMY:   ";PRIJ
+210 ? "VYDAJE:   ";VYD
+220 ? "ZUSTATEK: ";PRIJ-VYD</code></pre></figure>
+<figure class="coding-code coding-code--atari"><figcaption>Sample: the start of a text adventure in Atari BASIC</figcaption>
+<pre><code>10 REM *** TEXTOVA HRA ***
+20 DIM V$(10)
+30 M=1
+40 IF M=1 THEN ? "STOJIS V TEMNEM LESE. CESTA VEDE NA SEVER."
+50 IF M=2 THEN ? "JSI U STARE CHATY. DVERE JSOU ZAMCENE."
+60 ? "CO UDELAS";:INPUT V$
+70 IF V$="SEVER" AND M=1 THEN M=2:GOTO 40
+80 IF V$="JIH" AND M=2 THEN M=1:GOTO 40
+90 ? "TO NEJDE.":GOTO 60</code></pre></figure>
+</div>
+<figure class="coding-code coding-code--asm"><figcaption>Sample: 6502 assembler — recolouring the screen, called from BASIC with X=USR(1536)</figcaption>
+<pre><code>        *= $0600        ; strojovy kod na adrese 1536
+        PLA             ; USR uklada pocet parametru - odebrat
+        LDA #$94        ; tmave modra
+        STA $02C6       ; COLOR2 = barva pozadi textu
+        LDA #$0E
+        STA $02C5       ; COLOR1 = jas pisma
+        RTS             ; navrat do BASICu</code></pre></figure>
+</section>
+
+<section aria-labelledby="pc386" class="coding-era">
+<div class="coding-era__intro">
+<figure class="coding-photo"><img alt="Personal computer with a 386 processor and a CRT monitor" decoding="async" height="1200" loading="lazy" src="/zaliby/programovani/img/pc-386.jpg" width="1200"/><figcaption>Illustrative photo: Compaq Deskpro 386. Photo: Tecnoxarxa, <a href="https://commons.wikimedia.org/wiki/File:Compaq_Deskpro_386_16Mhz_edit.jpg" rel="noopener" target="_blank">Wikimedia Commons</a>, CC0.</figcaption></figure>
+<div class="prose">
+<p class="coding-year">1990s</p>
+<h2 id="pc386">386 PC and PC FAND: invoices and an angler’s catch summary</h2>
+<p>The 386 PC running MS-DOS brought “real” work. I programmed in <strong>PC FAND</strong> — a Czech database and development environment that was very widespread in the Czech Republic in the 1990s. Its name comes from its data types: <strong>F</strong>ixpoint, <strong>A</strong>lphanumeric, <strong>N</strong>umeric, <strong>D</strong>ate (Datum). The language resembled Pascal, and well-known Czech accounting programs were built in FAND.</p>
+<p>In it I wrote my <strong>first invoicing program</strong> and a <strong>fishing catch log</strong>: record every fish caught — date, fishing ground, species, count and weight — and at the end of the year let the program compile the annual summary.</p>
+</div>
+</div>
+<figure class="coding-code coding-code--dos"><figcaption>Illustrative, simplified sample in the style of PC FAND — catch log and annual summary</figcaption>
+<pre><code>{ soubor ULOVKY - evidence ulovku }
+Datum    : D;          { datum ulovu         }
+Revir    : A,6;        { cislo reviru        }
+Druh     : A,15;       { kapr, stika, candat }
+Kusu     : F,2;        { pocet kusu          }
+Vaha     : F,5.2;      { vaha v kg           }
+
+{ sestava ROCNI_SUMAR - soucty za rok }
+skupina Revir, Druh
+  tisk Revir, Druh, soucet(Kusu), soucet(Vaha)
+celkem soucet(Kusu), soucet(Vaha)</code></pre></figure>
+<p class="coding-note">I no longer have the original source code from the floppy disks, so this sample is only indicative. It shows the principle: a file definition with the F, A, N, D types and a report that totals catches by fishing ground and species. More on the history of PC FAND (in Czech) at <a href="https://www.root.cz/clanky/pc-fand-historie-slavne-ceske-databaze-z-90-let-ktera-neprezila-nastup-sql/" rel="noopener" target="_blank">Root.cz</a>.</p>
+<h3 class="coding-sub">And QBasic too</h3>
+<p class="coding-sub-text">On the 386 I also played around in <strong>QBasic</strong>, which came with MS-DOS from version 5.0. No great works, just little things for fun — such as <strong>checking Sportka</strong>, the Czech lottery: I entered my numbers and the drawn numbers and the program counted how many I had guessed.</p>
+<figure class="coding-code coding-code--qb"><figcaption>Sample: checking Sportka lottery numbers in QBasic</figcaption>
+<pre><code>' KONTROLA SPORTKY
+DIM tip(6), tah(6)
+CLS
+PRINT "Zadej svych 6 cisel:"
+FOR i = 1 TO 6: INPUT tip(i): NEXT i
+PRINT "Zadej 6 tazenych cisel:"
+FOR i = 1 TO 6: INPUT tah(i): NEXT i
+shody = 0
+FOR i = 1 TO 6
+  FOR j = 1 TO 6
+    IF tip(i) = tah(j) THEN shody = shody + 1
+  NEXT j
+NEXT i
+PRINT "Uhodl jsi"; shody; "cisel."
+IF shody &gt;= 3 THEN PRINT "Vyhra!" ELSE PRINT "Snad priste..."</code></pre></figure>
+</section>
+
+<section aria-labelledby="dnes" class="coding-era">
+<div class="prose">
+<p class="coding-year">Today</p>
+<h2 id="dnes">Python with artificial intelligence</h2>
+<p>Today I program mainly in <strong>Python</strong> and web technologies (JavaScript, HTML), with an <strong>AI assistant</strong> as a big help. The roles are clear: the idea, the brief and the checking are mine; the AI helps write code, find bugs and write tests and documentation. In a few evenings I can build what used to take weeks — and no tape can wipe anything any more, everything is in git.</p>
+</div>
+<div class="app-benefits coding-today">
+<article class="app-benefit"><h3>For my work as a driver</h3><p><strong>BudLine Panel</strong> — records of shifts and duty rosters, payroll data and payslip checks. An app for Windows and Mac.</p><p class="app-note"><a class="link" href="/en/aplikace/budline.html">BudLine Panel →</a></p></article>
+<article class="app-benefit"><h3>Finances</h3><p>A personal <strong>accounting ledger</strong> and a <strong>Portfolio Tracker</strong> for investments. The bookkeeping I once wrote on the Atari now does much more and runs locally.</p><p class="app-note"><a class="link" href="/en/aplikace/ucetni-kniha.html">Accounting ledger →</a></p></article>
+<article class="app-benefit"><h3>Food, travel and collecting</h3><p>A <strong>meal and meal-prep planner</strong> with macros and a shopping list, <strong>Italia Travel Planner</strong> for trips around Italy and a catalogue of my <strong>coin, banknote and stamp collection</strong> with AI recognition from photos.</p><p class="app-note"><a class="link" href="/en/aplikace/sbirka.html">Collection →</a></p></article>
+<article class="app-benefit"><h3>Smart home</h3><p>Lights, heating, blinds and morning routines on Homey Pro, my own scripts, <strong>Config Center</strong>, <strong>Energy Dashboard</strong> and a wall panel on a Raspberry Pi. A home <strong>Media Hub</strong> for the film library on my NAS.</p><p class="app-note"><a class="link" href="/en/smart-home/">Smart Home →</a></p></article>
+<article class="app-benefit"><h3>YouTube videos</h3><p>The <strong>Cestovatel69</strong> channel: with AI I prepare scripts from verified facts, an AI voice narrates the commentary, I edit in DaVinci Resolve and make subtitles in several languages.</p><p class="app-note"><a class="link" href="/en/videa/">My videos →</a></p></article>
+<article class="app-benefit"><h3>This website and testing</h3><p>The whole website in three languages (Czech, English, Italian) and my own checking tools: a <strong>universal app tester</strong> that clicks through an app by itself and watches for errors, and <strong>Resident Auditor</strong>, which rates the smart flat from real logs.</p><p class="app-note"><a class="link" href="/en/aplikace/app-tester.html">App tester →</a></p></article>
+</div>
+<div class="prose">
+<p>And the circle closes: the same catch summary I once wrote in PC FAND now takes just a few lines of Python.</p>
+</div>
+<figure class="coding-code coding-code--py"><figcaption>Sample: the annual catch summary in Python</figcaption>
+<pre><code>import csv
+from collections import defaultdict
+
+souhrn = defaultdict(lambda: {"kusu": 0, "kg": 0.0})
+
+with open("ulovky_2026.csv", encoding="utf-8") as f:
+    for radek in csv.DictReader(f):
+        klic = (radek["revir"], radek["druh"])
+        souhrn[klic]["kusu"] += int(radek["kusu"])
+        souhrn[klic]["kg"] += float(radek["vaha_kg"])
+
+for (revir, druh), s in sorted(souhrn.items()):
+    print(f"{revir:8} {druh:12} {s['kusu']:3} ks {s['kg']:6.1f} kg")</code></pre></figure>
+<div class="app-actions"><a class="app-action app-action--primary" href="/en/aplikace/">My apps →</a><a class="app-action" href="/en/ai.html">How I work with AI →</a><a class="app-action" href="/en/zaliby/rybareni/">My fishing →</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div>© Budinský Luděk · Personal website</div>
+<div class="footer-links">
+<a href="https://www.youtube.com/@cestovatel69" rel="noopener" target="_blank">YouTube @Cestovatel69</a>
+<a href="/en/o-mne.html">About me</a>
+<a href="/en/smart-home/">Smart Home website</a>
+<a href="/en/o-mne.html#kontakt">Contact and corrections</a><a href="/en/soukromi/">Privacy</a></div>
+</div>
+</footer>
+<script src="/assets/js/main.js?v=20261118-quality1"></script>
+</body>
+</html>
