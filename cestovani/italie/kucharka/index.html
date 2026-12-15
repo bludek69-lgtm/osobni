@@ -7,17 +7,18 @@
   <meta name="description" content="Interaktivní česká kuchařka s recepty a průvodcem kuchyní 20 italských regionů.">
   <title>Itálie na talíři – cesta 20 regiony | Cestovatel69</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./style.css?v=sofia-20261215">
-  <script src="./obsah.js" defer></script>
-  <script src="./recepty/sever.js" defer></script>
-  <script src="./recepty/stred.js" defer></script>
-  <script src="./recepty/jih.js" defer></script>
-  <script src="./recepty/zapad.js" defer></script>
-  <script src="./obrazky.js" defer></script>
-  <script src="./priprava.js" defer></script>
-  <script src="./giallozafferano.js" defer></script>
-  <script src="./mapa.js" defer></script>
-  <script src="./app.js?v=sofia-20261215" defer></script>
+  <link rel="stylesheet" href="./style.css?v=kucharka-20261215-3">
+  <script src="./obsah.js?v=kucharka-20261215-3" defer></script>
+  <script src="./nakup.js?v=kucharka-20261215-3" defer></script>
+  <script src="./recepty/sever.js?v=kucharka-20261215-3" defer></script>
+  <script src="./recepty/stred.js?v=kucharka-20261215-3" defer></script>
+  <script src="./recepty/jih.js?v=kucharka-20261215-3" defer></script>
+  <script src="./recepty/zapad.js?v=kucharka-20261215-3" defer></script>
+  <script src="./obrazky.js?v=kucharka-20261215-3" defer></script>
+  <script src="./priprava.js?v=kucharka-20261215-3" defer></script>
+  <script src="./giallozafferano.js?v=kucharka-20261215-3" defer></script>
+  <script src="./mapa.js?v=kucharka-20261215-3" defer></script>
+  <script src="./app.js?v=kucharka-20261215-3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Přejít na obsah</a>
@@ -37,6 +38,13 @@
   <main class="wrap" id="main" tabindex="-1">
     <noscript><h1>Itálie na talíři – cesta 20 regiony</h1><p>Interaktivní kuchařka potřebuje JavaScript. Přečtěte si také <a href="https://cestovatel69.cz/cestovani/italie/kuchyne.html">Italskou kuchyni na cestovatel69.cz</a>.</p></noscript>
   </main>
+  <dialog id="photo-preview" aria-labelledby="photo-preview-title">
+    <form method="dialog"><button class="secondary" autofocus>Zavřít fotografii</button></form>
+    <figure>
+      <img alt="">
+      <figcaption id="photo-preview-title"></figcaption>
+    </figure>
+  </dialog>
   <div id="announcement" class="sr-only" role="status"></div>
   <footer>
     <div class="wrap footer-inner">

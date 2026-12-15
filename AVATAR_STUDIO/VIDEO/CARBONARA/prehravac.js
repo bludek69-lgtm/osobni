@@ -6,6 +6,14 @@
   const data = window[video.dataset.cookbookVideo || 'carbonaraPlayback'];
   if (!data) return;
 
+  const language = document.createElement('p');
+  language.className = 'standalone-video-language';
+  const badge = document.createElement('span');
+  badge.className = 'video-language';
+  badge.textContent = 'Česky';
+  language.append(badge);
+  video.before(language);
+
   if ('VTTCue' in window) {
     const track = video.addTextTrack('captions', 'Čeština', 'cs');
     for (const [start, end, words] of data.captions) {

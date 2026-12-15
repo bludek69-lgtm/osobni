@@ -11,6 +11,34 @@
           "durationSeconds": 159,
           "evidence": "Předvaření brambor, restování cibule a slaniny, sestavení s Reblochonem, zapékání a podávání."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "torciglione-umbro": {
@@ -23,6 +51,21 @@
           "embedId": "sRnPxWIc5EY",
           "durationSeconds": 159,
           "evidence": "Mandlové těsto s bílky, tvarování hada, zdobení a pečení."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-almonds.webp",
+            "alt": "Celé mandle",
+            "note": "Surovina pro tento krok · Celé mandle",
+            "author": "cottonbro studio",
+            "url": "https://www.pexels.com/video/almonds-in-a-blender-6803191/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 1,55 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -37,6 +80,21 @@
           "durationSeconds": 50,
           "evidence": "Ručně krájené pappardelle, rajčatové kančí ragú a jejich spojení."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "baicoli-veneziani": {
@@ -49,6 +107,21 @@
           "embedId": "EKN03QUextE",
           "durationSeconds": 385,
           "evidence": "Příprava a kynutí těsta, první pečení, krájení a druhé pečení."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -66,6 +139,34 @@
           "title": "GialloZafferano – inspirace",
           "url": "https://ricette.giallozafferano.it/Panzanella.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/panzanella-ukazka-2.webp",
+            "alt": "Vymačkání přebytečné vody z namočeného chleba",
+            "note": "Ukázka techniky · vymačkání přebytečné vody z namočeného chleba",
+            "author": "Graziella Giannuzzi · Cucina con me Graziella",
+            "url": "https://www.youtube.com/watch?v=-jaG_L9Jj2A",
+            "license": "CC BY",
+            "licenseUrl": "https://support.google.com/youtube/answer/2797468?hl=cs",
+            "changes": "Snímek z videa v čase 52,8 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/panzanella-ukazka-3.webp",
+            "alt": "Promíchání chleba a zeleniny",
+            "note": "Promíchání chleba a zeleniny",
+            "author": "Alessia scrap & craft",
+            "url": "https://www.youtube.com/watch?v=-P2eIiCYstc",
+            "license": "CC BY",
+            "licenseUrl": "https://support.google.com/youtube/answer/2797468?hl=cs",
+            "changes": "Snímek z videa v čase 84,5 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pappa-al-pomodoro": {
@@ -81,6 +182,21 @@
         {
           "title": "Cucchiaio d’Argento – fotografie přípravy",
           "url": "https://www.cucchiaio.it/ricetta/ricetta-pappa-pomodoro/"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/pappa-al-pomodoro-ukazka-3.webp",
+            "alt": "Přidávání chleba do rajčatového základu",
+            "note": "Přidávání chleba do rajčatového základu",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 41 s, oříznutý, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -124,6 +240,47 @@
         {
           "title": "GialloZafferano – inspirace",
           "url": "https://www.giallozafferano.com/recipes/Pasta-alla-Norma.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/pasta-alla-norma-ukazka-2.webp",
+            "alt": "Nakrájej lilek",
+            "note": "Ukázka techniky · Nakrájej lilek",
+            "author": "Polina",
+            "url": "https://www.pexels.com/video/a-person-cutting-an-eggplant-into-slices-by-using-a-knife-5645058/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 6 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 3,
+          "photo": {
+            "file": "priprava/technika-eggplant.webp",
+            "alt": "Krájení lilku",
+            "note": "Ukázka techniky · Krájení lilku",
+            "author": "Polina",
+            "url": "https://www.pexels.com/video/a-person-cutting-an-eggplant-into-slices-by-using-a-knife-5645058/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 6 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -238,6 +395,21 @@
           "author": "GialloZafferano",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "cotoletta-alla-milanese": {
@@ -255,6 +427,34 @@
           "title": "GialloZafferano – Cotoletta alla milanese",
           "url": "https://ricette.giallozafferano.it/Cotoletta-alla-milanese.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/cotoletta-alla-milanese-ukazka-2.webp",
+            "alt": "Prošlehej vejce",
+            "note": "Ukázka techniky · Prošlehej vejce",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pizzoccheri-valtellinesi": {
@@ -271,6 +471,47 @@
           "title": "GialloZafferano – Pizzoccheri alla valtellinese",
           "url": "https://ricette.giallozafferano.it/Pizzoccheri-alla-valtellinese.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/pizzoccheri-valtellinesi-ukazka-1.webp",
+            "alt": "Připrav brambory",
+            "note": "Ukázka techniky · Připrav brambory",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "sciatt-valtellinesi": {
@@ -286,6 +527,34 @@
         {
           "title": "GialloZafferano – Sciatt valtellinesi",
           "url": "https://ricette.giallozafferano.it/Sciatt.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/sciatt-valtellinesi-ukazka-1.webp",
+            "alt": "Promíchej mouku s tekutinou",
+            "note": "Ukázka techniky · Promíchej mouku s tekutinou",
+            "author": "Taryn Elliott",
+            "url": "https://www.pexels.com/video/a-person-mixing-flour-using-a-whisk-6829217/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,2 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -309,6 +578,21 @@
           "title": "Cassoeula",
           "url": "https://www.giallozafferano.com/recipes/casoeula.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/cassoeula-lombarda-ukazka-2.webp",
+            "alt": "Loupání mrkve",
+            "note": "Ukázka techniky · loupání mrkve",
+            "author": "Ron Lach",
+            "url": "https://www.pexels.com/video/a-person-peeling-and-cutting-carrots-8466812/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "mondeghili-milanesi": {
@@ -331,6 +615,21 @@
           "title": "GialloZafferano – Mondeghili milanesi",
           "url": "https://ricette.giallozafferano.it/Mondeghili.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/mondeghili-milanesi-ukazka-3.webp",
+            "alt": "Smažení masových placiček",
+            "note": "Ukázka techniky · smažení masových placiček",
+            "author": "Efrem C.",
+            "url": "https://www.pexels.com/video/frying-meatballs-in-a-sizzling-pan-closeup-37191796/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "tortelli-di-zucca-mantovani": {
@@ -347,6 +646,21 @@
           "author": "Romano Tamani / Italia Squisita",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "torta-sbrisolona": {
@@ -362,6 +676,21 @@
         {
           "title": "GialloZafferano – Torta sbrisolona",
           "url": "https://ricette.giallozafferano.it/Torta-sbrisolona.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/torta-sbrisolona-ukazka-1.webp",
+            "alt": "Celé mandle do drobenkového těsta",
+            "note": "Surovina pro tento krok · Celé mandle do drobenkového těsta",
+            "author": "cottonbro studio",
+            "url": "https://www.pexels.com/video/almonds-in-a-blender-6803191/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 1,55 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -394,7 +723,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "fonduta-valdostana": {
       "videos": [
@@ -431,6 +775,21 @@
           "title": "FoodSafety.gov · tepelná úprava pokrmů z vajec",
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/fonduta-valdostana-ukazka-1.webp",
+            "alt": "Krájení sýra",
+            "note": "Ukázka techniky · krájení sýra",
+            "author": "cottonbro studio",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-block-of-cheese-into-pieces-3189046/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,35 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "favo-di-ozein": {
@@ -463,7 +822,35 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "polenta-concia-valdostana": {
       "videos": [
@@ -484,7 +871,22 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "changes": "Převedeno do WebP",
         "label": "Fotografie"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-polenta-still.webp",
+            "alt": "Uvařená kukuřičná polenta",
+            "note": "Surovina pro tento krok · Uvařená kukuřičná polenta",
+            "author": "Enzo Rippa",
+            "url": "https://commons.wikimedia.org/wiki/File:Polenta_in_Paiolo.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Zmenšeno a převedeno do WebP."
+          }
+        }
+      ]
     },
     "carbonada-valdostana": {
       "videos": [
@@ -511,6 +913,34 @@
         {
           "title": "Saporie · šéfkuchař Stefano De Gregorio a pomalu dušená carbonade",
           "url": "https://www.saporie.com/ricette-degli-chef/secondi-piatti/carbonade-valdostana"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-meat-cut.webp",
+            "alt": "Krájení masa",
+            "note": "Ukázka techniky · Krájení masa",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-a-meat-into-pieces-5666030/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -544,7 +974,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "flantze-valdostana": {
       "videos": [
@@ -576,7 +1021,22 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "tegole-valdostane": {
       "videos": [
@@ -585,6 +1045,21 @@
           "url": "https://www.youtube.com/watch?v=05vLiG5Apsg",
           "author": "LuCake",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-almonds.webp",
+            "alt": "Celé mandle",
+            "note": "Surovina pro tento krok · Celé mandle",
+            "author": "cottonbro studio",
+            "url": "https://www.pexels.com/video/almonds-in-a-blender-6803191/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 1,55 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -601,6 +1076,21 @@
           "url": "https://www.youtube.com/watch?v=OkA22veCo_g",
           "author": "Signorina Zuccarossa",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -631,7 +1121,22 @@
         "changes": "Převedeno do WebP.",
         "label": "Fotografie",
         "note": "Tradiční černý chléb z Cogne a jeho ovocná varianta na místní slavnosti."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "gnocchi-al-lardo-di-arnad": {
       "videos": [
@@ -729,6 +1234,34 @@
           "title": "FoodSafety.gov · minimální vnitřní teplota telecího",
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/vitello-tonnato-piemontese-ukazka-1.webp",
+            "alt": "Loupání mrkve",
+            "note": "Ukázka techniky · loupání mrkve",
+            "author": "Ron Lach",
+            "url": "https://www.pexels.com/video/a-person-peeling-and-cutting-carrots-8466812/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-blender.webp",
+            "alt": "Mixování směsi",
+            "note": "Ukázka techniky · Mixování směsi",
+            "author": "Airam Dato-on",
+            "url": "https://www.pexels.com/video/blending-ingredients-in-a-modern-kitchen-34164115/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "brasato-al-barolo": {
@@ -812,7 +1345,22 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-pasta-roller.webp",
+            "alt": "Vyvalování nudlového těsta strojkem",
+            "note": "Ukázka techniky · Vyvalování nudlového těsta strojkem",
+            "author": "Ron Lach",
+            "url": "https://www.pexels.com/video/a-person-making-a-pasta-10048882/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "agnolotti-del-plin": {
       "sources": [
@@ -833,6 +1381,34 @@
           "scope": "recipe",
           "notes": "Náplň používá kombinaci tří pečení. Pro české provedení se hodí hlavně ukázka uzavírání plin."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "bonet-piemontese": {
@@ -848,6 +1424,34 @@
           "url": "https://www.youtube.com/watch?v=btYePHonN8Q",
           "author": "GialloZafferano",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-caramel.webp",
+            "alt": "Příprava karamelu",
+            "note": "Ukázka techniky · Příprava karamelu",
+            "author": "Dishant Babariya",
+            "url": "https://www.pexels.com/video/stirring-caramel-mixture-in-large-metal-pot-36985402/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -871,6 +1475,21 @@
           "title": "GialloZafferano · Baci di dama",
           "url": "https://www.giallozafferano.com/recipes/baci-di-dama-hazelnut-cookies.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/baci-di-dama-ukazka-3.webp",
+            "alt": "Rozpusť a promíchej čokoládu",
+            "note": "Ukázka techniky · Rozpusť a promíchej čokoládu",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/person-mixing-chocolate-in-a-bowl-6112841/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,25 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "grissini-stirati-torinesi": {
@@ -881,6 +1500,21 @@
           "author": "VivaLaFocaccia",
           "scope": "recipe",
           "notes": "Stejný úplný postup od Vittoria Viarenga, který autor uvádí ve své původní stránce jako hlavní video. Těsto zadělává v robotu a tyčinky vytahuje ručně."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -898,6 +1532,21 @@
           "author": "Nezjištěno",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "canederli-allo-speck": {
@@ -913,6 +1562,34 @@
           "url": "https://www.youtube.com/watch?v=R9ecrJFUByA",
           "author": "Nezjištěno",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -942,6 +1619,34 @@
           "title": "Dissapore – šest fotografií přípravy trentinských strangolapreti",
           "url": "https://www.dissapore.com/ricette/strangolapreti-alla-trentina/"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/strangolapreti-alla-trentina-ukazka-1.webp",
+            "alt": "Připrav starší pečivo",
+            "note": "Ukázka techniky · Připrav starší pečivo",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "tortel-de-patate": {
@@ -964,7 +1669,22 @@
         "changes": "Převedeno do WebP.",
         "label": "Fotografie",
         "note": "Trentinské smažené placky se sýrem, uzeninou a zeleninou."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-potato-grate.webp",
+            "alt": "Strouhání brambor",
+            "note": "Ukázka techniky · Strouhání brambor",
+            "author": "Pressmaster",
+            "url": "https://www.pexels.com/video/person-grating-a-potato-3196603/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "smacafam-trentino": {
       "sources": [
@@ -980,6 +1700,21 @@
           "author": "Nezjištěno",
           "scope": "recipe",
           "notes": "Obsah jednotlivých kroků ověřit před citací konkrétního záběru."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-whisk.webp",
+            "alt": "Rozmíchání mouky metlou",
+            "note": "Ukázka techniky · Rozmíchání mouky metlou",
+            "author": "Taryn Elliott",
+            "url": "https://www.pexels.com/video/a-person-mixing-flour-using-a-whisk-6829217/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,2 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -997,6 +1732,21 @@
           "author": "Benedetta Rossi / Fatto in casa per voi",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "schlutzkrapfen-spinaci": {
@@ -1012,6 +1762,21 @@
           "url": "https://www.peer.tv/de/video/schlutzkrapfen",
           "author": "Peer.tv",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1029,6 +1794,21 @@
           "title": "Consorzio Mela Alto Adige · štrúdl z křehkého těsta",
           "url": "https://www.melaaltoadige.com/it/ricette/5-strudel-di-mele-con-pasta-frolla.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-apple-cut.webp",
+            "alt": "Krájení jablek",
+            "note": "Ukázka techniky · Krájení jablek",
+            "author": "Thanaa Rabbaa",
+            "url": "https://www.pexels.com/video/slicing-apples-on-wooden-cutting-board-37230000/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "kaiserschmarren-alto-adige": {
@@ -1038,6 +1818,21 @@
           "url": "https://www.youtube.com/watch?v=Twu6pWVLX_U",
           "author": "Nezjištěno",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1055,6 +1850,34 @@
           "author": "Nezjištěno",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-whisk.webp",
+            "alt": "Rozmíchání mouky metlou",
+            "note": "Ukázka techniky · Rozmíchání mouky metlou",
+            "author": "Taryn Elliott",
+            "url": "https://www.pexels.com/video/a-person-mixing-flour-using-a-whisk-6829217/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,2 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "minestra-orzo-alto-adige": {
@@ -1064,6 +1887,34 @@
           "url": "https://www.suedtirolerland.it/it/video/zuppa-d-orzo/",
           "author": "Südtirolerland",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1075,6 +1926,21 @@
           "author": "Benedetta Rossi / Fatto in casa per voi",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-potato-grate.webp",
+            "alt": "Strouhání brambor",
+            "note": "Ukázka techniky · Strouhání brambor",
+            "author": "Pressmaster",
+            "url": "https://www.pexels.com/video/person-grating-a-potato-3196603/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "jota-triestina": {
@@ -1084,6 +1950,34 @@
           "url": "https://www.youtube.com/watch?v=e1ACPASGOvI",
           "author": "Chef Deg / Saporie",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1130,7 +2024,48 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "gubana-valli-natisone": {
       "videos": [
@@ -1139,6 +2074,34 @@
           "url": "https://www.youtube.com/watch?v=ZZlrMaxuytI",
           "author": "Stefano Morandini",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1156,6 +2119,21 @@
           "author": "Nezjištěno",
           "scope": "recipe",
           "notes": "Odkaz na referenci. Podmínky CC BY-NC-SA vyžadují omezení na nekomerční užití a stejnou licenci odvozeného díla."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-dried-figs.webp",
+            "alt": "Sušené fíky do náplně",
+            "note": "Surovina pro tento krok · Sušené fíky do náplně",
+            "author": "Wyatt Tyrone Smith",
+            "url": "https://commons.wikimedia.org/wiki/File:Dried_figs.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Zmenšeno a převedeno do WebP."
+          }
         }
       ]
     },
@@ -1188,7 +2166,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "frittata-erbe-friulana": {
       "videos": [
@@ -1220,7 +2213,35 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "gnocchi-di-susine-friulani": {
       "videos": [
@@ -1300,7 +2321,35 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "ragu-alla-bolognese": {
       "sources": [
@@ -1394,6 +2443,21 @@
           "scope": "recipe",
           "notes": "Příprava zelených špenátových plátů a vrstvení boloňským ragù a bešamelem."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-stir-cream.webp",
+            "alt": "Míchání krému v kastrůlku",
+            "note": "Ukázka techniky · Míchání krému v kastrůlku",
+            "author": "Max Griss",
+            "url": "https://www.pexels.com/video/smooth-whisking-of-creamy-sauce-in-cookware-40547037/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "tortellini-in-brodo": {
@@ -1448,6 +2512,34 @@
           "title": "GialloZafferano – piadina romagnola",
           "url": "https://ricette.giallozafferano.it/Piadina-Romagnola.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "crescentine-modenesi": {
@@ -1464,6 +2556,34 @@
           "author": "MypersonaltrainerTv",
           "scope": "variant",
           "notes": "Tvarování a pečení tigelle. Video používá olivový olej místo sádla."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1489,6 +2609,47 @@
           "url": "https://ricette.giallozafferano.it/Gnocco-fritto.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/gnocco-fritto-emiliano-ukazka-2.webp",
+            "alt": "Rozválej těsto na tenko",
+            "note": "Ukázka techniky · Rozválej těsto na tenko",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,7 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "erbazzone-reggiano": {
@@ -1505,6 +2666,21 @@
           "author": "Le Top Ricette di Davide Rapisarda",
           "scope": "recipe",
           "notes": "Tradiční slaný koláč ze zelených listů a parmezánu. Kontrola záběrů těsta a uzavření koláče."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1530,6 +2706,21 @@
           "url": "https://ricette.giallozafferano.it/Passatelli-in-brodo.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "zuppa-inglese-emiliana": {
@@ -1546,6 +2737,34 @@
         {
           "title": "GialloZafferano – zuppa inglese",
           "url": "https://ricette.giallozafferano.it/Zuppa-inglese.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/zuppa-inglese-emiliana-ukazka-1.webp",
+            "alt": "Míchání krému v kastrůlku",
+            "note": "Ukázka techniky · míchání krému v kastrůlku",
+            "author": "Max Griss",
+            "url": "https://www.pexels.com/video/smooth-whisking-of-creamy-sauce-in-cookware-40547037/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-stir-cream.webp",
+            "alt": "Míchání krému v kastrůlku",
+            "note": "Ukázka techniky · Míchání krému v kastrůlku",
+            "author": "Max Griss",
+            "url": "https://www.pexels.com/video/smooth-whisking-of-creamy-sauce-in-cookware-40547037/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1589,7 +2808,22 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "changes": "Zmenšeno a převedeno do WebP"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/torta-degli-addobbi-ukazka-2.webp",
+            "alt": "Prošlehej vejce",
+            "note": "Ukázka techniky · Prošlehej vejce",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "olive-allascolana": {
       "sources": [
@@ -1613,6 +2847,34 @@
           "url": "https://ricette.giallozafferano.it/Olive-all-ascolana.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/olive-allascolana-ukazka-1.webp",
+            "alt": "Loupání mrkve",
+            "note": "Ukázka techniky · loupání mrkve",
+            "author": "Ron Lach",
+            "url": "https://www.pexels.com/video/a-person-peeling-and-cutting-carrots-8466812/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "vincisgrassi-marchigiani": {
@@ -1633,6 +2895,21 @@
         {
           "title": "USDA – bezpečná teplota drůbežích jater",
           "url": "https://ask.fsis.usda.gov/article/Cual-es-la-temperatura-adecuada-para-cocer-las-visceras"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1661,6 +2938,34 @@
           "author": "Città di San Benedetto del Tronto",
           "scope": "recipe",
           "notes": "Místní rybí brodetto ze San Benedetta v reportáži z Expo. Porovnat se zdrojovým receptem města."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-fish-prep.webp",
+            "alt": "Příprava ryby",
+            "note": "Ukázka techniky · Příprava ryby",
+            "author": "Kampus Production",
+            "url": "https://www.pexels.com/video/chef-preparing-the-fish-in-kitchen-8626089/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1696,7 +3001,35 @@
         "license": "CC BY-ND 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-nd/2.0/",
         "uncropped": true
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "brodetto-di-porto-recanati": {
       "videos": [
@@ -1727,7 +3060,48 @@
         "license": "Volné dílo",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-fish-prep.webp",
+            "alt": "Příprava ryby",
+            "note": "Ukázka techniky · Příprava ryby",
+            "author": "Kampus Production",
+            "url": "https://www.pexels.com/video/chef-preparing-the-fish-in-kitchen-8626089/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "maccheroncini-campofilone-al-ragu": {
       "sources": [
@@ -1743,6 +3117,21 @@
           "author": "FATTO IN CASA PER VOI",
           "scope": "recipe",
           "notes": "Jemné nudle z Campofilone s ragù připravuje Benedetta Rossi."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1767,6 +3156,21 @@
           "title": "Frustingo marchigiano",
           "url": "https://www.cookist.it/frustingo-ricetta/"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/frustingo-marchigiano-ukazka-1.webp",
+            "alt": "Sušené fíky do těsta",
+            "note": "Surovina pro tento krok · Sušené fíky do těsta",
+            "author": "Wyatt Tyrone Smith",
+            "url": "https://commons.wikimedia.org/wiki/File:Dried_figs.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "Zmenšeno a převedeno do WebP."
+          }
+        }
       ]
     },
     "pizza-di-formaggio-marchigiana": {
@@ -1777,6 +3181,21 @@
           "author": "T'INFARINO",
           "scope": "recipe",
           "notes": "Kynutý vysoký velikonoční bochník se sýrem."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1810,7 +3229,22 @@
         "license": "CC0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "cremini-fritti-marchigiani": {
       "sources": [
@@ -1845,6 +3279,19 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
             "changes": "Výřez pravého horního políčka a převod do WebP.",
             "note": "Při zahřívání se cukrářský krém za stálého míchání zahušťuje."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
           }
         }
       ],
@@ -1896,7 +3343,35 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-gnocchi.webp",
+            "alt": "Tvarování bramborových noků",
+            "note": "Ukázka techniky · Tvarování bramborových noků",
+            "author": "Anton Uniqueton",
+            "url": "https://www.pexels.com/video/making-gnocchi-6980514/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,75 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "cavatelli-carne-maiale-molise": {
       "sources": [
@@ -1940,6 +3415,32 @@
             "changes": "Převedeno do WebP.",
             "note": "Ručně tvarované cavatelli připravené k vaření."
           }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1960,6 +3461,21 @@
           "url": "https://www.youtube.com/watch?v=TV0mVHxecEU",
           "author": "In cucina da mamma Palmina 🍽🍷",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -1992,7 +3508,22 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "frittata-collese": {
       "videos": [
@@ -2045,7 +3576,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "pasta-e-fagioli-molise": {
       "videos": [
@@ -2077,7 +3623,22 @@
         "license": "CC0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "fiadoni-molisani": {
       "sources": [
@@ -2113,7 +3674,35 @@
         "alt": "Fiadoni v abruzzské variantě",
         "label": "Fotografie",
         "note": "Fiadoni v abruzzské variantě."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "baccala-e-patane-molise": {
       "videos": [
@@ -2145,7 +3734,48 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-fish-prep.webp",
+            "alt": "Příprava ryby",
+            "note": "Ukázka techniky · Příprava ryby",
+            "author": "Kampus Production",
+            "url": "https://www.pexels.com/video/chef-preparing-the-fish-in-kitchen-8626089/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "peperoni-ripieni-molisani": {
       "videos": [
@@ -2181,7 +3811,22 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "cicerchiata-molisana": {
       "videos": [
@@ -2213,7 +3858,35 @@
         "license": "Volné dílo",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "culurgiones-ogliastrini": {
       "sources": [
@@ -2229,6 +3902,21 @@
           "author": "Cibo360 TV",
           "scope": "recipe",
           "notes": "Pomůcka k uzavírání taštiček do klasu a podávání."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2246,6 +3934,47 @@
         {
           "title": "GialloZafferano – malloreddus alla campidanese",
           "url": "https://ricette.giallozafferano.it/Malloreddus-alla-campidanese.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/malloreddus-alla-campidanese-ukazka-2.webp",
+            "alt": "Rajčatového základu",
+            "note": "Ukázka techniky · rajčatového základu",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2279,6 +4008,47 @@
           "title": "FoodSafety.gov – vaření škeblí",
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-pot-steam.webp",
+            "alt": "Voda při mírném varu",
+            "note": "Ukázka techniky · Voda při mírném varu",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/close-up-of-boiling-water-7261519/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pane-frattau-sardo": {
@@ -2303,6 +4073,21 @@
           "author": "Gambero Rosso",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "zuppa-gallurese": {
@@ -2320,6 +4105,21 @@
           "scope": "recipe",
           "notes": "Gallurský agroturistický podnik ukazuje vrstvení chleba, sýra a vývaru i pečení."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "seadas-sarde": {
@@ -2336,6 +4136,34 @@
           "author": "Cucinando e pasticciando di Daniela Usula",
           "scope": "recipe",
           "notes": "Tvarování, plnění a smažení tradičního sardinského moučníku."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2360,6 +4188,34 @@
           "title": "GialloZafferano – Pardulas",
           "url": "https://ricette.giallozafferano.it/Pardulas.html",
           "http": 200
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/pardulas-con-ricotta-ukazka-1.webp",
+            "alt": "Vykroj kolečka",
+            "note": "Ukázka techniky · Vykroj kolečka",
+            "author": "ANTONI SHKRABA production",
+            "url": "https://www.pexels.com/video/a-baker-cutting-dough-with-a-cookie-cutter-8871214/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2392,7 +4248,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-cookie-cut.webp",
+            "alt": "Vykrajování těsta",
+            "note": "Ukázka techniky · Vykrajování těsta",
+            "author": "ANTONI SHKRABA production",
+            "url": "https://www.pexels.com/video/a-baker-cutting-dough-with-a-cookie-cutter-8871214/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,5 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "papassini-sardi": {
       "sources": [
@@ -2427,6 +4298,21 @@
           "title": "Il chicco di mais – fotky těsta, tvarování sušenek a nanášení polevy",
           "url": "https://blog.giallozafferano.it/ilchiccodimais/papassini-o-pabassinos-ricetta-sarda/"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/papassini-sardi-ukazka-2.webp",
+            "alt": "Rozválej těsto",
+            "note": "Ukázka techniky · Rozválej těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "spaghetti-bottarga-cabras": {
@@ -2459,7 +4345,35 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "changes": "Převedeno do WebP"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "arancine-palermitane-al-ragu": {
       "videos": [
@@ -2486,6 +4400,34 @@
           "title": "FoodSafety.gov – teplota ohřevu uvařených jídel",
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/arancine-palermitane-al-ragu-ukazka-3.webp",
+            "alt": "Rozehřátí oleje",
+            "note": "Ukázka techniky · Rozehřátí oleje",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "caponata-siciliana": {
@@ -2497,6 +4439,34 @@
           "scope": "recipe",
           "notes": "Příprava sicilské lilkové caponaty."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggplant.webp",
+            "alt": "Krájení lilku",
+            "note": "Ukázka techniky · Krájení lilku",
+            "author": "Polina",
+            "url": "https://www.pexels.com/video/a-person-cutting-an-eggplant-into-slices-by-using-a-knife-5645058/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 6 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pasta-con-le-sarde": {
@@ -2507,6 +4477,34 @@
           "author": "Orazio Food Experience",
           "scope": "recipe",
           "notes": "Přípravné kroky s fenyklem a sardinkami i dokončení těstovin."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2531,6 +4529,34 @@
           "title": "GialloZafferano – sicilské závitky ze sardinek",
           "url": "https://ricette.giallozafferano.it/Sarde-a-beccafico.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/sarde-a-beccafico-ukazka-1.webp",
+            "alt": "Nasekej petržel",
+            "note": "Ukázka techniky · Nasekej petržel",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,95 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-oil.webp",
+            "alt": "Přidávání oleje",
+            "note": "Ukázka techniky · Přidávání oleje",
+            "author": "Nadin Sh.",
+            "url": "https://www.pexels.com/video/32236786/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,5 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "panelle-palermitane": {
@@ -2548,6 +4574,34 @@
           "title": "GialloZafferano – Panelle palermitane",
           "url": "https://ricette.giallozafferano.it/Panelle.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/panelle-palermitane-ukazka-1.webp",
+            "alt": "Rozmíchání mouky metlou",
+            "note": "Ukázka techniky · rozmíchání mouky metlou",
+            "author": "Taryn Elliott",
+            "url": "https://www.pexels.com/video/a-person-mixing-flour-using-a-whisk-6829217/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,2 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "sfincione-palermitano": {
@@ -2564,6 +4618,21 @@
         {
           "title": "GialloZafferano – Sfincione palermitano",
           "url": "https://ricette.giallozafferano.it/Sfincione-palermitano.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/sfincione-palermitano-ukazka-2.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2593,6 +4662,34 @@
           "scope": "recipe",
           "notes": "Míchání mandlového základu a mražení sicilské granity."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-almonds.webp",
+            "alt": "Celé mandle",
+            "note": "Surovina pro tento krok · Celé mandle",
+            "author": "cottonbro studio",
+            "url": "https://www.pexels.com/video/almonds-in-a-blender-6803191/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 1,55 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-blender.webp",
+            "alt": "Mixování směsi",
+            "note": "Ukázka techniky · Mixování směsi",
+            "author": "Airam Dato-on",
+            "url": "https://www.pexels.com/video/blending-ingredients-in-a-modern-kitchen-34164115/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "busiate-pesto-trapanese": {
@@ -2610,6 +4707,21 @@
           "scope": "recipe",
           "notes": "Sicilský videorecept s busiate a pestem z mandlí, rajčat, česneku a bazalky."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "arrosticini": {
@@ -2626,6 +4738,21 @@
           "author": "Vincenzo's Plate",
           "scope": "recipe",
           "notes": "Příprava abruzzských špízů z ovčího masa, krájení a napichování."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-meat-cut.webp",
+            "alt": "Krájení masa",
+            "note": "Ukázka techniky · Krájení masa",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-a-meat-into-pieces-5666030/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2652,6 +4779,47 @@
           "scope": "recipe",
           "notes": "Podává těstoviny alla chitarra s malými masovými kuličkami. Vhodný doklad tvarování kuliček."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-fry-meatballs.webp",
+            "alt": "Opékání masových kuliček",
+            "note": "Ukázka techniky · Opékání masových kuliček",
+            "author": "Efrem C.",
+            "url": "https://www.pexels.com/video/frying-meatballs-in-a-sizzling-pan-closeup-37191796/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "scrippelle-mbusse": {
@@ -2676,6 +4844,34 @@
           "author": "CookAroundTv",
           "scope": "recipe",
           "notes": "Názorná příprava tenkých placek a jejich podávání ve vývaru."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-crepe.webp",
+            "alt": "Nalévání těsta na tenkou placku",
+            "note": "Ukázka techniky · Nalévání těsta na tenkou placku",
+            "author": "K",
+            "url": "https://www.pexels.com/video/a-woman-making-a-crepe-3967252/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2703,6 +4899,34 @@
         {
           "title": "GialloZafferano – Pallotte cace e ove",
           "url": "https://ricette.giallozafferano.it/Pallotte-cacio-e-ova.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/pallotte-cace-e-ove-ukazka-2.webp",
+            "alt": "Rajčatového základu",
+            "note": "Ukázka techniky · rajčatového základu",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2732,6 +4956,47 @@
           "author": "Storie Enogastronomiche",
           "scope": "recipe",
           "notes": "Vastský brodetto v restauraci ve Vastu. Konkrétní výběr ryb závisí na úlovku."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-fish-prep.webp",
+            "alt": "Příprava ryby",
+            "note": "Ukázka techniky · Příprava ryby",
+            "author": "Kampus Production",
+            "url": "https://www.pexels.com/video/chef-preparing-the-fish-in-kitchen-8626089/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-mussels.webp",
+            "alt": "Příprava slávek",
+            "note": "Ukázka techniky · Příprava slávek",
+            "author": "Kuiyibo Campos",
+            "url": "https://www.pexels.com/video/cooking-mussels-on-gas-stove-in-kitchen-40801687/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2764,7 +5029,22 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-chocolate.webp",
+            "alt": "Míchání rozpuštěné čokolády",
+            "note": "Ukázka techniky · Míchání rozpuštěné čokolády",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/person-mixing-chocolate-in-a-bowl-6112841/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,25 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "ferratelle": {
       "sources": [
@@ -2787,6 +5067,21 @@
           "title": "Ferratelle abruzzesi",
           "url": "https://blog.giallozafferano.it/incucinadaeva/ferratelle-abruzzesi/"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/ferratelle-ukazka-1.webp",
+            "alt": "Prošlehej vejce",
+            "note": "Ukázka techniky · Prošlehej vejce",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "parrozzo": {
@@ -2803,6 +5098,34 @@
           "author": "Giosuè Filomena Dolci&Pasticci",
           "scope": "recipe",
           "notes": "Domácí abruzzský parrozzo. Vyber zejména záběry pečení a čokoládového potahu."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-chocolate.webp",
+            "alt": "Míchání rozpuštěné čokolády",
+            "note": "Ukázka techniky · Míchání rozpuštěné čokolády",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/person-mixing-chocolate-in-a-bowl-6112841/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,25 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2854,7 +5177,48 @@
         "license": "CC BY (YouTube)",
         "licenseUrl": "https://www.youtube.com/t/creative_commons",
         "changes": "Samostatné políčko z času 0:40 vyříznuté z náhledu videa a uložené do WebP (320 × 180 px)."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/timballo-teramano-ukazka-1.webp",
+            "alt": "Upeč tenkou placku",
+            "note": "Ukázka techniky · Upeč tenkou placku",
+            "author": "K",
+            "url": "https://www.pexels.com/video/a-woman-making-a-crepe-3967252/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/timballo-teramano-ukazka-2.webp",
+            "alt": "Opékání masových kuliček",
+            "note": "Ukázka techniky · opékání masových kuliček",
+            "author": "Efrem C.",
+            "url": "https://www.pexels.com/video/frying-meatballs-in-a-sizzling-pan-closeup-37191796/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-crepe.webp",
+            "alt": "Nalévání těsta na tenkou placku",
+            "note": "Ukázka techniky · Nalévání těsta na tenkou placku",
+            "author": "K",
+            "url": "https://www.pexels.com/video/a-woman-making-a-crepe-3967252/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "orecchiette-cime-di-rapa": {
       "sources": [
@@ -2870,6 +5234,21 @@
           "author": "Rapanello",
           "scope": "recipe",
           "notes": "Názorný tradiční recept na těstovinová ouška s cime di rapa."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2904,7 +5283,22 @@
         "changes": "Výřez panelu c z Fig. 11, převod do WebP.",
         "label": "Fotografie",
         "note": "Apulské bobové pyré s divokou čekankou."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-pot-steam.webp",
+            "alt": "Voda při mírném varu",
+            "note": "Ukázka techniky · Voda při mírném varu",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/close-up-of-boiling-water-7261519/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "tiella-barese": {
       "sources": [
@@ -2929,6 +5323,34 @@
           "scope": "recipe",
           "notes": "Dokládá typické vrstvy rýže, brambor a slávek. Způsob otevření slávek ověř podle zvolené verze."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-mussels.webp",
+            "alt": "Příprava slávek",
+            "note": "Ukázka techniky · Příprava slávek",
+            "author": "Kuiyibo Campos",
+            "url": "https://www.pexels.com/video/cooking-mussels-on-gas-stove-in-kitchen-40801687/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "focaccia-barese": {
@@ -2945,6 +5367,21 @@
         {
           "title": "GialloZafferano – focaccia barese",
           "url": "https://ricette.giallozafferano.it/Focaccia-barese.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/focaccia-barese-ukazka-1.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -2963,6 +5400,47 @@
           "scope": "recipe",
           "notes": "Příprava smažených půlměsíců z Bari, plnění a spolehlivé uzavření."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "spaghetti-assassina": {
@@ -2980,6 +5458,34 @@
           "title": "GialloZafferano – spaghetti all’assassina",
           "url": "https://ricette.giallozafferano.it/Spaghetti-all-assassina.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/spaghetti-assassina-ukazka-1.webp",
+            "alt": "Rajčatového základu",
+            "note": "Ukázka techniky · rajčatového základu",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "friselle-al-pomodoro": {
@@ -2996,6 +5502,21 @@
           "author": "Cucina Geek",
           "scope": "variant",
           "notes": "První část ukazuje namočení pečiva a potření rajčetem. Video obsahuje také další varianty."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-tomato.webp",
+            "alt": "Krájení čerstvých rajčat",
+            "note": "Ukázka techniky · Krájení čerstvých rajčat",
+            "author": "Leeloo The First",
+            "url": "https://www.pexels.com/video/5602602/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3020,6 +5541,34 @@
           "title": "Taralli pugliesi al finocchietto",
           "url": "https://blog.giallozafferano.it/cuochinprogress/taralli-pugliesi-al-finocchietto/"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/taralli-pugliesi-ukazka-1.webp",
+            "alt": "Prohněť těsto",
+            "note": "Ukázka techniky · Prohněť těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pasticciotto-leccese": {
@@ -3042,6 +5591,21 @@
         {
           "title": "GialloZafferano – Pasticciotto leccese",
           "url": "https://ricette.giallozafferano.it/Pasticciotti.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/pasticciotto-leccese-ukazka-2.webp",
+            "alt": "Míchání krému v kastrůlku",
+            "note": "Ukázka techniky · míchání krému v kastrůlku",
+            "author": "Max Griss",
+            "url": "https://www.pexels.com/video/smooth-whisking-of-creamy-sauce-in-cookware-40547037/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3069,6 +5633,21 @@
         {
           "url": "https://blog.giallozafferano.it/piovonoricette/cartellate-al-vincotto/",
           "title": "Piovono Ricette na GialloZafferano – Cartellate al vincotto"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3112,6 +5691,47 @@
           "scope": "technikou",
           "notes": "Dílčí reference k opékání strouhanky a peperoni cruschi. Video připravuje stejnou úpravu se strascinati."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "crapiata-materana": {
@@ -3144,7 +5764,35 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-pot-steam.webp",
+            "alt": "Voda při mírném varu",
+            "note": "Ukázka techniky · Voda při mírném varu",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/close-up-of-boiling-water-7261519/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "acquasale-lucana": {
       "sources": [
@@ -3160,6 +5808,34 @@
           "author": "La Cucina Dello Gnomo",
           "scope": "variant",
           "notes": "Vařená lukánská acquasale, odlišná od stejnojmenného apulského studeného jídla."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3192,7 +5868,48 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "baccala-alla-lucana": {
       "videos": [
@@ -3223,7 +5940,35 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "rafanata-lucana": {
       "sources": [
@@ -3239,6 +5984,21 @@
           "author": "trmh24",
           "scope": "recipe",
           "notes": "Lucanský zdroj k práci s křenem a vejcem."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3256,6 +6016,34 @@
           "author": "Gambero Rosso",
           "scope": "recipe",
           "notes": "Lucanská příprava brambor, paprik, lilku a rajčat. Podává se s chlebem."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggplant.webp",
+            "alt": "Krájení lilku",
+            "note": "Ukázka techniky · Krájení lilku",
+            "author": "Polina",
+            "url": "https://www.pexels.com/video/a-person-cutting-an-eggplant-into-slices-by-using-a-knife-5645058/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 6 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-red-pepper.webp",
+            "alt": "Krájení čerstvé papriky",
+            "note": "Ukázka techniky · Krájení čerstvé papriky",
+            "author": "Mikhail Nilov",
+            "url": "https://www.pexels.com/video/person-slicing-red-bell-pepper-to-thin-strips-8094263/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3289,7 +6077,35 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "calzoncelli-castagne": {
       "videos": [
@@ -3299,6 +6115,34 @@
           "author": "A Cucina Da Za Marietta & Katia",
           "scope": "recipe",
           "notes": "Tradiční lucanský postup na taštičky s kaštanovou náplní."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3332,7 +6176,35 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "fileja-nduja": {
       "sources": [
@@ -3349,6 +6221,34 @@
           "scope": "recipe",
           "notes": "Vlastní příprava a podávání fileja s kalábrijskou ’ndujou."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "morzello-catanzarese": {
@@ -3359,6 +6259,34 @@
           "author": "Immersi nella natura",
           "scope": "recipe",
           "notes": "Odkaz k tradičnímu morzeddu z Catanzara."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3376,6 +6304,21 @@
           "author": "Fabiopizzamakercs",
           "scope": "recipe",
           "notes": "Katanzarský prstencový chléb určený k morzellu. Nezaměňovat se slaným nebo sladkým pečivem stejného jména."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3409,7 +6352,48 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-eggplant.webp",
+            "alt": "Krájení lilku",
+            "note": "Ukázka techniky · Krájení lilku",
+            "author": "Polina",
+            "url": "https://www.pexels.com/video/a-person-cutting-an-eggplant-into-slices-by-using-a-knife-5645058/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 6 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "melanzane-ripiene-calabresi": {
       "sources": [
@@ -3440,6 +6424,32 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
             "changes": "Převedeno do WebP",
             "note": "Naplnění vydlabaných půlek lilků."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggplant.webp",
+            "alt": "Krájení lilku",
+            "note": "Ukázka techniky · Krájení lilku",
+            "author": "Polina",
+            "url": "https://www.pexels.com/video/a-person-cutting-an-eggplant-into-slices-by-using-a-knife-5645058/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 6 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
           }
         }
       ],
@@ -3486,7 +6496,35 @@
         "license": "CC BY-SA 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-fry-meatballs.webp",
+            "alt": "Opékání masových kuliček",
+            "note": "Ukázka techniky · Opékání masových kuliček",
+            "author": "Efrem C.",
+            "url": "https://www.pexels.com/video/frying-meatballs-in-a-sizzling-pan-closeup-37191796/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "pitta-mpigliata": {
       "sources": [
@@ -3502,6 +6540,21 @@
           "author": "Fabiopizzamakercs",
           "scope": "recipe",
           "notes": "Kalábrijská sváteční pitta ’mpigliata s rozpoznatelným tvarováním spirál."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3526,6 +6579,47 @@
           "title": "Susumelle calabresi",
           "url": "https://blog.giallozafferano.it/cuochinprogress/susumelle-calabresi/"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/susumelle-ukazka-3.webp",
+            "alt": "Promíchej čokoládu na polevu",
+            "note": "Ukázka techniky · Promíchej čokoládu na polevu",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/person-mixing-chocolate-in-a-bowl-6112841/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,25 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "stocco-mammolese": {
@@ -3543,6 +6637,34 @@
           "scope": "recipe",
           "notes": "Nino Pisano ukazuje přípravu Stocco alla Mammolese při Messina Street Food Festu."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "struncatura-acciughe": {
@@ -3559,6 +6681,34 @@
           "author": "Fabio Verdiglione",
           "scope": "recipe",
           "notes": "Kalábrijská stroncatura s ančovičkami. Video má také olivy, česká verze pracuje hlavně s ančovičkami a drobky."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3604,6 +6754,34 @@
           "title": "GialloZafferano – gnocchi alla sorrentina",
           "url": "https://ricette.giallozafferano.it/Gnocchi-alla-sorrentina.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/gnocchi-sorrentina-ukazka-2.webp",
+            "alt": "Bramborové noky",
+            "note": "Ukázka techniky · Bramborové noky",
+            "author": "Anton Uniqueton",
+            "url": "https://www.pexels.com/video/making-gnocchi-6980514/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,75 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "spaghetti-vongole-campania": {
@@ -3635,6 +6813,34 @@
           "title": "GialloZafferano – Spaghetti alle vongole",
           "url": "https://ricette.giallozafferano.it/Spaghetti-alle-vongole.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/spaghetti-vongole-campania-ukazka-3.webp",
+            "alt": "Nasekej petržel",
+            "note": "Ukázka techniky · Nasekej petržel",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,8 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pizza-di-scarola": {
@@ -3651,6 +6857,34 @@
         {
           "title": "GialloZafferano – pizza di scarola",
           "url": "https://ricette.giallozafferano.it/Pizza-di-scarola.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/pizza-di-scarola-ukazka-1.webp",
+            "alt": "Prohněť těsto",
+            "note": "Ukázka techniky · Prohněť těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3673,6 +6907,21 @@
           "scope": "variant",
           "notes": "Neapolské ragù z kusů masa s dlouhým vařením. Poměry a typ masa se liší podle domácnosti."
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "insalata-caprese": {
@@ -3689,6 +6938,47 @@
           "author": "Le Ricette di Lara",
           "scope": "recipe",
           "notes": "Přímý videorecept na skládání caprese z rajčat, sýra a bylinek."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-mozzarella.webp",
+            "alt": "Krájení mozzarelly",
+            "note": "Ukázka techniky · Krájení mozzarelly",
+            "author": "Kampus Production",
+            "url": "https://www.pexels.com/video/6603331/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-tomato.webp",
+            "alt": "Krájení čerstvých rajčat",
+            "note": "Ukázka techniky · Krájení čerstvých rajčat",
+            "author": "Leeloo The First",
+            "url": "https://www.pexels.com/video/5602602/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-oil.webp",
+            "alt": "Přidávání olivového oleje",
+            "note": "Ukázka techniky · Přidávání olivového oleje",
+            "author": "Nadin Sh.",
+            "url": "https://www.pexels.com/video/32236786/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,5 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3707,6 +6997,21 @@
           "title": "GialloZafferano – pastiera napoletana",
           "url": "https://ricette.giallozafferano.it/Pastiera-napoletana.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/pastiera-napoletana-ukazka-1.webp",
+            "alt": "Vyválej křehké těsto",
+            "note": "Ukázka techniky · Vyválej křehké těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "torta-caprese": {
@@ -3723,6 +7028,21 @@
         {
           "title": "GialloZafferano – torta caprese",
           "url": "https://ricette.giallozafferano.it/Torta-caprese.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/torta-caprese-ukazka-1.webp",
+            "alt": "Příprava čokolády",
+            "note": "Ukázka techniky · Příprava čokolády",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/person-mixing-chocolate-in-a-bowl-6112841/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,25 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3756,6 +7076,34 @@
           "title": "FoodSafety.gov – bezpečné propečení králíka",
           "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-parsley.webp",
+            "alt": "Sekání čerstvých bylinek",
+            "note": "Ukázka techniky · Sekání čerstvých bylinek",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "gatto-di-patate": {
@@ -3766,6 +7114,21 @@
           "author": "Cookist",
           "scope": "recipe",
           "notes": "Kampánský bramborový gattò. Poměry sýrů a druhy uzeniny se mohou lišit."
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3790,6 +7153,21 @@
           "url": "https://ricette.giallozafferano.it/Ribollita.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/ribollita-ukazka-1.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,1 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "pici-all-aglione": {
@@ -3799,6 +7177,34 @@
           "url": "https://www.youtube.com/watch?v=fVcrki1os4E",
           "author": "Federico Fusca Chef",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-sauce.webp",
+            "alt": "Rajčatový základ na pánvi",
+            "note": "Ukázka techniky · Rajčatový základ na pánvi",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3816,6 +7222,21 @@
           "title": "GialloZafferano – Fagioli all’uccelletto",
           "url": "https://ricette.giallozafferano.it/Fagioli-all-uccelletto.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/fagioli-all-uccelletto-ukazka-2.webp",
+            "alt": "Mírně povař rajčata",
+            "note": "Ukázka techniky · Mírně povař rajčata",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 22 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "castagnaccio": {
@@ -3825,6 +7246,21 @@
           "url": "https://www.youtube.com/watch?v=geokkcVNXBE",
           "author": "GialloZafferano",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-whisk.webp",
+            "alt": "Rozmíchání mouky metlou",
+            "note": "Ukázka techniky · Rozmíchání mouky metlou",
+            "author": "Taryn Elliott",
+            "url": "https://www.pexels.com/video/a-person-mixing-flour-using-a-whisk-6829217/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,2 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3848,7 +7284,22 @@
         "changes": "Výřez původní fotografie, převod do WebP.",
         "label": "Fotografie",
         "note": "Hroznová schiacciata ve florentském pekařství."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "peposo-alla-fornacina": {
       "videos": [
@@ -3874,7 +7325,35 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "changes": "Zmenšeno a převedeno do WebP. Upravená fotografie je pod stejnou licencí."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-meat-cut.webp",
+            "alt": "Krájení masa",
+            "note": "Ukázka techniky · Krájení masa",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/close-up-view-of-a-person-cutting-a-meat-into-pieces-5666030/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "acquacotta-maremmana": {
       "videos": [
@@ -3883,6 +7362,21 @@
           "url": "https://www.youtube.com/watch?v=44pCHB7nNGA",
           "author": "IlBoccaTV - Cucina toscana e italiana in vernacolo",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3907,6 +7401,21 @@
           "url": "https://ricette.giallozafferano.it/Cantucci.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/cantucci-toscani-ukazka-1.webp",
+            "alt": "Promíchání těsta",
+            "note": "Ukázka techniky · promíchání těsta",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "farinata-di-ceci": {
@@ -3922,6 +7431,21 @@
           "url": "https://www.youtube.com/watch?v=1AdZV23E4W4",
           "author": "GialloZafferano",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3939,6 +7463,34 @@
           "title": "GialloZafferano – janovská focaccia",
           "url": "https://www.giallozafferano.com/recipes/focaccia-fugassa-alla-genovese-genoa-style-focaccia.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-spread.webp",
+            "alt": "Ruční roztahování těsta",
+            "note": "Ukázka techniky · Ruční roztahování těsta",
+            "author": "Be The Observer",
+            "url": "https://www.pexels.com/video/7004879/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 10 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "focaccia-di-recco": {
@@ -3955,6 +7507,34 @@
           "author": "Italia Squisita",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "mesciua": {
@@ -3970,6 +7550,21 @@
           "url": "https://www.youtube.com/watch?v=vB9-xf4DP_Y",
           "author": "OK Salute e Benessere",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-oil.webp",
+            "alt": "Přidávání oleje",
+            "note": "Ukázka techniky · Přidávání oleje",
+            "author": "Nadin Sh.",
+            "url": "https://www.pexels.com/video/32236786/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,5 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -3998,7 +7593,35 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "changes": "Převedeno do WebP",
         "label": "Fotografie"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-potato-cut.webp",
+            "alt": "Krájení brambor",
+            "note": "Ukázka techniky · Krájení brambor",
+            "author": "Ira Po",
+            "url": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4,5 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "torta-pasqualina": {
       "sources": [
@@ -4023,6 +7646,21 @@
         {
           "title": "GialloZafferano – Torta pasqualina",
           "url": "https://ricette.giallozafferano.it/Torta-Pasqualina.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/torta-pasqualina-ukazka-1.webp",
+            "alt": "Vyválej tenké těsto",
+            "note": "Ukázka techniky · Vyválej tenké těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4061,7 +7699,22 @@
         "license": "CC BY (YouTube)",
         "licenseUrl": "https://www.youtube.com/t/creative_commons",
         "changes": "Výřez z původního videozáběru a převod do WebP."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/canestrelli-liguri-ukazka-2.webp",
+            "alt": "Rozválej těsto",
+            "note": "Ukázka techniky · Rozválej těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "pansoti-salsa-di-noci": {
       "videos": [
@@ -4093,7 +7746,22 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "pandolce-genovese-basso": {
       "sources": [
@@ -4125,6 +7793,34 @@
         {
           "title": "Pandolce genovese basso, il dolce della tradizione natalizia ligure",
           "url": "https://blog.giallozafferano.it/renatabriano/pandolce-genovese-basso-natale/"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/pandolce-genovese-basso-ukazka-1.webp",
+            "alt": "Míchání surovin",
+            "note": "Ukázka techniky · míchání surovin",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4252,6 +7948,34 @@
           "title": "GialloZafferano – amatriciana se špagetami",
           "url": "https://ricette.giallozafferano.it/Spaghetti-all-Amatriciana.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/bucatini-all-amatriciana-ukazka-1.webp",
+            "alt": "Pozvolné opékání guanciale",
+            "note": "Pozvolné opékání guanciale",
+            "author": "Cucina con me Graziella · Raffaele Babbo",
+            "url": "https://www.youtube.com/watch?v=bC0dfaIdkzg",
+            "license": "CC BY",
+            "licenseUrl": "https://support.google.com/youtube/answer/2797468?hl=cs",
+            "changes": "Snímek z videa v čase 49 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/bucatini-all-amatriciana-ukazka-2.webp",
+            "alt": "Přidávání rajčat do výpeku",
+            "note": "Přidávání rajčat do výpeku",
+            "author": "Cucina con me Graziella · Raffaele Babbo",
+            "url": "https://www.youtube.com/watch?v=bC0dfaIdkzg",
+            "license": "CC BY",
+            "licenseUrl": "https://support.google.com/youtube/answer/2797468?hl=cs",
+            "changes": "Snímek z videa v čase 99 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "rigatoni-alla-gricia": {
@@ -4274,6 +7998,21 @@
         {
           "title": "GialloZafferano – pasta alla gricia",
           "url": "https://ricette.giallozafferano.it/Pasta-alla-gricia.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-guanciale.webp",
+            "alt": "Opékání guanciale",
+            "note": "Ukázka techniky · Opékání guanciale",
+            "author": "Cucina con me Graziella · Raffaele Babbo",
+            "url": "https://www.youtube.com/watch?v=bC0dfaIdkzg",
+            "license": "CC BY",
+            "licenseUrl": "https://support.google.com/youtube/answer/2797468?hl=cs",
+            "changes": "Snímek z videa v čase 49 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4301,6 +8040,21 @@
           "title": "GialloZafferano – Tonnarelli cacio e pepe",
           "url": "https://ricette.giallozafferano.it/Tonnarelli-cacio-e-pepe.html",
           "http": 200
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/tonnarelli-cacio-e-pepe-ukazka-1.webp",
+            "alt": "Vaření těstovin",
+            "note": "Ukázka techniky · vaření těstovin",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4341,6 +8095,21 @@
           "url": "https://ricette.giallozafferano.it/Carciofi-alla-romana.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/carciofi-alla-romana-ukazka-2.webp",
+            "alt": "Nasekej čerstvé bylinky",
+            "note": "Ukázka techniky · Nasekej čerstvé bylinky",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/hands-chopping-parsley-5902546/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "puntarelle-alla-romana": {
@@ -4365,6 +8134,19 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "changes": "Převedeno do WebP.",
             "note": "Puntarelle na prkénku těsně před oddělením výhonků."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
           }
         }
       ],
@@ -4419,7 +8201,22 @@
         "license": "CC BY (YouTube)",
         "licenseUrl": "https://www.youtube.com/t/creative_commons",
         "changes": "Výřez z původního videozáběru a převod do WebP."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/vignarola-romana-ukazka-2.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "suppli-al-telefono": {
       "sources": [
@@ -4445,6 +8242,34 @@
           "title": "GialloZafferano – Supplì al telefono",
           "url": "https://ricette.giallozafferano.it/Suppli-al-telefono.html",
           "http": 200
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/suppli-al-telefono-ukazka-1.webp",
+            "alt": "Připrav rajčatový základ",
+            "note": "Ukázka techniky · Připrav rajčatový základ",
+            "author": "Alessandro Valli",
+            "url": "https://commons.wikimedia.org/wiki/File:Pappa_col_Pomodoro.ogv",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "changes": "Snímek z videa v čase 21,67 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4474,6 +8299,21 @@
           "title": "Istituto Comprensivo La Giustiniana – kroužky na plechu před pečením",
           "url": "https://www.icslagiustiniana.edu.it/images/cwattachments/418_ee2dc79d5d6fe96304659a4b1f0ac2a7.pdf"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/ciambelline-al-vino-ukazka-1.webp",
+            "alt": "Prohněť těsto",
+            "note": "Ukázka techniky · Prohněť těsto",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "torta-al-testo": {
@@ -4483,6 +8323,34 @@
           "url": "https://www.youtube.com/watch?v=lDXSPblnmCY",
           "author": "Molini Popolari Riuniti",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4591,7 +8459,48 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "pinocchiate-perugine": {
       "videos": [
@@ -4622,7 +8531,22 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-pine-nuts.webp",
+            "alt": "Piniová jádra",
+            "note": "Surovina pro tento krok · Piniová jádra",
+            "author": "Quadell",
+            "url": "https://commons.wikimedia.org/wiki/File:Pine_nuts.jpg",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "changes": "Zmenšeno a převedeno do WebP."
+          }
+        }
+      ]
     },
     "faraona-alla-leccarda": {
       "videos": [
@@ -4654,7 +8578,48 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-oil.webp",
+            "alt": "Přidávání oleje",
+            "note": "Ukázka techniky · Přidávání oleje",
+            "author": "Nadin Sh.",
+            "url": "https://www.pexels.com/video/32236786/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-garlic.webp",
+            "alt": "Krájení česneku",
+            "note": "Ukázka techniky · Krájení česneku",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/close-up-of-a-person-chopping-garlic-10431981/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-bread-cut.webp",
+            "alt": "Krájení chleba",
+            "note": "Ukázka techniky · Krájení chleba",
+            "author": "T Leish",
+            "url": "https://www.pexels.com/video/a-person-cutting-a-bread-9020646/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,15 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "ciaramicola-perugina": {
       "videos": [
@@ -4663,6 +8628,21 @@
           "url": "https://www.youtube.com/watch?v=D9UnCXKpoaE",
           "author": "Umbriatourism",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-eggs.webp",
+            "alt": "Prošlehávání vajec",
+            "note": "Ukázka techniky · Prošlehávání vajec",
+            "author": "Ketut Subiyanto",
+            "url": "https://www.pexels.com/video/sprinkling-salt-on-a-scrambled-egg-4823187/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,41 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4674,6 +8654,34 @@
           "author": "Umbriatourism",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-apple-cut.webp",
+            "alt": "Krájení jablek",
+            "note": "Ukázka techniky · Krájení jablek",
+            "author": "Thanaa Rabbaa",
+            "url": "https://www.pexels.com/video/slicing-apples-on-wooden-cutting-board-37230000/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "torcolo-di-san-costanzo": {
@@ -4684,6 +8692,21 @@
           "author": "Tv2000it",
           "scope": "recipe"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "panpepato-ternano": {
@@ -4693,6 +8716,21 @@
           "url": "https://www.youtube.com/watch?v=MwTEWf385Qc",
           "author": "Umbriatourism",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-chocolate.webp",
+            "alt": "Míchání rozpuštěné čokolády",
+            "note": "Ukázka techniky · Míchání rozpuštěné čokolády",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/person-mixing-chocolate-in-a-bowl-6112841/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,25 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4716,6 +8754,34 @@
           "title": "GialloZafferano – risi e bisi",
           "url": "https://ricette.giallozafferano.it/Risi-e-bisi.html"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/risi-e-bisi-ukazka-1.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-cheese-grate.webp",
+            "alt": "Strouhání sýra",
+            "note": "Ukázka techniky · Strouhání sýra",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/a-person-grating-cheese-6161933/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "sarde-in-saor": {
@@ -4737,6 +8803,47 @@
         {
           "title": "GialloZafferano – sarde in saor",
           "url": "https://ricette.giallozafferano.it/Sarde-in-saor.html"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/sarde-in-saor-ukazka-1.webp",
+            "alt": "Smažení drobných ryb",
+            "note": "Ukázka techniky · Smažení drobných ryb",
+            "author": "IslandHopper X",
+            "url": "https://www.pexels.com/video/crispy-fried-fish-in-hot-oil-pan-31246923/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/sarde-in-saor-ukazka-2.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4765,6 +8872,34 @@
           "url": "https://ricette.giallozafferano.it/Baccala-mantecato-alla-veneziana.html",
           "http": 200
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/baccala-mantecato-ukazka-2.webp",
+            "alt": "Přilévání oleje",
+            "note": "Ukázka techniky · Přilévání oleje",
+            "author": "Nadin Sh.",
+            "url": "https://www.pexels.com/video/32236786/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,5 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-pot-steam.webp",
+            "alt": "Voda při mírném varu",
+            "note": "Ukázka techniky · Voda při mírném varu",
+            "author": "Anna Tarazevich",
+            "url": "https://www.pexels.com/video/close-up-of-boiling-water-7261519/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "baccala-alla-vicentina": {
@@ -4780,6 +8915,34 @@
         {
           "title": "Confraternita del Bacalà alla Vicentina – klasický postup",
           "url": "https://baccalaallavicentina.it/ricetta-classica-del-bacala-alla-vicentina/"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-cheese-grate.webp",
+            "alt": "Strouhání sýra",
+            "note": "Ukázka techniky · Strouhání sýra",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/a-person-grating-cheese-6161933/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 4 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4813,7 +8976,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "fegato-alla-veneziana": {
       "videos": [
@@ -4839,6 +9017,34 @@
           "title": "USDA – bezpečná teplota pro vnitřnosti",
           "url": "https://ask.fsis.usda.gov/article/To-what-temperature-should-I-cook-beef"
         }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/fegato-alla-veneziana-ukazka-1.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-onion.webp",
+            "alt": "Přidávání nakrájené cibule",
+            "note": "Ukázka techniky · Přidávání nakrájené cibule",
+            "author": "Maksim Goncharenok",
+            "url": "https://www.pexels.com/video/6161941/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 2,9 s, zmenšený a převedený do WebP."
+          }
+        }
       ]
     },
     "bigoli-con-l-anatra": {
@@ -4854,6 +9060,34 @@
           "url": "https://www.youtube.com/watch?v=qBoiTrDfY-g",
           "author": "La Fiamma1988",
           "scope": "recipe"
+        }
+      ],
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-carrot.webp",
+            "alt": "Příprava mrkve",
+            "note": "Ukázka techniky · Příprava mrkve",
+            "author": "Ron Lach",
+            "url": "https://www.pexels.com/video/a-person-peeling-and-cutting-carrots-8466812/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-boil-pasta.webp",
+            "alt": "Vkládání těstovin do hrnce",
+            "note": "Ukázka techniky · Vkládání těstovin do hrnce",
+            "author": "José Alfredo Munguía Lira",
+            "url": "https://www.pexels.com/video/3472823/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
         }
       ]
     },
@@ -4929,7 +9163,35 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Zmenšeno a převedeno do WebP. Upravená fotografie je pod stejnou licencí."
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 0,
+          "photo": {
+            "file": "priprava/technika-batter.webp",
+            "alt": "Míchání těsta v míse",
+            "note": "Ukázka techniky · Míchání těsta v míse",
+            "author": "PNW Production",
+            "url": "https://www.pexels.com/video/person-mixing-batter-in-a-bowl-7677138/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,05 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     },
     "crema-carsolina": {
       "videos": [
@@ -4974,7 +9236,65 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "changes": "Převod do WebP, u větších snímků zmenšeno"
-      }
+      },
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-stir-cream.webp",
+            "alt": "Míchání krému v kastrůlku",
+            "note": "Ukázka techniky · Míchání krému v kastrůlku",
+            "author": "Max Griss",
+            "url": "https://www.pexels.com/video/smooth-whisking-of-creamy-sauce-in-cookware-40547037/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
+    },
+    "calcionetti-con-ceci": {
+      "stepPhotos": [
+        {
+          "step": 1,
+          "photo": {
+            "file": "priprava/technika-knead.webp",
+            "alt": "Ruční hnětení těsta",
+            "note": "Ukázka techniky · Ruční hnětení těsta",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/6092039/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 5,15 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 2,
+          "photo": {
+            "file": "priprava/technika-roll.webp",
+            "alt": "Vyvalování těsta válečkem",
+            "note": "Ukázka techniky · Vyvalování těsta válečkem",
+            "author": "ROMAN ODINTSOV",
+            "url": "https://www.pexels.com/video/person-using-rolling-pin-to-flatten-dough-5951648/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3,45 s, zmenšený a převedený do WebP."
+          }
+        },
+        {
+          "step": 3,
+          "photo": {
+            "file": "priprava/technika-hot-oil.webp",
+            "alt": "Rozehřátí oleje v pánvi",
+            "note": "Ukázka techniky · Rozehřátí oleje v pánvi",
+            "author": "RDNE Stock project",
+            "url": "https://www.pexels.com/video/5738523/",
+            "license": "Licence Pexels",
+            "licenseUrl": "https://www.pexels.com/license/",
+            "changes": "Snímek z videa v čase 3 s, zmenšený a převedený do WebP."
+          }
+        }
+      ]
     }
   };
 
@@ -5006,6 +9326,10 @@
   };
 
   const verifiedRegionalVideos = {
+    'focaccia-barese': { embedId: 'J7HPQ4kQPWA', author: 'Cookist' },
+    'insalata-caprese': { embedId: 'Y-j3ZxGnMC8', author: 'Le Ricette di Lara', notes: 'Lara používá buvolí mozzarellu. Český rozpis počítá s čerstvou mozzarellou.' },
+    'bucatini-all-amatriciana': { embedId: '35x1lC_fd3o', author: 'CookAroundTv' },
+    'tiramisu-treviso': { embedId: 'hykxHfmYMjo', author: 'Accademia del Tiramisù' },
     'tartiflette-valdigne': { embedId: '6zg3CrIcYUE', author: 'RecipeTin Eats', notes: 'Chef JB ukazuje přípravu brambor, cibule a slaniny, sestavení s Reblochonem, zapékání a podávání.' },
     'torciglione-umbro': { embedId: 'sRnPxWIc5EY', author: 'Umbriatourism', notes: 'Regionální postup ukazuje ušlehání bílků, práci s mandlovým těstem, tvarování, zdobení a pečení. Český rozpis používá běžné sladké mandle.' },
     'baicoli-veneziani': { embedId: 'EKN03QUextE', author: 'biliku64', notes: 'Benátský videopostup ukazuje vznik těsta, pečení válečků, krájení i druhé pečení plátků.' },
@@ -5185,6 +9509,20 @@
     "frittelle-alla-veneziana": { embedId: "HY-YMf8cxgA", author: "Cookist" },
   };
 
+  const regionalVideoLanguages = {
+    '6zg3CrIcYUE': 'en', // RecipeTin Eats
+    'Bmzdt9gEUSw': 'de', // EDEKA
+    'bRzSDA5E4ls': 'de', // Wilder Kaiser
+    '5XgUIUxyZmY': 'es', // Georgina Raices y Sabores
+    'lxz6v3LyRCY': 'en', // Vincenzo's Plate
+    'UYXwuGcOesE': 'it-en', // Pasta Grannies
+    'F9D9h7iARt4': 'en' // Your Guardian Chef
+  };
+
+  function withRegionalVideoLanguage(video) {
+    return { ...video, language: video.language || regionalVideoLanguages[video.embedId] || 'it' };
+  }
+
   const regionalReferences = {
     'pane-segale-noci-donnas': {
       title: 'Údolí Aosty – složení a tvar žitného chleba pan ner',
@@ -5275,8 +9613,13 @@
     const supportingSource = regionalSupportingSources[recipe.id];
     if (supportingSource) recipe.sources.push(supportingSource);
     const reference = regionalReferences[recipe.id];
-    const video = verifiedRegionalVideos[recipe.id];
-    recipe.regionalReference = video ? { ...reference, video } : reference;
+    const video = verifiedRegionalVideos[recipe.id] || reference?.video;
+    if (video) {
+      recipe.regionalReference = { ...reference, video: Array.isArray(video)
+        ? video.map(withRegionalVideoLanguage) : withRegionalVideoLanguage(video) };
+    } else {
+      recipe.regionalReference = reference;
+    }
     const entry = preparation[recipe.id];
     if (!entry) continue;
     const references = entry.videos || [];

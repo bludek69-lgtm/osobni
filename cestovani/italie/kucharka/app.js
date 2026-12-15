@@ -2,8 +2,10 @@
   'use strict';
 
   const { regions, recipes, journeys, guides, cucina, language, recipeVideos = {}, recipeAliases = {}, ingredientTips = {},
+    recipeProducts = {},
     shoppingLinks = [], shoppingCategories = [] } = window.cookbook;
   const main = document.querySelector('main');
+  const photoPreview = document.querySelector('#photo-preview');
   const regionById = new Map(regions.map(region => [region.id, region]));
   const recipeById = new Map(recipes.map(recipe => [recipe.id, recipe]));
   const demoRecipe = recipeById.get('panzanella');
@@ -105,10 +107,11 @@
 
   function purchaseOptions(ingredients, featured = []) {
     const names = ingredients.filter(item => item.shop !== false).map(item => searchText(item.name));
-    const featuredCategories = new Set(featured.map(item => item.category));
+    const products = [...new Map(featured.map(item => [item.url, item])).values()];
+    const featuredCategories = new Set(products.map(item => item.category));
     const categories = shoppingCategories.filter(category =>
       !featuredCategories.has(category.id) && names.some(name => category.matches.test(name)));
-    return [...featured, ...categories.slice(0, Math.max(0, 3 - featured.length)), ...shoppingLinks];
+    return [...products, ...categories.slice(0, Math.max(0, 3 - products.length)), ...shoppingLinks];
   }
 
   function regionLink(id) {
@@ -137,12 +140,19 @@
     return `<button type="button" class="secondary favorite" data-action="favorite" data-id="${recipe.id}" aria-pressed="${active}" aria-label="${active ? 'Odebrat z oblíbených' : 'Uložit do oblíbených'}: ${escape(recipe.it)}"><span aria-hidden="true">${active ? '♥' : '♡'}</span> ${active ? 'Uloženo' : 'Oblíbit'}</button>`;
   }
 
-  function recipeVisual(recipe) {
+  function photoButton(image, description) {
+    return `<button type="button" class="photo-open" data-action="photo-open" aria-haspopup="dialog"
+      aria-label="Zvětšit fotografii – ${escape(description)}">${image}</button>`;
+  }
+
+  function recipeVisual(recipe, enlarge = false) {
     if (recipe.image) {
       const credit = recipe.imageCredit;
       const visualClass = credit?.uncropped ? 'visual visual--uncropped' : 'visual';
       const label = credit?.uncropped ? '' : `<span class="visual-label">${escape(credit?.label || 'Ilustrační snímek · AI')}</span>`;
-      return `<div class="${visualClass}"><img src="./media/${escape(recipe.image)}" alt="${escape(credit?.alt || '')}" loading="lazy">${label}</div>`;
+      const description = credit?.alt || recipe.it;
+      const image = `<img src="./media/${escape(recipe.image)}" alt="${escape(description)}" loading="lazy">${label}`;
+      return `<div class="${visualClass}">${enlarge ? photoButton(image, description) : image}</div>`;
     }
     return `<div class="visual placeholder ${escape(recipe.tone || 'default')}"><span aria-hidden="true">${symbols[recipe.tone] || symbols.default}</span><span class="visual-label">${recipe.coverSource ? 'Fotografie u zdroje' : 'Zástupný obrázek'}</span></div>`;
   }
@@ -157,7 +167,7 @@
     const credit = recipe.imageCredit;
     const source = recipe.coverSource;
     const hasCredit = credit?.author || credit?.publisher;
-    return `<div class="recipe-picture">${recipeVisual(recipe)}${hasCredit
+    return `<div class="recipe-picture">${recipeVisual(recipe, true)}${hasCredit
       ? `<p class="photo-credit">${credit.note ? escape(credit.note) + '<br>' : ''}${photoCredit(credit)}</p>` : ''}
       ${!hasCredit && source ? `<p class="photo-credit">${sourceLink(source.url, 'Fotografie hotového jídla u zdroje')}${source.note ? `<br>${escape(source.note)}` : ''}</p>` : ''}</div>`;
   }
@@ -166,11 +176,13 @@
     const photos = step.photos || (step.picture
       ? [{ file: step.picture, alt: step.title, note: 'Ilustrační snímek · AI' }] : []);
     if (!photos.length) return '';
-    return `<div class="step-photos">${photos.map(photo => `<figure>
-      <img src="./media/${escape(photo.file)}" alt="${escape(photo.alt || step.title)}" loading="lazy">
-      <figcaption>${photo.note ? escape(photo.note) : ''}
-        ${photo.author ? `<span class="photo-credit">${photoCredit(photo)}</span>` : ''}</figcaption>
-      </figure>`).join('')}</div>`;
+    return `<div class="step-photos">${photos.map(photo => {
+      const description = photo.alt || step.title;
+      const image = `<img src="./media/${escape(photo.file)}" alt="${escape(description)}" loading="lazy">`;
+      return `<figure>${photoButton(image, description)}
+        <figcaption>${escape(photo.note)}${photo.author ? `<span class="photo-credit">${photoCredit(photo)}</span>` : ''}</figcaption>
+        </figure>`;
+    }).join('')}</div>`;
   }
 
   function card(recipe) {
@@ -197,7 +209,7 @@
       ${movie}
       <div class="guide-copy"><p class="eyebrow">Digitální průvodce</p><h3>${guide.name} <small>${guide.role}</small></h3>
         <p>${escape(guide[context])}</p>
-        ${hasVideo ? `<button type="button" class="secondary guide-play" data-action="guide-play" aria-label="Přehrát video · ${guide.name}"><span aria-hidden="true">▶</span> Přehrát video</button>
+        ${hasVideo ? `<div class="guide-play-row"><button type="button" class="secondary guide-play" data-action="guide-play" aria-label="Přehrát video · ${guide.name}"><span aria-hidden="true">▶</span> Přehrát video</button> ${videoLanguage(language)}</div>
           <p class="muted media-status" data-media-status role="status" hidden></p>`
           : media?.audio ? `<audio class="guide-media" controls preload="none" src="${escape(media.audio)}"></audio>`
           : '<p class="muted media-status">Textová ukázka</p>'}
@@ -228,14 +240,14 @@
         <div class="actions"><button type="button" class="button" data-action="open-kitchen">Vařit se Sofií</button><a class="button secondary" href="#regiony">Objevit regiony</a>
           ${showVideos ? '<a class="text-button" href="#pruvodci">Seznámit se se Sofií</a>' : ''}</div>
       </div>
-      <a class="hero-picture" href="#recept/${demoRecipe.id}">
-        <img src="./media/panzanella.webp" alt="Mísa panzanelly s kousky chleba, rajčaty, okurkou a bazalkou" fetchpriority="high">
-        <div class="hero-caption"><span><strong>Panzanella</strong><small>Toskánsko</small></span><span>Ilustrační snímek · AI</span></div>
-      </a>
+      <figure class="hero-photo"><a class="hero-picture" href="#recept/${demoRecipe.id}">
+        <img src="./media/${escape(demoRecipe.image)}" alt="${escape(demoRecipe.imageCredit?.alt || demoRecipe.it)}" fetchpriority="high">
+        <div class="hero-caption"><span><strong>Panzanella</strong><small>Toskánsko</small></span></div>
+      </a>${demoRecipe.imageCredit ? `<figcaption class="photo-credit">${photoCredit(demoRecipe.imageCredit)}</figcaption>` : ''}</figure>
     </section>
     <section class="section kitchen" id="kitchen" aria-labelledby="kitchen-heading">
       <div class="section-heading"><h2 id="kitchen-heading" tabindex="-1">Panzanella se Sofií</h2><a href="#recept/${demoRecipe.id}">Celý recept</a></div>
-      <div class="kitchen-grid"><figure class="kitchen-photo"><div id="kitchen-scene"></div><figcaption>Ilustrační snímky · AI</figcaption></figure>
+      <div class="kitchen-grid"><figure class="kitchen-photo"><div id="kitchen-scene"></div><figcaption id="kitchen-credit"></figcaption></figure>
         <div class="panel kitchen-controls" id="cooking-demo"></div></div>
     </section>
     <section class="section" aria-labelledby="guides"><div class="section-heading"><h2 id="guides">Sofia</h2></div>
@@ -431,6 +443,12 @@
       `<li><span>${escape(item.name)}</span><strong>${escape(quantity(item, scale))}</strong></li>`).join('')}</ul>`;
   }
 
+  function videoLanguage(code) {
+    const labels = { cs: 'Česky', it: 'Italsky', en: 'Anglicky', de: 'Německy', es: 'Španělsky',
+      'it-en': 'Italsky a anglicky', und: 'Původní jazyk' };
+    return `<span class="video-language">${escape(labels[code] || labels.und)}</span>`;
+  }
+
   function recipeVideoPlayer(recipe, video) {
     const isPeer = Boolean(video.peerPlayer);
     const author = video.author || 'GialloZafferano';
@@ -452,7 +470,7 @@
       if (Number.isInteger(video.endSeconds) && video.endSeconds > (video.startSeconds ?? 0)) embed += `&end=${video.endSeconds}`;
     }
     return `<details class="recipe-video" data-recipe-embed="${escape(embed)}"${isPeer ? ' data-recipe-peer' : ''}>
-      <summary>${escape(video.label || 'Přehrát videopostup ' + author)}</summary>
+      <summary>${escape(video.label || 'Přehrát videopostup ' + author)} ${videoLanguage(video.language)}</summary>
       <div class="recipe-video-screen${isPeer ? ' recipe-video-screen--with-credit' : ''}" data-video-title="Videopostup ${escape(author)} – ${escape(recipe.it)}"></div>
       ${video.notes ? `<p class="muted">${escape(video.notes)}</p>` : ''}
     </details>`;
@@ -469,7 +487,7 @@
     const video = recipeVideos[recipe.id];
     if (!video) return '';
     return `<details class="recipe-video" data-local-recipe-video>
-      <summary>Přehrát videorecept se Sofií</summary>
+      <summary>Přehrát videorecept se Sofií ${videoLanguage('cs')}</summary>
       <div class="recipe-video-screen"><video controls playsinline preload="none" src="${escape(video.file)}" aria-label="Videorecept se Sofií – ${escape(recipe.it)}">
         <track kind="captions" src="${escape(video.captions)}" srclang="cs" label="Čeština">
       </video></div>
@@ -482,13 +500,17 @@
     const suggested = related.length ? related.slice(0, 3) : recipes.filter(other => other.id !== recipe.id).slice(0, 2);
     const places = recipe.regions.flatMap(id => journeys[id] || []).filter(source => !isVideoPlatform(source.url));
     const ingredientTip = ingredientTips[recipe.id];
-    const buyingOptions = purchaseOptions(recipe.ingredients, ingredientTip?.links);
+    const buyingOptions = purchaseOptions(recipe.ingredients, [...(ingredientTip?.links || []), ...(recipeProducts[recipe.id] || [])]);
     const reference = recipe.gialloZafferano;
     const regionalSource = recipe.regionalReference;
-    const procedureUrls = [reference?.url, regionalSource?.url];
-    const photoSources = (recipe.methodPhotoLinks || []).filter(source => !procedureUrls.includes(source.url));
-    const writtenSources = recipe.sources.filter(source => !procedureUrls.includes(source.url) && !isVideoPlatform(source.url)
-      && !photoSources.some(photo => photo.url === source.url));
+    const procedure = [
+      reference?.url && { url: reference.url, title: reference.blog ? 'Postup na blogu GialloZafferano' : 'Postup na GialloZafferano' },
+      regionalSource?.url && { url: regionalSource.url, title: regionalSource.title },
+      ...recipe.sources
+    ].filter(source => source?.url && !isVideoPlatform(source.url));
+    const writtenSources = procedure.filter((source, index) => procedure.findIndex(item => item.url === source.url) === index);
+    const writtenUrls = new Set(writtenSources.map(source => source.url));
+    const photoSources = (recipe.methodPhotoLinks || []).filter(source => !writtenUrls.has(source.url));
     return `<a class="back" href="#recepty">Všechny recepty</a>
       <div class="recipe-heading"><div><p class="eyebrow">${recipe.regions.map(regionLink).join(' · ')} · ${escape(recipe.type)}</p>
         <h1 lang="it">${escape(recipe.it)}</h1><p class="subtitle">${escape(recipe.cs)}</p><p>${escape(recipe.intro)}</p>
@@ -514,10 +536,7 @@
           <p id="shopping-feedback" role="status" hidden></p>
         </section>
         <section class="panel"><h2>Postup</h2>${localRecipeVideo(recipe)}${recipeVideoPlayers(recipe)}<ol class="steps">${recipe.steps.map(item =>
-          `<li><h3>${escape(item.title)}</h3><p>${escape(item.text)}</p>${stepPhotos(item)}</li>`).join('')}</ol>
-          ${reference?.url ? `<p class="muted">${sourceLink(reference.url, reference.blog ? 'Referenční postup na blogu hostovaném na GialloZafferano' : 'Referenční postup na GialloZafferano')}</p>` : ''}
-          ${regionalSource?.url ? `<p class="muted">${sourceLink(regionalSource.url, regionalSource.title)}</p>` : ''}
-          ${photoSources.length ? `<h3>Fotografie přípravy u zdroje</h3>${links(photoSources)}` : ''}</section>
+          `<li><h3>${escape(item.title)}</h3><p>${escape(item.text)}</p>${stepPhotos(item)}</li>`).join('')}</ol></section>
       </div>
       <section class="section panel notes"><div><h2>Původ a tradice</h2><p>${escape(recipe.origin)}</p>
         <p class="muted">Podoba jídla se může lišit podle místa i domácnosti.</p></div>
@@ -526,6 +545,7 @@
         <div><h2>Alergeny</h2><p>${escape(recipe.allergens)} U konkrétních výrobků zkontroluj složení a upozornění na možnou křížovou kontaminaci.</p></div>
       </section>
       <section class="section panel"><h2>Zdroje a inspirace</h2>${writtenSources.length ? links(writtenSources) : ''}
+        ${photoSources.length ? `<details class="photo-sources"><summary>Další obrazové zdroje</summary>${links(photoSources)}</details>` : ''}
         ${recipe.imageCredit?.url && !recipe.imageCredit.author && !recipe.imageCredit.publisher ? links([{ title: recipe.imageCredit.label, url: recipe.imageCredit.url }]) : ''}
         ${places.length ? `<h3>Výlet k receptu</h3>${links(places)}` : `<p><a href="${cucina}">Italská kuchyně na cestovatel69.cz</a></p>`}
       </section>
@@ -592,6 +612,7 @@
     }
     const [page, id] = hash.split('/');
     if (cooking) closeCooking();
+    if (photoPreview.open) photoPreview.close();
     let body;
     switch (page) {
       case '': case 'domu': case 'pruvodci': body = home(); break;
@@ -656,10 +677,12 @@
 
   function demoPhoto(item, index) {
     const scene = document.querySelector('#kitchen-scene');
-    const picture = item.picture || 'panzanella.webp';
     if (scene.dataset.step === String(index)) return;
+    const photo = item.photos?.[0] || demoRecipe.imageCredit;
+    const picture = photo?.file || demoRecipe.image;
     scene.dataset.step = index;
-    scene.innerHTML = `<img src="./media/${escape(picture)}" alt="" loading="lazy"><span class="scene-step">Krok ${index + 1} z ${demoRecipe.steps.length}</span>`;
+    scene.innerHTML = `<img src="./media/${escape(picture)}" alt="${escape(photo?.alt || demoRecipe.it)}" loading="lazy"><span class="scene-step">Krok ${index + 1} z ${demoRecipe.steps.length}</span>`;
+    document.querySelector('#kitchen-credit').innerHTML = photo ? photoCredit(photo) : '';
   }
 
   function demoProgress(recipe, index, done) {
@@ -698,7 +721,6 @@
       const nextAction = last ? (inline ? 'demo-finish' : 'cook-close') : 'cook-next';
       const nextText = last ? (inline ? 'Dokončit ukázku' : 'Zpět na recept') : 'Další krok';
       const photos = inline ? '' : stepPhotos(item);
-      const photoSource = !inline && !item.photos?.length && recipe.methodPhotoLinks?.[0];
       const progress = `<p class="eyebrow">Krok ${index + 1} z ${recipe.steps.length} · hotovo ${done.size}</p>`;
       surface.innerHTML = `<div class="cook-top">${inline ? progress : `<div class="cook-guide">
         <img src="./media/sofia.webp" alt="" width="48" height="48">
@@ -707,7 +729,6 @@
       ${inline ? demoProgress(recipe, index, done) : ''}
       <${titleTag} id="cook-title">${escape(item.title)}</${titleTag}><p class="cook-step">${escape(item.text)}</p>
       ${photos}
-      ${photoSource ? `<p>${sourceLink(photoSource.url, 'Fotografie přípravy u zdroje')}</p>` : ''}
       ${inline ? demoPortions(recipe) : ''}
       <div class="actions"><button type="button" class="secondary" data-action="cook-done" aria-pressed="${done.has(index)}">${done.has(index) ? 'Hotovo ✓' : 'Označit jako hotové'}</button>
       <button type="button" class="secondary" data-action="cook-ingredients" aria-expanded="${showIngredients}" aria-controls="cook-ingredient-values">${showIngredients ? 'Skrýt suroviny' : 'Zobrazit suroviny'}</button></div>
@@ -874,6 +895,15 @@
     if (!button) return;
     const { action, id, key, delta } = button.dataset;
     switch (action) {
+      case 'photo-open': {
+        const image = button.querySelector('img');
+        const previewImage = photoPreview.querySelector('img');
+        previewImage.src = image.currentSrc || image.src;
+        previewImage.alt = image.alt;
+        photoPreview.querySelector('#photo-preview-title').textContent = image.alt;
+        photoPreview.showModal();
+        break;
+      }
       case 'favorite': toggleFavorite(id, button); break;
       case 'index-letter':
         indexFilters.letter = button.dataset.letter;

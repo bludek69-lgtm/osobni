@@ -336,6 +336,10 @@
       embedId: 'EvhK1QDe5Lg',
       notes: 'Šéfkuchař Roberto Panizza vaří z ligurských bylin a sýra prescinseua.',
     },
+    'ragu-alla-bolognese': {
+      embedId: '_u7pj5FWX2E', author: 'GialloZafferano', label: 'Přehrát přípravu boloňského ragù',
+      notes: 'GialloZafferano ukazuje přípravu omáčky. Spojení s tagliatelle najdeš v celém videoreceptu se Sofií.'
+    },
     'spaghetti-alla-carbonara': {
       embedId: 'spJjSRpoA1s',
       notes: 'V českém rozpisu používáme pasterované žloutky.',
@@ -370,6 +374,7 @@
   for (const recipe of window.cookbook.recipes) {
     const url = recipePages[recipe.id];
     const video = videos[recipe.id];
-    if (url || video) recipe.gialloZafferano = { url, blog: url?.startsWith('https://blog.giallozafferano.it/'), video };
+    if (url || video) recipe.gialloZafferano = { url, blog: url?.startsWith('https://blog.giallozafferano.it/'),
+      video: video && { language: 'it', ...video } };
   }
 })();
