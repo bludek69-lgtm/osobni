@@ -130,6 +130,7 @@
 
   function open() {
     previousFocus = document.activeElement;
+    delete banner.dataset.initial;
     banner.hidden = false;
     banner.querySelector('button').focus();
   }
@@ -201,7 +202,7 @@
     if (location.pathname.includes('/demo/')) return;
     const css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = '/assets/css/analytics-consent.css?v=20261118-quality1';
+    css.href = '/assets/css/analytics-consent.css?v=20261215-mobile';
     document.head.appendChild(css);
     banner = document.createElement('section');
     banner.className = 'analytics-consent';
@@ -216,7 +217,9 @@
     banner.querySelector('[data-choice="no"]').textContent = text[3];
     banner.querySelector('[data-choice="close"]').textContent = text[8];
     status = banner.querySelector('.analytics-consent__status');
-    document.body.appendChild(banner);
+    const homeIntro = document.querySelector('.home-page .editorial-home-hero .editorial-intro');
+    if (homeIntro) homeIntro.after(banner);
+    else document.body.appendChild(banner);
     const controls = document.createElement('span');
     controls.className = 'analytics-privacy-links';
     const settings = document.createElement('button');
@@ -233,6 +236,7 @@
     else { controls.classList.add('analytics-privacy-links--floating'); document.body.appendChild(controls); }
     installAdvertising(controls);
     const choice = readChoice();
+    if (!choice) banner.dataset.initial = '';
     banner.hidden = !!choice;
     banner.querySelector('[data-choice="close"]').hidden = !choice;
     if (choice) apply(choice.allowed);

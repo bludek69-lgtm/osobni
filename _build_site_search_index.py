@@ -126,10 +126,65 @@ try:
 except (OSError,subprocess.SubprocessError,ValueError,TypeError):
  print('Warning: language lesson data could not be indexed.')
 
-out=ROOT/'assets/data/site-search-index.json';out.parent.mkdir(parents=True,exist_ok=True)
-data=json.dumps({'documents':records},ensure_ascii=False,separators=(',',':'))
-if '--check' in sys.argv:
- if not out.exists() or out.read_text(encoding='utf8')!=data:raise SystemExit('Search index is stale: run python _build_site_search_index.py')
-else:out.write_text(data,encoding='utf8')
+COOKBOOK = '/cestovani/italie/kucharka/'
+cookbook_root = ROOT / COOKBOOK.lstrip('/')
+cookbook_html = BeautifulSoup((cookbook_root / 'index.html').read_text(encoding='utf8'), 'html.parser')
+recipe_scripts = [
+    tag['src'].split('?')[0] for tag in cookbook_html.select('script[src^="./recepty/"]')
+]
+cookbook_loader = """
+global.window = global;
+require('./obsah.js');
+for (const script of process.argv.slice(1)) require(script);
+const {recipes, recipeAliases, regions} = cookbook;
+const regionNames = Object.fromEntries(regions.map(region => [region.id, region.it]));
+process.stdout.write(JSON.stringify(recipes.map(({id, cs, it, intro, regions}) => ({
+  id, cs, it, intro, aliases: recipeAliases[id] || [], regions: regions.map(key => regionNames[key] || key)
+}))));
+"""
+raw = subprocess.run(
+    ['node', '-e', cookbook_loader, *recipe_scripts], cwd=cookbook_root,
+    capture_output=True, check=True, timeout=30
+).stdout
+recipes = json.loads(raw)
+if not recipes or len({recipe['id'] for recipe in recipes}) != len(recipes):
+    raise SystemExit('Cookbook search requires unique recipe IDs.')
+
+for recipe in recipes:
+    for language, section, description in (
+        ('cs', 'Interaktivní kuchařka', ' — '.join(
+            part for part in (recipe['cs'] if recipe['cs'] != recipe['it'] else '', recipe['intro']) if part
+        )),
+        ('en', 'Interactive cookbook', 'Ingredients and step-by-step instructions are in Czech.'),
+        ('it', 'Ricettario interattivo', 'Ingredienti e preparazione passo per passo in ceco.'),
+    ):
+        records.append({
+            'title': recipe['it'],
+            'section': section,
+            'url': COOKBOOK + '#recept/' + recipe['id'],
+            'lang': language,
+            'targetLang': 'cs',
+            'kind': 'recipe',
+            'keywords': ' '.join([recipe['it'], recipe['cs'], *recipe['aliases'], *recipe['regions']]),
+            'text': description,
+        })
+
+out = ROOT / 'assets/data/site-search-index.json'
+out.parent.mkdir(parents=True, exist_ok=True)
+
+def write_index(path, data):
+    serialized = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    if '--check' in sys.argv:
+        if not path.exists() or path.read_text(encoding='utf8') != serialized:
+            raise SystemExit(f'Search index is stale: {path.name}. Run python _build_site_search_index.py')
+    else:
+        path.write_text(serialized, encoding='utf8')
+
+write_index(out, {'documents': records})
+fields = ('url', 'title', 'section', 'text', 'kind', 'keywords', 'targetLang')
+for language in ('cs', 'en', 'it'):
+    # Keep one full-text file per language. Rows omit repeated JSON keys and language tags.
+    rows = [[record.get(field, '') for field in fields] for record in records if record['lang'] == language]
+    write_index(out.with_name(f'site-search-{language}.json'), rows)
 assert any('pienza' in x['text'].lower() for x in records)
 print(f'{len(records)} search sections; {out.stat().st_size:,} bytes')

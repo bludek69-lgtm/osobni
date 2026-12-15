@@ -6,7 +6,7 @@
   if (document.getElementById('cestovatel-analytics-consent')) return;
   const privacy = document.createElement('script');
   privacy.id = 'cestovatel-analytics-consent';
-  privacy.src = '/assets/js/analytics-consent.js?v=20261118-quality1';
+  privacy.src = '/assets/js/analytics-consent.js?v=20261215-mobile';
   document.head.appendChild(privacy);
 })();
 
@@ -61,7 +61,7 @@
   function install() {
     if (!document.querySelector('.site-header__inner')) return;
     const script = document.createElement('script');
-    script.src = '/assets/js/site-search.js?v=20261127-zajmy-tri-videa';
+    script.src = '/assets/js/site-search.js?v=20261215-search';
     document.body.appendChild(script);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', install);

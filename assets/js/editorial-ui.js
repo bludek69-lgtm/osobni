@@ -100,7 +100,7 @@
  }
  const banner=document.createElement('aside');banner.className='home-season';
  banner.innerHTML='<div class="home-season-copy"><p class="home-season-kicker"></p><p class="home-season-message"></p><p class="home-season-caption"></p></div><div class="home-season-art" aria-hidden="true"></div>';
- hero.prepend(banner);
+ hero.append(banner);
  let override=local&&keys.includes(params.get('season'))?params.get('season'):null;
  function render(){
   const date=dateForPreview(),key=override||calendar(date),content=text[key];
