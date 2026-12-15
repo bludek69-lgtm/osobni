@@ -71,7 +71,7 @@
 </header>
 <div class="uc-prose">
 <p>
-            The main appliance is an electric boiler <strong>9 kW Protherm RAY</strong>. There is no real meter yet — instead the runtime is calculated: every 2 minutes demand cron increments the counter when the boiler is on. At the end of the day, it adds up
+            The main appliance is an electric boiler <strong>9 kW Protherm RAY</strong>. There is no real meter yet — instead the runtime is calculated: every 2 minutes demand cron increments the counter when the boiler is on. The daily estimate uses
             <code>kwh = (runtime_today_s / 3600) × kotel_kw</code>. About 95% accuracy, because the boiler internally modulates 3 / 6 / 9 kW according to the water temperature.
           </p>
 <p>

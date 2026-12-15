@@ -75,7 +75,7 @@
 <p>
             Hlavní spotřebič je elektrický kotel <strong>9 kW Protherm RAY</strong>. Reálný
             měřák zatím není — místo toho se počítá runtime: každé 2 minuty demand cron
-            inkrementuje counter, když je kotel zapnutý. Na konci dne se spočítá
+            inkrementuje counter, když je kotel zapnutý. Při denním součtu se spotřeba spočítá podle vzorce
             <code>kwh = (runtime_today_s / 3600) × kotel_kw</code>. Přesnost asi 95 %, protože
             kotel interně moduluje 3 / 6 / 9 kW podle teploty vody.
           </p>
