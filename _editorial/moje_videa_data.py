@@ -10,7 +10,7 @@ CORLEONE = [
     ("DxnrHMS6vlI", 1065, "/zdroje/corleone-dil-01-fotografie.html",
      "Díl 1: Bomba v Corleone (1943–1958)", "Episode 1: The bomb in Corleone (1943–1958)", "Episodio 1: La bomba a Corleone (1943–1958)"),
     ('3tHfhBnZxoY', 1082, '/zdroje/corleone-dil-02-fotografie.html', 'Díl 2: Luciano Liggio a mladí vlci (1958–1974)', 'Episode 2: Luciano Liggio and the young wolves (1958–1974)', 'Episodio 2: Luciano Liggio e i giovani lupi (1958–1974)'),
-    (None, 0, None, "Díl 3: Králové heroinu", "Episode 3: The heroin kings", "Episodio 3: I re dell’eroina"),
+    ('LOYYuODleDk', 1047, '/zdroje/corleone-dil-03-fotografie.html', 'Díl 3: Králové heroinu (1974–1981)', 'Episode 3: The heroin kings (1974–1981)', 'Episodio 3: I re dell’eroina (1974–1981)'),
 ] + [(None, 0, None, "Díl %d" % n, "Episode %d" % n, "Episodio %d" % n) for n in range(4, 10)]
 
 BERLIN = ("EK9T4Ua1kYc", 2266, None,
@@ -44,6 +44,9 @@ ITALIE = [
 ]
 
 CESKO = [
+    ('PYeCCU9zO0c', 648, '/zdroje/jizni-morava-fotografie.html', 'Jižní Morava: šest zastavení mezi vinicemi a vinnými sklepy', 'South Moravia: six stops among vineyards and wine cellars', 'Moravia meridionale: sei tappe tra vigneti e cantine'),
+    ('UZ1MUATWPfc', 720, '/zdroje/krkonosska-sklarska-remesla-fotografie.html', 'Sklo z Krkonoš: nejstarší sklárna, sklářský král a perličky z Poniklé', 'Glass from the Krkonoše: the oldest glassworks, a glassmaking king and Poniklá beads', 'Il vetro dei Monti dei Giganti: la vetreria più antica, un re del vetro e le perline di Poniklá'),
+    ('0Tmcj-r4Yd8', 516, '/zdroje/vira-prace-a-odvaha.html', 'Od bílých postav v Lukové až na Ještěd', 'From the white figures of Luková to Ještěd', 'Dalle figure bianche di Luková a Ještěd'),
     ('MfdcNesl33U', 487, '/zdroje/vanoce-na-ceske-vesnici-fotografie.html', 'Vánoce na české vesnici: zvyky, které už skoro nikdo nezná', 'Christmas in Czech villages: customs that are almost forgotten', 'Il Natale nei villaggi cechi: usanze quasi dimenticate'),
     ('awAkfoJgz7A', 466, '/zdroje/kde-se-natacely-pohadky-fotografie.html', 'Kde se natáčely české pohádky?', 'Where were Czech fairy-tale films shot?', 'Dove sono state girate le fiabe del cinema ceco?'),
     ('0uh8kscsrsk', 564, None, 'Ze skalní poustevny do podzemí Koněprus', 'From a rock hermitage to the Koněprusy caves', 'Da un eremo nella roccia alle grotte di Koněprusy'),
@@ -58,6 +61,9 @@ CESKO = [
 ]
 
 EVROPA = [
+    ('6oFU7KnNXl8', 1025, '/zdroje/vanocni-cukrovi-fotografie.html', 'Odkud se vzalo naše vánoční cukroví: cesta po Evropě', 'Where our Christmas cookies came from: a journey across Europe', 'Da dove vengono i nostri biscotti di Natale: un viaggio in Europa'),
+    ('ZxToo_ahyIE', 262, '/zdroje/monsanto-pohadka-fotografie.html', 'Monsanto: portugalská vesnice, kde jsou balvany součástí domů', 'Monsanto: the Portuguese village where boulders are part of the houses', 'Monsanto: il borgo portoghese dove i massi fanno parte delle case'),
+    ('_cTRHSd8zfc', 498, '/zdroje/nejstarsi-vanocni-trhy-fotografie.html', 'Nejstarší vánoční trhy: Drážďany, Norimberk, Vídeň a Praha', 'The oldest Christmas markets: Dresden, Nuremberg, Vienna and Prague', 'I mercatini di Natale più antichi: Dresda, Norimberga, Vienna e Praga'),
     ('rP16Gis79uA', 2886, '/zdroje/recko-skalnate-ostrovy-fotografie.html', 'Řecko bez davů: 9 skalnatých ostrovů Kyklad a Dodekanésu', 'Greece away from the crowds: nine rocky islands in the Cyclades and Dodecanese', 'Grecia lontano dalla folla: nove isole rocciose delle Cicladi e del Dodecaneso'),
     ('JxCUc4Ztz6E', 2691, '/zdroje/recko-zelene-ostrovy-fotografie.html', 'Zelené Řecko bez davů: 6 ostrovů s borovicemi, prameny a stínem', 'Green Greece away from the crowds: six islands with pines, springs and shade', 'Grecia verde lontano dalla folla: sei isole tra pini, sorgenti e ombra'),
     ('8tzRJ9Pltms', 790, '/zdroje/titicaca-film-1-fotografie.html', 'Titicaca 1: Ostrovy z rákosu a chrámy Slunce', 'Titicaca 1: Reed islands and temples of the Sun', 'Titicaca 1: Isole di canne e templi del Sole'),
