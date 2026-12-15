@@ -2988,4 +2988,11 @@
   <ns0:url><ns0:loc>https://cestovatel69.cz/zaliby/programovani/</ns0:loc><ns0:lastmod>2026-12-13</ns0:lastmod><ns0:changefreq>monthly</ns0:changefreq></ns0:url>
   <ns0:url><ns0:loc>https://cestovatel69.cz/en/zaliby/programovani/</ns0:loc><ns0:lastmod>2026-12-13</ns0:lastmod><ns0:changefreq>monthly</ns0:changefreq></ns0:url>
   <ns0:url><ns0:loc>https://cestovatel69.cz/it/zaliby/programovani/</ns0:loc><ns0:lastmod>2026-12-13</ns0:lastmod><ns0:changefreq>monthly</ns0:changefreq></ns0:url>
-<ns0:url><ns0:loc>https://cestovatel69.cz/videa/</ns0:loc><ns0:lastmod>2026-11-29</ns0:lastmod></ns0:url><ns0:url><ns0:loc>https://cestovatel69.cz/en/videa/</ns0:loc><ns0:lastmod>2026-11-29</ns0:lastmod></ns0:url><ns0:url><ns0:loc>https://cestovatel69.cz/it/videa/</ns0:loc><ns0:lastmod>2026-11-29</ns0:lastmod></ns0:url></ns0:urlset>
+<ns0:url><ns0:loc>https://cestovatel69.cz/videa/</ns0:loc><ns0:lastmod>2026-11-29</ns0:lastmod></ns0:url><ns0:url><ns0:loc>https://cestovatel69.cz/en/videa/</ns0:loc><ns0:lastmod>2026-11-29</ns0:lastmod></ns0:url><ns0:url><ns0:loc>https://cestovatel69.cz/it/videa/</ns0:loc><ns0:lastmod>2026-11-29</ns0:lastmod></ns0:url>
+  <ns0:url>
+    <ns0:loc>https://cestovatel69.cz/cestovani/italie/kucharka/</ns0:loc>
+    <ns0:lastmod>2026-12-15</ns0:lastmod>
+    <ns0:changefreq>weekly</ns0:changefreq>
+    <ns0:priority>0.8</ns0:priority>
+  </ns0:url>
+</ns0:urlset>
