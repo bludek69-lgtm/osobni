@@ -242,6 +242,8 @@ dialog { width: min(100% - 1.4rem, 45rem); max-height: min(90dvh, 46rem); paddin
 dialog::backdrop { background: #141913c4; }
 .cook-top, .cook-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .55rem; }
 .cook-top .eyebrow { margin: 0; }
+.cook-guide { display: flex; align-items: center; gap: .65rem; }
+.cook-guide img { inline-size: 3rem; block-size: 3rem; flex: 0 0 3rem; border-radius: 50%; object-position: center 28%; }
 dialog h2 { margin-block: .85rem .55rem; }
 .cook-step { font-size: clamp(1.15rem, 2.8vw, 1.42rem); }
 .timer { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .65rem; margin-block: 1.25rem; padding-block: .75rem; border-block: 1px solid var(--border); }

@@ -195,7 +195,7 @@
       </video>` : portrait;
     return `<article class="guide-card${hasVideo ? ' guide-video' : ''}" data-guide="${id}" data-context="${context}">
       ${movie}
-      <div class="guide-copy"><p class="eyebrow">Fiktivní digitální průvodce · AI</p><h3>${guide.name} <small>${guide.role}</small></h3>
+      <div class="guide-copy"><p class="eyebrow">Digitální průvodce</p><h3>${guide.name} <small>${guide.role}</small></h3>
         <p>${escape(guide[context])}</p>
         ${hasVideo ? `<button type="button" class="secondary guide-play" data-action="guide-play" aria-label="Přehrát video · ${guide.name}"><span aria-hidden="true">▶</span> Přehrát video</button>
           <p class="muted media-status" data-media-status role="status" hidden></p>`
@@ -494,7 +494,7 @@
         <h1 lang="it">${escape(recipe.it)}</h1><p class="subtitle">${escape(recipe.cs)}</p><p>${escape(recipe.intro)}</p>
         <ul class="timings"><li>Příprava <b>${duration(recipe.prep)}</b></li>${recipe.cook ? `<li>Vaření <b>${duration(recipe.cook)}</b></li>` : ''}
         ${recipe.rest ? `<li>Odležení <b>${duration(recipe.rest)}</b></li>` : ''}<li>Obtížnost <b>${escape(recipe.difficulty)}</b></li></ul>
-        <div class="actions"><button class="button" type="button" data-action="cook" data-id="${recipe.id}">Spustit režim vaření</button>
+        <div class="actions"><button class="button" type="button" data-action="cook" data-id="${recipe.id}">Vařit se Sofií</button>
           ${favoriteButton(recipe)}</div>
       </div>${recipePicture(recipe)}</div>
       ${recipe.guide ? `<section class="section"><h2>Sofia radí</h2>${guideCard(recipe.guide, 'recipe')}</section>` : ''}
@@ -699,7 +699,10 @@
       const nextText = last ? (inline ? 'Dokončit ukázku' : 'Zpět na recept') : 'Další krok';
       const photos = inline ? '' : stepPhotos(item);
       const photoSource = !inline && !item.photos?.length && recipe.methodPhotoLinks?.[0];
-      surface.innerHTML = `<div class="cook-top"><p class="eyebrow">Krok ${index + 1} z ${recipe.steps.length} · hotovo ${done.size}</p>
+      const progress = `<p class="eyebrow">Krok ${index + 1} z ${recipe.steps.length} · hotovo ${done.size}</p>`;
+      surface.innerHTML = `<div class="cook-top">${inline ? progress : `<div class="cook-guide">
+        <img src="./media/sofia.webp" alt="" width="48" height="48">
+        <div><strong>${guides.sofia.name}</strong>${progress}</div></div>`}
       ${inline ? '' : '<button type="button" class="secondary" data-action="cook-close">Zavřít</button>'}</div>
       ${inline ? demoProgress(recipe, index, done) : ''}
       <${titleTag} id="cook-title">${escape(item.title)}</${titleTag}><p class="cook-step">${escape(item.text)}</p>
