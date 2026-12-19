@@ -63,9 +63,21 @@ for record in records:
   record['kind']='article'
   record['keywords']='Blog z cest Příběhy z cest travel blog blog di viaggio '+post['series']+' '+series_aliases.get(post['series'],'')+' '+post['video_title']
 records.append({'title':'Blog z cest — Příběhy z cest','section':'','url':'/blog/','lang':'cs','kind':'collection','keywords':'travel blog blog di viaggio','text':'Články s videi, mapami a tipy na cestu. '+', '.join(s['title'] for s in SERIES)})
+series_titles = {}
+for language, prefix in (('cs', ''), ('en', 'en/'), ('it', 'it/')):
+    hub_file = ROOT / prefix / SERIES_PATH.strip('/') / 'index.html'
+    hub = BeautifulSoup(hub_file.read_text(encoding='utf8'), 'html.parser')
+    series_titles[language] = {
+        s['id']: [heading.get_text(' ', strip=True)
+                  for heading in hub.select(f'section#{s["id"]} article.blog-card h3')]
+        for s in SERIES
+    }
+
 for series in SERIES:
- episodes=[p for p in posts if p['series']==series['title']]
- records.append({'title':series['title'],'section':'Cestovatelské série','url':SERIES_PATH+'#'+series['id'],'lang':'cs','kind':'collection','keywords':series_aliases[series['title']],'text':series['description']+' '+str(len(episodes))+' dílů: '+'; '.join(p['title'] for p in episodes)})
+ episodes=series_titles['cs'][series['id']]
+ n=len(episodes)
+ unit='díl' if n==1 else 'díly' if 2<=n<=4 else 'dílů'
+ records.append({'title':series['title'],'section':'Cestovatelské série','url':SERIES_PATH+'#'+series['id'],'lang':'cs','kind':'collection','keywords':series_aliases[series['title']],'text':series['description']+f' {n} {unit}: '+'; '.join(episodes)})
 for language in ('en','it'):
  for record in list(records):
   if record.get('lang')!='cs' or record.get('kind')!='collection':continue
@@ -74,9 +86,10 @@ for language in ('en','it'):
    body={'en':'Travel articles with videos, maps and practical notes. ','it':'Articoli di viaggio con video, mappe e consigli pratici. '}[language]+', '.join(translated(s['title'],language) for s in SERIES)
   else:
    series=next(s for s in SERIES if record['url'].endswith('#'+s['id']))
-   episodes=[p for p in posts if p['series']==series['title']]
+   episodes=series_titles[language][series['id']]
    title=translated(series['title'],language)
-   body=translated(series['description'],language)+' '+str(len(episodes))+(' episodes: ' if language=='en' else ' episodi: ')+'; '.join(translated(p['title'],language) for p in episodes)
+   unit=('episode' if len(episodes)==1 else 'episodes') if language=='en' else ('episodio' if len(episodes)==1 else 'episodi')
+   body=translated(series['description'],language)+f' {len(episodes)} {unit}: '+'; '.join(episodes)
   records.append({**record,'title':title,'section':'Travel series' if language=='en' else 'Serie di viaggio','url':'/'+language+record['url'],'lang':language,'text':body})
 
 # Dynamic food content is explicitly public, reviewed structured data.

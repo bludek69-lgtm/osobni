@@ -160,3 +160,7 @@ html:not([data-theme-mode="light"]) .ai-page {
 }
 
 .ai-page--learning .ai-code-sample { max-width: 100%; overflow-x: auto; padding: 1rem; border: 1px solid var(--ai-line); border-radius: 8px; background: var(--ai-surface); color: var(--ai-ink); font-size: .85rem; line-height: 1.6; }
+.ai-page--learning .ai-code-sample > code { display: block; white-space: inherit; }
+@media (max-width: 720px) {
+ .ai-page--learning .ai-code-sample { white-space: pre-wrap; overflow-wrap: anywhere; }
+}

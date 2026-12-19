@@ -31,15 +31,26 @@
     const header = document.querySelector('.site-header__inner');
     if (!nav || !header || nav.classList.contains('site-nav--organized')) return;
     const lang = (document.documentElement.lang || 'cs').split('-')[0];
-    const blogLabel = {cs: 'Blog z cest', en: 'Travel blog', it: 'Blog di viaggio'}[lang] || 'Blog z cest';
+    const labels = {
+      cs: ['Blog z cest', 'Videa'],
+      en: ['Travel blog', 'Videos'],
+      it: ['Blog di viaggio', 'Video']
+    }[lang] || ['Blog z cest', 'Videa'];
+    const prefix = lang === 'cs' ? '' : '/' + lang;
     const path = a => new URL(a.href, location.href).pathname.replace(/^\/(en|it)(?=\/)/, '').replace(/index\.html$/, '').replace(/\/$/, '') || '/';
     let blog = [...nav.querySelectorAll('a')].find(a => path(a) === '/blog');
     if (!blog) { blog = document.createElement('a'); nav.appendChild(blog); }
-    blog.href = (lang === 'cs' ? '' : '/' + lang) + '/blog/';
-    blog.textContent = blogLabel;
+    blog.href = prefix + '/blog/';
+    blog.textContent = labels[0];
     blog.hreflang = lang;
+    let videos = [...nav.querySelectorAll('a')].find(a => path(a) === '/videa');
+    if (!videos) { videos = document.createElement('a'); nav.appendChild(videos); }
+    videos.href = prefix + '/videa/';
+    videos.textContent = labels[1];
+    videos.hreflang = lang;
+    if (path(location) === '/videa') videos.setAttribute('aria-current', 'page');
     const links = [...nav.querySelectorAll('a')];
-    const order = ['/', '/cestovani', '/cestovani/italie', '/blog', '/aplikace', '/finance', '/zaliby/rybareni', '/smart-home', '/ai.html', '/cestovani/uzitecne-odkazy'];
+    const order = ['/', '/cestovani', '/cestovani/italie', '/blog', '/videa', '/aplikace', '/finance', '/zaliby/rybareni', '/smart-home', '/ai.html', '/cestovani/uzitecne-odkazy'];
     const rank = a => { const i = order.indexOf(path(a)); return i < 0 ? order.length : i; };
     links.sort((a, b) => rank(a) - rank(b)).forEach(a => nav.appendChild(a));
     nav.classList.add('site-nav--organized');
