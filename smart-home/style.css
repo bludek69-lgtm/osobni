@@ -153,7 +153,8 @@ code {
 }
 .nav-list a {
   display: inline-block;
-  padding: 8px 14px;
+  padding: 8px 10px;
+  white-space: nowrap;
   font-size: 14px;
   font-weight: 500;
   color: var(--text-soft);
@@ -195,7 +196,7 @@ code {
 .nav-toggle[aria-expanded="true"] .nav-toggle-bars::before { top: 0; transform: translateX(-50%) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { top: 0; transform: translateX(-50%) rotate(-45deg); }
 
-@media (max-width: 880px) {
+@media (max-width: 1240px) {
   .nav-toggle { display: block; }
   .nav-list {
     position: absolute;
@@ -216,6 +217,12 @@ code {
     pointer-events: auto;
   }
   .nav-list a { padding: 12px 14px; font-size: 15px; }
+}
+
+/* Longer Italian brand name must leave room for the menu and theme buttons. */
+@media (max-width: 420px) {
+  html[lang="it"] .header-inner { gap: 10px; }
+  html[lang="it"] .brand { gap: 8px; font-size: 15px; }
 }
 
 /* ─── SECTIONS ─── */
