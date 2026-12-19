@@ -103,6 +103,28 @@ ALLOWLIST = {
 }
 
 
+# The cookbook episodes (AVATAR_STUDIO/VIDEO/<RECIPE>/index.html) play their
+# video from a release of this repository: together the files are ~278 MB and
+# would push the published site to the 1 GB GitHub Pages limit. The address is
+# only the player's source, not a link a visitor is sent to. Waived is exactly
+# that -- the src of a <video> tag, an .mp4 from this one release, on these
+# pages. A link to the repository, another release or another attribute on the
+# same page still fails.
+COOKBOOK_PAGE = re.compile(r"AVATAR_STUDIO/VIDEO/[^/]+/index\.html")
+COOKBOOK_VIDEO_SRC = re.compile(
+    r"(<video\b[^<>]*\ssrc=\")"
+    r"(https://github\.com/bludek69-lgtm/osobni/releases/download/"
+    r"kucharka-videa-2026-12-15/[a-z0-9-]+\.mp4)(?=\")"
+)
+
+
+def mask_cookbook_video(rel, text):
+    """Blank out the waived video address, keeping offsets and line numbers."""
+    if not COOKBOOK_PAGE.fullmatch(rel):
+        return text
+    return COOKBOOK_VIDEO_SRC.sub(lambda m: m.group(1) + " " * len(m.group(2)), text)
+
+
 def iter_files():
     for pattern in SCAN_GLOBS:
         for p in ROOT.glob(pattern):
@@ -120,6 +142,7 @@ def main():
         except Exception as e:
             findings.append((rel, "ERROR", f"could not read: {e}"))
             continue
+        text = mask_cookbook_video(rel, text)
         allowed = ALLOWLIST.get(rel, {})
         for regex, desc in PATTERNS:
             ok = {v.lower() for v in allowed.get(desc, ())}
