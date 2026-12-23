@@ -67,6 +67,38 @@
 <div class="buildlog-list" role="list">
 <article class="buildlog-entry bl-fix" role="listitem">
 <div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>For eight days the guard reported an overwritten script — but nobody had overwritten it</h3>
+<p>The morning check showed that two lighting scripts in Homey did not match the version in the repository. I had deployed them properly on 15 December, but forgot to commit them to git. On top of that, the guard was comparing one of them with an <strong>old copy left over from October</strong>, so it would have kept reporting a difference even after the commit. I moved the copy aside, updated the guard and also committed eight older scripts that were running live but were missing or outdated in the repository. The regression suite did not run at all at first: the folder of one test was missing and the whole suite crashed on it. Once restored, it passed <strong>57/57</strong> and the guard reports no differences.</p>
+</article>
+<article class="buildlog-entry bl-feature" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-15</span>
+<span class="buildlog-tag">FEATURE</span>
+</div>
+<h3>A faint light when it is bright outside but dark in the room</h3>
+<p>The rule in the open space is that lights stay off while the blind is up. In December, though, there can be enough light at the window while the room itself is dim. So there is now a single exception: on motion, <strong>one light comes on at 10%</strong>. It has to be morning or daytime, with the window closed, the blind open, enough light outside and darkness inside. Everything else is still blocked by the privacy protection. The adaptive lighting skips this lamp while the blind is open, otherwise it would raise it to 80%. Tested with 18 + 5 scenarios.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-01</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>Kitchen announcements no longer turn the radio up, and the bitcoin price is no longer made up</h3>
+<p>Before every announcement, the radio that was playing briefly got louder too. Now the radio is <strong>paused</strong> first, its volume is saved, and after the announcement it returns to the original level. Other bugs from the log were fixed along the way: the morning briefing takes the bitcoin price from downloaded data instead of letting the AI guess it, long announcements are split at whole sentences, a low battery is mentioned at most once every 24 hours, and evening mode is only offered around sunset. Tests 39/39.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-11-17</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>The blind reopened in the evening and the bathroom radio played to nobody</h3>
+<p>Two days of tuning based on real situations. The blind closed at dusk, but when it brightened up for a moment it <strong>opened again</strong> and turned the lights off. In the evening and at night it now only closes in response to light levels, and closing because of darkness no longer waits for the safeguard against frequent movement. The bathroom radar sometimes reported someone in an empty room: the light still comes on immediately, but the radio waits for <strong>confirmation</strong> from another sensor, or for presence that still lasts after a minute. An empty bathroom is now recognised from movement in several parts of the flat, not just the kitchen.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
 <span class="buildlog-date">2026-11-14</span>
 <span class="buildlog-tag">FIX</span>
 </div>

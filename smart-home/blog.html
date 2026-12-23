@@ -67,6 +67,38 @@
 <div class="buildlog-list" role="list">
 <article class="buildlog-entry bl-fix" role="listitem">
 <div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>Hlídač osm dní hlásil přepsaný skript — a přitom ho nikdo nepřepsal</h3>
+<p>Ranní kontrola ukázala, že dva světelné skripty v Homey nesedí s verzí v repozitáři. Nasadil jsem je 15. 12. řádně, jen jsem je zapomněl uložit do gitu. Jeden z nich navíc hlídač porovnával se <strong>starou odloženou kopií z října</strong>, takže by hlásil rozdíl i po uložení. Kopii jsem odsunul, hlídač aktualizoval a do gitu doplnil i osm starších skriptů, které běžely naostro, ale v repozitáři chyběly nebo tam byly ve staré verzi. Regrese ten den nejdřív vůbec neproběhla: chyběla složka jednoho testu a celá sada na ní spadla. Po obnovení prošla <strong>57/57</strong> a hlídač nehlásí žádný rozdíl.</p>
+</article>
+<article class="buildlog-entry bl-feature" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-15</span>
+<span class="buildlog-tag">FEATURE</span>
+</div>
+<h3>Slabý přísvit, když je venku světlo a v místnosti tma</h3>
+<p>V open space platí pravidlo, že se při vytažené roletě nesvítí. Jenže v prosinci může být u okna dost světla a uvnitř přitom šero. Přibyla proto jediná výjimka: při pohybu se rozsvítí <strong>jedno světlo na 10 %</strong>. Musí být ráno nebo den, okno zavřené, roleta otevřená, venku dost světla a uvnitř tma. Všechno ostatní dál blokuje ochrana soukromí. Adaptivní světlo tuhle lampu při otevřené roletě přeskakuje, jinak by ji zvedlo na 80 %. Testy 18 + 5 scénářů.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-01</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>Hlášení v kuchyni už nezesílí rádio a cena bitcoinu není vymyšlená</h3>
+<p>Před každým hlášením se na chvíli zesílilo i hrající rádio. Teď se rádio nejdřív <strong>pozastaví</strong>, uloží se jeho hlasitost a po hlášení se vrátí na původní úroveň. Při té příležitosti padly další chyby z logu: ranní briefing bere cenu bitcoinu ze stažených dat, místo aby si ji AI domyslela, dlouhá hlášení se dělí po celých větách, slabá baterie se připomene nejvýš jednou za 24 hodin a večerní režim se nabízí až kolem západu slunce. Testy 39/39.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-11-17</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>Roleta se večer znovu otevřela a rádio v koupelně hrálo nikomu</h3>
+<p>Dva dny ladění podle skutečných situací. Roleta se za šera zavřela, ale když se na chvíli vyjasnilo, <strong>zase se otevřela</strong> a zhasla světla. Večer a v noci se teď podle světla už jen zavírá a zavření kvůli tmě nečeká na pojistku proti častému pohybu. Koupelnový radar občas hlásil přítomnost v prázdné místnosti: světlo se podle něj rozsvítí hned, ale rádio pustí až <strong>potvrzení</strong> z jiného čidla nebo trvající přítomnost po minutě. Že je koupelna prázdná, se nově pozná podle pohybu na více místech bytu, ne jen v kuchyni.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
 <span class="buildlog-date">2026-11-14</span>
 <span class="buildlog-tag">FIX</span>
 </div>

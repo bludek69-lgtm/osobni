@@ -77,6 +77,38 @@ Ogni voce ha la propria data e cattura lo stato in quel momento.</p>
 <div class="buildlog-list" role="list">
 <article class="buildlog-entry bl-fix" role="listitem">
 <div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">RISOLTO</span>
+</div>
+<h3>Per otto giorni il controllo ha segnalato uno script sovrascritto, ma nessuno lo aveva toccato</h3>
+<p>Il controllo mattutino ha mostrato che due script delle luci in Homey non corrispondevano alla versione nel repository. Li avevo installati regolarmente il 15 dicembre, ma avevo dimenticato di salvarli in git. Inoltre il controllo ne confrontava uno con una <strong>vecchia copia rimasta da ottobre</strong>, quindi avrebbe continuato a segnalare la differenza anche dopo il salvataggio. Ho spostato la copia, aggiornato il controllo e aggiunto a git anche otto script più vecchi, già in funzione ma assenti o non aggiornati nel repository. All’inizio i test di regressione non sono nemmeno partiti: mancava la cartella di un test e l’intera serie si bloccava lì. Una volta ripristinata, sono passati <strong>57 su 57</strong> e il controllo non segnala più differenze.</p>
+</article>
+<article class="buildlog-entry bl-feature" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-15</span>
+<span class="buildlog-tag">CARATTERISTICA</span>
+</div>
+<h3>Una luce tenue quando fuori è chiaro ma nella stanza è buio</h3>
+<p>Nell’open space vale una regola: con la tapparella alzata le luci restano spente. A dicembre però può esserci abbastanza luce alla finestra e penombra all’interno. Ho quindi aggiunto un’unica eccezione: quando c’è movimento si accende <strong>una sola luce al 10%</strong>. Deve essere mattina o giorno, con la finestra chiusa, la tapparella aperta, abbastanza luce fuori e buio dentro. Tutto il resto è ancora bloccato dalla protezione della privacy. Con la tapparella aperta l’illuminazione adattiva ignora questa lampada, altrimenti la porterebbe all’80%. Test su 18 + 5 scenari.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-01</span>
+<span class="buildlog-tag">RISOLTO</span>
+</div>
+<h3>Gli annunci in cucina non alzano più la radio e il prezzo del bitcoin non è più inventato</h3>
+<p>Prima di ogni annuncio si alzava per un attimo anche il volume della radio accesa. Ora la radio viene prima <strong>messa in pausa</strong>, il suo volume viene salvato e dopo l’annuncio torna al livello originale. Nel frattempo ho corretto altri errori trovati nei log: il briefing del mattino prende il prezzo del bitcoin dai dati scaricati invece di farlo indovinare all’IA, gli annunci lunghi vengono divisi per frasi intere, la batteria scarica viene ricordata al massimo una volta ogni 24 ore e la modalità serale viene proposta solo verso il tramonto. Test 39 su 39.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-11-17</span>
+<span class="buildlog-tag">RISOLTO</span>
+</div>
+<h3>La sera la tapparella si riapriva e la radio in bagno suonava per nessuno</h3>
+<p>Due giorni di messa a punto su situazioni reali. Al crepuscolo la tapparella si chiudeva, ma se per un momento tornava un po’ di luce <strong>si riapriva</strong> e spegneva le luci. Ora di sera e di notte, in base alla luce, può soltanto chiudersi, e la chiusura per il buio non aspetta più la protezione contro i movimenti frequenti. Il radar del bagno a volte segnalava una presenza nella stanza vuota: la luce si accende comunque subito, ma la radio parte solo dopo la <strong>conferma</strong> di un altro sensore o se la presenza dura ancora dopo un minuto. Che il bagno sia vuoto si capisce ora dai movimenti in più punti dell’appartamento, non solo in cucina.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
 <span class="buildlog-date">2026-11-14</span>
 <span class="buildlog-tag">RISOLTO</span>
 </div>
