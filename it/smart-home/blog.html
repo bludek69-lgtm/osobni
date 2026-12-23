@@ -80,6 +80,22 @@ Ogni voce ha la propria data e cattura lo stato in quel momento.</p>
 <span class="buildlog-date">2026-12-23</span>
 <span class="buildlog-tag">RISOLTO</span>
 </div>
+<h3>La telecamera segnalava un guasto, ma si commutava ogni volta</h3>
+<p>A ogni passaggio tra le modalità “in casa” e “fuori casa” nel log compariva un errore della telecamera: tempo scaduto. La cronologia della presa che la alimenta ha però mostrato che <strong>si era commutata correttamente ogni volta</strong>. Lo confermava solo circa 18 secondi dopo il comando, mentre lo script ne aspettava dieci. Ora una conferma in ritardo viene registrata come “inviato, non confermato” ed entro cinque minuti un controllo periodico la verifica e, se serve, ripete il comando. Se la presa non si è commutata nemmeno allora, resta un errore. Non so ancora perché confermi così lentamente. Test 12 su 12, regressione 59 su 59.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">RISOLTO</span>
+</div>
+<h3>La radio in bagno non si spegneva perché Homey non vedeva l’altoparlante</h3>
+<p>Dopo una breve interruzione della rete, Homey ha considerato non disponibile l’altoparlante del bagno per quasi due ore. Lo spegnimento è fallito due volte e la radio <strong>ha continuato a suonare nella stanza vuota</strong>. L’altoparlante però era in rete, quindi ripetere il comando tramite Homey non sarebbe servito. Ora ogni cinque minuti il controllo sul Raspberry Pi verifica se è rimasto uno spegnimento incompiuto e ferma la radio <strong>direttamente sull’altoparlante</strong>, senza Homey. Se nel frattempo qualcuno è entrato in bagno o ha riacceso la radio, la lascia suonare. Test 22 su 22. Ho verificato lo spegnimento sull’altoparlante reale con un lettore vuoto; manca ancora la prova di una vera interruzione.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">RISOLTO</span>
+</div>
 <h3>Per otto giorni il controllo ha segnalato uno script sovrascritto, ma nessuno lo aveva toccato</h3>
 <p>Il controllo mattutino ha mostrato che due script delle luci in Homey non corrispondevano alla versione nel repository. Li avevo installati regolarmente il 15 dicembre, ma avevo dimenticato di salvarli in git. Inoltre il controllo ne confrontava uno con una <strong>vecchia copia rimasta da ottobre</strong>, quindi avrebbe continuato a segnalare la differenza anche dopo il salvataggio. Ho spostato la copia, aggiornato il controllo e aggiunto a git anche otto script più vecchi, già in funzione ma assenti o non aggiornati nel repository. All’inizio i test di regressione non sono nemmeno partiti: mancava la cartella di un test e l’intera serie si bloccava lì. Una volta ripristinata, sono passati <strong>57 su 57</strong> e il controllo non segnala più differenze.</p>
 </article>

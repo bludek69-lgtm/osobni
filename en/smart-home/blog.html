@@ -70,6 +70,22 @@
 <span class="buildlog-date">2026-12-23</span>
 <span class="buildlog-tag">FIX</span>
 </div>
+<h3>The camera reported a fault even though it switched every time</h3>
+<p>Every time the house changed between home and away, a camera error appeared in the log: the command had timed out. But the history of the smart plug that powers the camera showed that it had <strong>switched correctly every time</strong>. It just confirmed the change about 18 seconds after the command, while the script waited only ten. A late confirmation is now logged as “sent, unconfirmed”, and within five minutes a regular check verifies it and repeats the command if needed. If the plug still has not switched by then, it remains an error. I do not yet know why it confirms so slowly. Test 12/12, regression 59/59.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>The bathroom radio could not be turned off because Homey could not see it</h3>
+<p>After a short network outage, Homey considered the bathroom speaker unavailable for almost two hours. Turning it off failed twice and the radio <strong>kept playing in an empty room</strong>. The speaker was on the network the whole time, so repeating the command through Homey would not have helped. Every five minutes, the watchdog on the Raspberry Pi now checks whether a switch-off was left unfinished and stops the radio <strong>directly on the speaker</strong>, without Homey. If someone has entered the bathroom or restarted the radio in the meantime, it leaves it playing. Test 22/22. I verified the switch-off on the real speaker with an empty player; a real outage has yet to put it to the test.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
 <h3>For eight days the guard reported an overwritten script — but nobody had overwritten it</h3>
 <p>The morning check showed that two lighting scripts in Homey did not match the version in the repository. I had deployed them properly on 15 December, but forgot to commit them to git. On top of that, the guard was comparing one of them with an <strong>old copy left over from October</strong>, so it would have kept reporting a difference even after the commit. I moved the copy aside, updated the guard and also committed eight older scripts that were running live but were missing or outdated in the repository. The regression suite did not run at all at first: the folder of one test was missing and the whole suite crashed on it. Once restored, it passed <strong>57/57</strong> and the guard reports no differences.</p>
 </article>

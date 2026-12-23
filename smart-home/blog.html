@@ -70,6 +70,22 @@
 <span class="buildlog-date">2026-12-23</span>
 <span class="buildlog-tag">FIX</span>
 </div>
+<h3>Kamera hlásila poruchu, i když se pokaždé přepnula</h3>
+<p>Při každé změně režimu doma/pryč se v logu objevila chyba kamery: vypršel čas. Historie zásuvky, která kameru napájí, ale ukázala, že se <strong>pokaždé správně přepnula</strong>. Jen to potvrdila až asi 18 sekund po příkazu a skript čekal deset. Pozdní potvrzení se teď zapíše jako „odesláno, nepotvrzeno“ a do pěti minut ho ověří pravidelná kontrola, která příkaz případně zopakuje. Když se zásuvka nepřepne ani potom, zůstává to chyba. Proč potvrzuje tak pomalu, zatím nevím. Test 12/12, regrese 59/59.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
+<h3>Rádio v koupelně nešlo vypnout, protože ho Homey neviděl</h3>
+<p>Po krátkém výpadku sítě považoval Homey reproduktor v koupelně skoro dvě hodiny za nedostupný. Vypnutí dvakrát skončilo chybou a rádio <strong>hrálo dál v prázdné místnosti</strong>. Reproduktor přitom v síti byl, takže opakovat příkaz přes Homey by nepomohlo. Hlídač na Raspberry Pi teď každých pět minut zkontroluje, jestli nezůstalo nedokončené vypnutí, a rádio vypne <strong>přímo na reproduktoru</strong>, bez Homey. Když mezitím někdo do koupelny vejde nebo rádio znovu pustí, nechá ho hrát. Test 22/22. Vypnutí jsem ověřil na skutečném reproduktoru s prázdným přehrávačem, na další opravdový výpadek se čeká.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
 <h3>Hlídač osm dní hlásil přepsaný skript — a přitom ho nikdo nepřepsal</h3>
 <p>Ranní kontrola ukázala, že dva světelné skripty v Homey nesedí s verzí v repozitáři. Nasadil jsem je 15. 12. řádně, jen jsem je zapomněl uložit do gitu. Jeden z nich navíc hlídač porovnával se <strong>starou odloženou kopií z října</strong>, takže by hlásil rozdíl i po uložení. Kopii jsem odsunul, hlídač aktualizoval a do gitu doplnil i osm starších skriptů, které běžely naostro, ale v repozitáři chyběly nebo tam byly ve staré verzi. Regrese ten den nejdřív vůbec neproběhla: chyběla složka jednoho testu a celá sada na ní spadla. Po obnovení prošla <strong>57/57</strong> a hlídač nehlásí žádný rozdíl.</p>
 </article>
