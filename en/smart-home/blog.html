@@ -70,6 +70,14 @@
 <span class="buildlog-date">2026-12-23</span>
 <span class="buildlog-tag">FIX</span>
 </div>
+<h3>The speakers were fine; it was Homey that kept dropping off the network</h3>
+<p>Since yesterday, Homey had repeatedly reported the speakers as unavailable. Home Assistant, however, saw them without interruption, and they did not lose a single packet when I measured the connection. The problem was on the other side: <strong>Homey itself was briefly dropping off the Wi-Fi</strong>, and the Chromecast app sometimes failed to reconnect to a speaker even after two hours. Restarting the app fixed it within ten seconds. The watchdog on the Raspberry Pi now does this on its own even for a <strong>single speaker</strong>; previously it waited until at least two were missing. The speaker has to be missing for ten minutes, Home Assistant must still see it on the network and nothing may be playing, so a speaker unplugged from the wall does not trigger a restart. I do not yet know what causes the Wi-Fi dropouts; the suspects are the router and the new Homey version. Test 17/17, regression 60/60.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
 <h3>The camera reported a fault even though it switched every time</h3>
 <p>Every time the house changed between home and away, a camera error appeared in the log: the command had timed out. But the history of the smart plug that powers the camera showed that it had <strong>switched correctly every time</strong>. It just confirmed the change about 18 seconds after the command, while the script waited only ten. A late confirmation is now logged as “sent, unconfirmed”, and within five minutes a regular check verifies it and repeats the command if needed. If the plug still has not switched by then, it remains an error. I do not yet know why it confirms so slowly. Test 12/12, regression 59/59.</p>
 </article>

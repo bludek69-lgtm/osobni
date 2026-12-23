@@ -80,6 +80,14 @@ Ogni voce ha la propria data e cattura lo stato in quel momento.</p>
 <span class="buildlog-date">2026-12-23</span>
 <span class="buildlog-tag">RISOLTO</span>
 </div>
+<h3>Gli altoparlanti funzionavano: era Homey a perdere la rete</h3>
+<p>Da ieri Homey segnalava ripetutamente gli altoparlanti come non disponibili. Home Assistant invece li vedeva senza interruzioni e durante le misurazioni non hanno perso un solo pacchetto. Il problema era dall’altra parte: <strong>era Homey stesso a perdere per brevi momenti il Wi-Fi</strong>, e a volte l’app Chromecast non si ricollegava a un altoparlante nemmeno dopo due ore. Riavviarla ha risolto in meno di dieci secondi. Ora il controllo sul Raspberry Pi la riavvia da solo anche per <strong>un solo altoparlante</strong>; prima aspettava che ne mancassero almeno due. L’altoparlante deve però mancare da dieci minuti, Home Assistant deve vederlo in rete e non deve esserci nulla in riproduzione, quindi un altoparlante staccato dalla presa non provoca il riavvio. Non conosco ancora la causa delle interruzioni del Wi-Fi: i sospettati sono il router e la nuova versione di Homey. Test 17 su 17, regressione 60 su 60.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">RISOLTO</span>
+</div>
 <h3>La telecamera segnalava un guasto, ma si commutava ogni volta</h3>
 <p>A ogni passaggio tra le modalità “in casa” e “fuori casa” nel log compariva un errore della telecamera: tempo scaduto. La cronologia della presa che la alimenta ha però mostrato che <strong>si era commutata correttamente ogni volta</strong>. Lo confermava solo circa 18 secondi dopo il comando, mentre lo script ne aspettava dieci. Ora una conferma in ritardo viene registrata come “inviato, non confermato” ed entro cinque minuti un controllo periodico la verifica e, se serve, ripete il comando. Se la presa non si è commutata nemmeno allora, resta un errore. Non so ancora perché confermi così lentamente. Test 12 su 12, regressione 59 su 59.</p>
 </article>

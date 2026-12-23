@@ -70,6 +70,14 @@
 <span class="buildlog-date">2026-12-23</span>
 <span class="buildlog-tag">FIX</span>
 </div>
+<h3>Reproduktory byly v pořádku, ze sítě vypadával Homey</h3>
+<p>Homey od včerejška opakovaně hlásil reproduktory jako nedostupné. Home Assistant je přitom viděl bez výpadku a při měření neztratily jediný paket. Problém byl na druhé straně: <strong>z Wi-Fi krátce vypadával samotný Homey</strong> a aplikace Chromecast se pak k reproduktoru někdy nepřipojila zpátky ani za dvě hodiny. Její restart pomohl do deseti sekund. Hlídač na Raspberry Pi ji teď restartuje sám i kvůli <strong>jedinému reproduktoru</strong>, dřív čekal na výpadek aspoň dvou. Musí ale chybět deset minut, Home Assistant ho musí v síti vidět a nic nesmí hrát, takže reproduktor vypnutý ze zásuvky restart nevyvolá. Příčinu výpadků Wi-Fi zatím neznám, podezřelý je router nebo nová verze Homey. Test 17/17, regrese 60/60.</p>
+</article>
+<article class="buildlog-entry bl-fix" role="listitem">
+<div class="buildlog-meta">
+<span class="buildlog-date">2026-12-23</span>
+<span class="buildlog-tag">FIX</span>
+</div>
 <h3>Kamera hlásila poruchu, i když se pokaždé přepnula</h3>
 <p>Při každé změně režimu doma/pryč se v logu objevila chyba kamery: vypršel čas. Historie zásuvky, která kameru napájí, ale ukázala, že se <strong>pokaždé správně přepnula</strong>. Jen to potvrdila až asi 18 sekund po příkazu a skript čekal deset. Pozdní potvrzení se teď zapíše jako „odesláno, nepotvrzeno“ a do pěti minut ho ověří pravidelná kontrola, která příkaz případně zopakuje. Když se zásuvka nepřepne ani potom, zůstává to chyba. Proč potvrzuje tak pomalu, zatím nevím. Test 12/12, regrese 59/59.</p>
 </article>
