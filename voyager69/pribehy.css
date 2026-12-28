@@ -1,0 +1,19 @@
+body header nav{gap:clamp(10px,2vw,35px);flex-wrap:wrap;justify-content:center}
+body nav [aria-current],body .gold,.jump a{color:var(--gold)}
+body .inside{padding:clamp(35px,5vw,85px) 0}
+.inside h1{font-size:clamp(42px,7vw,100px)}
+.inside h2{font-size:clamp(32px,3.8vw,60px)}
+.inside .lead{max-width:60ch;font-size:clamp(18px,2vw,25px);color:#e0cfd3}
+.inside p,.cards p{max-width:65ch;color:#ddced2;line-height:1.55}
+.jump{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.jump a{padding:10px 15px;border:1px solid var(--line);border-radius:4px;background:#1f161e}
+.jump a:hover,.inside a:hover{color:white;text-decoration:underline}
+.record{display:grid;grid-template-columns:37% 1fr;gap:7%;border-top:1px solid var(--line);padding:56px 0;align-items:start}
+.record>div:first-child{position:sticky;top:24px}
+.song{padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.song:first-child{padding-top:0}
+.inside h3{margin:10px 0;font-size:clamp(25px,2.4vw,36px);line-height:1.1}
+.inside article:target{background:#30202b;box-shadow:0 0 0 10px #30202b}
+ .new{padding:40px 0;border-bottom:1px solid var(--line)}.new p{max-width:68ch}.record img{margin-bottom:20px}
+@media(max-width:900px){body header .wrap{flex-direction:column}.record{display:block}.record>div:first-child{position:static;margin-bottom:34px}}
+@media(max-width:600px){body header nav{gap:0 16px;justify-content:center}.record{padding:25px 0}.inside h2{overflow-wrap:anywhere}}
