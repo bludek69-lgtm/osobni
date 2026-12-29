@@ -1,0 +1,35 @@
+body header .wrap nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(14px,2vw,32px)}
+body header nav a{padding:9px 0;white-space:nowrap;line-height:1.3}
+body header nav a[aria-current]{color:var(--gold);box-shadow:inset 0 -2px var(--gold)}
+.more18{margin-right:12px}
+.story18{padding:clamp(28px,5vw,84px) 0}
+.story18 p{color:#e6d9d8;max-width:68ch;line-height:1.65}
+.story18 h1{font-size:clamp(44px,5.5vw,88px);line-height:1.03}
+.story18 h1 em{display:block;color:var(--gold)}
+.story18 h2{font-size:clamp(32px,3.55vw,59px);line-height:1.09}
+.story18 a:not(.cta),a.watch18{color:var(--gold)}
+.story18 p a,.watch18{border-bottom:1px solid #ac835e}
+.story18 a:not(.cta):hover,a.watch18:hover{color:white}
+.duo18{display:grid;grid-template-columns:45% 49%;gap:6%;align-items:center;padding:clamp(32px,5vw,76px) 0;border-bottom:1px solid var(--line)}
+.duo18:first-child{padding-top:0}
+.duo18:nth-child(even){grid-template-columns:49% 45%}
+.duo18:nth-child(even) figure{order:-1}
+.duo18 figure{margin:0}
+.duo18 img,.film18 img{border-radius:5px;aspect-ratio:16/9;object-fit:cover}
+.duo18 figcaption,.fine18{margin-top:12px;color:#cdbdbd;font-size:15px}
+.jump18{display:flex;flex-wrap:wrap;gap:16px 32px;padding:24px 0 42px;font-weight:600}
+.films18{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 26px;margin:32px 0 64px}
+.films18 article{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.film18{display:block}
+.film18 img{margin-bottom:17px}
+.film18 h3{margin:8px 0;font-size:clamp(25px,2.1vw,36px);color:#fff6e9}
+.film18:hover h3{color:var(--gold)}
+.film18 span{color:#dacbce;font-size:15px}
+.watch18{display:inline-block;margin:15px 0 4px;font-weight:600}
+.live18{margin:32px 0}
+.live18 a{display:grid;grid-template-columns:32% 26% 1fr;align-items:center;padding:21px 0;border-top:1px solid var(--line)}
+.live18 strong{font:400 28px Georgia,serif;color:#fff6e9}
+.live18 a:hover{background:#211820}
+@media(max-width:1000px){body header .wrap{flex-direction:column;gap:5px}.films18{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.duo18,.duo18:nth-child(even){grid-template-columns:1fr;gap:18px}.duo18:nth-child(even) figure{order:initial}.live18 a{grid-template-columns:1fr;gap:7px}.duo18 p{margin-bottom:8px}}
+@media(max-width:600px){body header .wrap nav{gap:0 16px;font-size:14px}body header nav a{padding:8px 0}.films18{grid-template-columns:1fr;gap:28px}.story18 .cta,.intro .cta{font-size:15px;padding:14px 16px;gap:12px}.story18 small{letter-spacing:.09em}}
